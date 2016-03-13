@@ -6,7 +6,7 @@ There are nine genres in Peppy player. Each genre has its own playlist for each 
 4. **Children**. The music and talk-shows for kids.
 5. **Classical**. Classical music.
 6. **Pop Music**. All genres of Pop music.
-7. **Jazz**. This genre also includes Blues and Reggae stations.
+7. **Jazz**. This genre also includes Blues, Soul and Reggae stations.
 8. **Rock**. Stations broadcasting rock music.
 9. **Contemporary Music**. Techno, Hip-hop, House etc.
 
