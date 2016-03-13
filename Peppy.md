@@ -1,4 +1,4 @@
-Download Peppy from [github](https://github.com/project-owner/Peppy):
+Download Peppy software component from [github](https://github.com/project-owner/Peppy):
 ```
 cd /home/pi
 mkdir Peppy
