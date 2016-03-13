@@ -1,4 +1,4 @@
-Download Peppy from ```github```:
+Download Peppy from [github](https://github.com/project-owner/Peppy):
 ```
 cd /home/pi
 mkdir Peppy
