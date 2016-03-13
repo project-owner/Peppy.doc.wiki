@@ -22,7 +22,7 @@ The following image shows all hardware ingredients which I used for the Peppy pl
 
 9. [**Passive Radiators**](https://github.com/project-owner/Peppy.doc/wiki/Passive Radiators). There are several ways how you can handle the back side of your speaker system: do nothing and keep it open, use sound port or use passive radiators. I used the latter method as the former ones either look not so attractive (though probably provide better acoustics) or tend to collect dust and insects ;)
 
-The following images shows the tools which were used while making Peppy player hardware. The images just give you the idea what you will need if you will decide to work on the similar project. You can definitely use any other tools which you have in your disposal.
+The following images show the tools which were used while making Peppy player hardware. The images just give you the idea what you will need if you will decide to work on the similar project. You can definitely use any other tools which you have in your disposal.
 
 ### Mechanical Tools
 <p align="center">
