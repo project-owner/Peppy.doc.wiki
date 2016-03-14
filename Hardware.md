@@ -12,7 +12,7 @@ The following image shows all hardware ingredients which I used for the Peppy pl
 
 4. [**Amplifier HiFiBerry Amp+**](https://github.com/project-owner/Peppy.doc/wiki/Amplifier). This module converts I2S digital signal coming from Raspberry Pi into the analog signal appropriate for feeding speakers.
 
-5. [**Raspberry Pi 2**](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2). There are several models of this single-board computer. The model 2 has much better performance over its previous models because of more powerful CPU. This document will discuss the usage of model 2 only.
+5. [**Raspberry Pi 2**](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2). There are several models of this computer. The model 2 has much better performance over its previous models because of more powerful CPU. This document will discuss the usage of model 2 only.
 
 6. [**Rotary Encoders**](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders). Even though the GUI on Touchscreen can provide a volume control I found using traditional rotary encoders more convenient for this task as those light clicks provide much better feedback during volume control. The rotary encoders used for Peppy project also have push-button functionality. That makes possible to mute sound using one rotary encoder and select station by pushing another rotary encoder.
 
