@@ -8,7 +8,6 @@ git pull https://github.com/project-owner/Peppy.git
 ```
 Make sure that Peppy player is working:
 ```
-cd Peppy
 sudo python peppy.py
 ```
 When Peppy player starts in invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy#configuration-file) ```config.txt```.
