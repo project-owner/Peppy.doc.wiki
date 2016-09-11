@@ -31,4 +31,4 @@ The key features of the [Woodware](https://github.com/project-owner/Peppy.doc/wi
 * Made of solid [wood (Cherry and Walnut)](https://github.com/project-owner/Peppy.doc/wiki/Woodware#materials).
 * Natural [finish](https://github.com/project-owner/Peppy.doc/wiki/Finishing) - the variation of [French polish](https://en.wikipedia.org/wiki/French_polish).
 
-[Next>>](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
+[<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
