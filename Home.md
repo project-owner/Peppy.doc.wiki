@@ -1,14 +1,12 @@
 ### Introduction
-**Peppy** is the audio player which contains three components: [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware), [Software](https://github.com/project-owner/Peppy.doc/wiki/Software) and [Woodware](https://github.com/project-owner/Peppy.doc/wiki/Woodware). 
+**Peppy Player** is the first model of the [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home). 
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/peppy.png|alt=peppy]]
 </p>
 
-Why Peppy? This is the first word which came to my mind when I tried to find out any word which would contain three **P** characters for **P**ython **P**ygame **P**layer. That reflects the fact that the software component was written in Python language using Pygame library.
-
-Here are the key features of the [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) component:
-* It is based on popular single-board computer [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2).
+The [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) component of the **Peppy Player** has the following features:
+* It is based on the popular single-board computer [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2).
 * High quality audio achieved by using integrated Amplifier module [HiFiBerry Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) and [Sony speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers).
 * The [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) has six "senses" to control its functionality:
     * [Mouse](https://github.com/project-owner/Peppy.doc/wiki/Other Control Devices#mouse)
@@ -18,17 +16,8 @@ Here are the key features of the [Hardware](https://github.com/project-owner/Pep
     * [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders)
     * Any computer in a local network or mobile device with [Web Browser](https://github.com/project-owner/Peppy.doc/wiki/Web UI)
 
-Here are the key features of the [Software](https://github.com/project-owner/Peppy.doc/wiki/Software) component:
-* This is application written in Python.
-* Peppy provides Graphical User Interface for audio players running in a headless mode. Currently Peppy supports 'Mpd' audio player.
-* Embedded Web Server allows to control audio playback from any [Web Browser](https://github.com/project-owner/Peppy.doc/wiki/Web UI).
-* The default touchscreen resolution is 480*320. This is the resolution of the TFT used for this project. Though UI is dynamic and can scale to any screen [resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution).
-* Currently Peppy has only Internet Radio functionality. In the future releases support for playing audio files and streams will be implemented as well.
-* By default Peppy has [playlists](https://github.com/project-owner/Peppy.doc/wiki/Playlists) containing free radio stations for English, French, German and Russian languages. Users can add their own stations to the playlists.
-
-The key features of the [Woodware](https://github.com/project-owner/Peppy.doc/wiki/Woodware) component include:
-* Original custom [design](https://github.com/project-owner/Peppy.doc/wiki/Design).
-* Made of solid [wood (Cherry and Walnut)](https://github.com/project-owner/Peppy.doc/wiki/Woodware#materials).
-* Natural [finish](https://github.com/project-owner/Peppy.doc/wiki/Finishing) - the variation of [French polish](https://en.wikipedia.org/wiki/French_polish).
+Here are the differences of the **Peppy Player** [Software](https://github.com/project-owner/Peppy.doc/wiki/Software) component from the **microPeppy Player** Software component:
+* **Peppy Player** touchscreen resolution is 480x320. This is the resolution of the TFT used for **Peppy Player**. Though UI is dynamic and can scale to any screen [resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution).
+* As **Peppy Player** leverages [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders) it's using corresponding software which handles Rotary Encoders.
 
 [<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
