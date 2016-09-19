@@ -1,7 +1,7 @@
 The following image shows all hardware ingredients which I used for the Peppy player. The directions for using each ingredient will be discussed in detail in separate chapters. I'll also provide the links to web sites where you can buy these components. Please don't consider it as advertisements as I don't work for those companies. Also be aware that availability of the component today doesn't mean that it will be available tomorrow. Though I'll try to keep these links up-to-date. You can definitely use another appropriate components but this document will describe installation and configuration of the particular hardware components shown below.
 
 <p align="center">
-[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/hardware.jpg|alt=Hardware]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/hardware.jpg|alt=Hardware]]
 </p>
 
 1. [**Power Supply**](https://github.com/project-owner/Peppy.doc/wiki/Power Supply). This is very important component in any project. Under-powering your system can cause many intermittent problems. Therefore I recommend to use good power supply which can provide more energy than your system requires. Over-powering doesn't hurt as your system will take only energy which it needs.
