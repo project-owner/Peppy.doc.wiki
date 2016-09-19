@@ -51,12 +51,30 @@ This section contains properties which can switch on/off different functionality
 [usage]
 use.lirc = True
 use.rotary.encoders = True
-use.mpc.player = True
-use.mpd.player = False
 use.web = True
 use.logging = False
 ```
-The property ```use.mpc.player``` activates ```mpc``` client. All ```mpd``` commands in this case will be issued through ```mpc```. The property ```use.mpd.player``` activates the code which sends ```mpd``` commands directly to the TCP/IP socket of the ```mpd``` server. Only one of these properties should be True at the given time either ```use.mpc.player``` or ```use.mpd.player```.
+
+####audio####
+Peppy software supports two audio players **mpd** and **mplayer**. The following settings should be defined in ```audio``` section for **mpd** player:
+```
+[audio]
+server.folder = FOLDER_NAME_WHERE_YOUR_MPD_PLAYER_LOCATED  e.g. C:\\mpd-0.17.4-win32\\bin
+server.command = mpd mpd.conf
+client.name = mpc
+```
+This section defines the folder name where **mpd** player is located. It also defines the command used to start this player. And finally client name can be specified here as well. The folder information is required only if Peppy player is running on Windows platform. On Linux platforms the player folder should be available through the PATH environment variable.
+The **client.name** for **mpd** player can be one of the following values:
+* **mpc** - all mpd commands in this case will be piped to **mpd** through **mpc**.
+* **mpcsocket** - this property activates the code which sends commands directly to the TCP/IP socket of the **mpd** server.
+
+Here is the example of setting **mplayer** settings:
+```
+[audio]
+server.folder = FOLDER_NAME_WHERE_YOUR_MPLAYER_LOCATED  e.g. C:\\mplayer-svn-37551-2
+server.command = mplayer -af volnorm=2:0.75 -idle -slave -nofontconfig -quiet
+client.name = mplayer
+```
 
 ####current####
 The properties in this section define which playlist will be loaded and which radio station will start playing upon system startup. This section will be updated by the Peppy player during system shutdown.
@@ -68,16 +86,6 @@ playlist = news
 station = 0
 screensaver = slideshow
 screensaver.delay = delay.1
-```
-
-####music.server####
-This section defines the location of the audio player (e.g. Mpd) and command used to start this player. This information is required only if Peppy player is running on Windows platform. The host and port properties are required only if you defined ```use.mpd.player``` property in the ```usage``` section.
-```
-[music.server]
-folder = C:\\mpd-0.17.4-win32\\bin
-command = mpd mpd.conf
-host = localhost
-port = 6600
 ```
 
 ####web.server####
