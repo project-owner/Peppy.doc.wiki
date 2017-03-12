@@ -18,7 +18,7 @@ After installing 'mpd' it's automatically configured as a service and it will st
 sudo service mpd stop
 sudo update-rc.d mpd disable
 ```
-Peppy player can control 'mpd' audio player using 'mpc' client. To install 'mpc' run this command:
+'mpc' is the command line client for 'mpd' player. It's useful during debugging. To install 'mpc' run this command:
 ```
 sudo apt-get install mpc
 ```
