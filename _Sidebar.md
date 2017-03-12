@@ -28,7 +28,7 @@
 * [Peppy Player UI](https://github.com/project-owner/Peppy.doc/wiki/Peppy Player UI)
     * [About](https://github.com/project-owner/Peppy.doc/wiki/About)
     * [Home Screen](https://github.com/project-owner/Peppy.doc/wiki/Home Screen)
-    * [Station](https://github.com/project-owner/Peppy.doc/wiki/Station)
+    * [Radio Station](https://github.com/project-owner/Peppy.doc/wiki/Radio Station)
     * [Radio Genres](https://github.com/project-owner/Peppy.doc/wiki/Radio Genres)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Screensaver](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
