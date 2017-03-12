@@ -16,7 +16,7 @@ The [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) compone
     * Any computer in a local network or mobile device with [Web Browser](https://github.com/project-owner/Peppy.doc/wiki/Web UI)
 
 Here are the differences of the **Peppy** [Software](https://github.com/project-owner/Peppy.doc/wiki/Software) component from the **µPeppy** Software component:
-* **Peppy** touchscreen resolution is 480x320. This is the resolution of the TFT used for **Peppy**. Though UI is dynamic and can scale to any screen [resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution).
+* **Peppy** touchscreen resolution is 480x320. This is the resolution of the TFT used for **Peppy**. Though UI is dynamic and can scale up/down to any screen [resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution).
 * As **Peppy** leverages [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders) it's using corresponding software which handles Rotary Encoders.
 
 [<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
