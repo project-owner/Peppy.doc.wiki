@@ -20,7 +20,7 @@
     * [HiFiBerry Amp+](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry Amp)
     * [Python](https://github.com/project-owner/Peppy.doc/wiki/Python)
     * [Pygame](https://github.com/project-owner/Peppy.doc/wiki/Pygame)
-    * [Mpd & Mpc](https://github.com/project-owner/Peppy.doc/wiki/Mpd & Mpc)
+    * [mpd & mpc](https://github.com/project-owner/Peppy.doc/wiki/mpd & mpc)
     * [LIRC](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
     * [Pylirc](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
     * [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
