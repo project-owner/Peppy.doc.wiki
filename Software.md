@@ -4,7 +4,17 @@ The following image shows the software components required to run Peppy player. 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/software.png|alt=software]]
 </p>
 
-The details about installation and configuration of each software component will be discussed in the corresponding chapters.
+The details about installation and configuration of each software component will be discussed in the corresponding chapters:
+
+* **[Raspbian](https://github.com/project-owner/Peppy.doc/wiki/Raspbian)**
+* **[TFT Driver](https://github.com/project-owner/Peppy.doc/wiki/Adafruit PiTFT)**
+* **[Amp+ Driver](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry Amp)**
+* **[Python](https://github.com/project-owner/Peppy.doc/wiki/Python)**
+* **[Pygame](https://github.com/project-owner/Peppy.doc/wiki/Pygame)**
+* **[LIRC](https://github.com/project-owner/Peppy.doc/wiki/LIRC)**
+* **[PyLIRC](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)**
+* **[Audio Player](https://github.com/project-owner/Peppy.doc/wiki/Audio Player)**
+* **[Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)**
 
 ###Software Tools###
 Here are the main Software Tools which were used for Peppy player development:
