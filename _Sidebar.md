@@ -29,7 +29,7 @@
     * [About](https://github.com/project-owner/Peppy.doc/wiki/About)
     * [Home Screen](https://github.com/project-owner/Peppy.doc/wiki/Home Screen)
     * [Station](https://github.com/project-owner/Peppy.doc/wiki/Station)
-    * [Radio Genre](https://github.com/project-owner/Peppy.doc/wiki/Radio Genres)
+    * [Radio Genres](https://github.com/project-owner/Peppy.doc/wiki/Radio Genres)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Screensaver](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web UI)
