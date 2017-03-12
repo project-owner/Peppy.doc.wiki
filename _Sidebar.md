@@ -24,7 +24,7 @@
     * [LIRC](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
     * [Pylirc](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
     * [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
-    * [Playlists](https://github.com/project-owner/Peppy.doc/wiki/Playlists)
+    * [Radio Playlists](https://github.com/project-owner/Peppy.doc/wiki/Radio Playlists)
 * [Peppy Player UI](https://github.com/project-owner/Peppy.doc/wiki/Peppy Player UI)
     * [About](https://github.com/project-owner/Peppy.doc/wiki/About)
     * [Home Screen](https://github.com/project-owner/Peppy.doc/wiki/Home Screen)
