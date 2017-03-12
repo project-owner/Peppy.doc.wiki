@@ -1,0 +1,1 @@
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
