@@ -8,7 +8,7 @@ The following image shows the main woodworking tools which I've used while worki
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/woodware/tools.jpg|alt=tools]]
 </p>
 
-1. [**Scroll Saw**](http://www.amazon.com/GENERAL-INTL-21-Scroll-Saw/dp/B005S23UDY). This is the main tool which was used to shape the player body from the 1/4" boards which where glued together afterwards. Its 21" throat size allowed to handle case dimensions which I needed.
+1. [**Scroll Saw**](http://www.homedepot.com/p/Excalibur-120-Volt-21-in-Tilting-Head-Scroll-Saw-with-Stand-and-Foot-Switch-EX-21K/205414436). This is the main tool which was used to shape the player body from the 1/4" boards which where glued together afterwards. Its 21" throat size allowed to handle case dimensions which I needed.
 
 2. **Drill**. This tool is necessary to drill holes for joint pins in the wooden case. It's better to use a drill press for this task as it provides more stability but this kind of drill works fine as well.
 
