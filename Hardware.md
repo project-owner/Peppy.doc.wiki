@@ -29,7 +29,7 @@ The following images show the tools which were used while making Peppy player ha
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/h-tools.jpg|alt=h-tools]]
 </p>
 
-1. [**Pliers**](http://www.amazon.com/gp/product/B007HGNRQ4). This tools is handy either when you need much stronger fingers for example to tighten nuts or whenever you need much longer fingers - when you have to reach a place not reachable by your fingers.
+1. [**Pliers**](http://www.amazon.com/gp/product/B007HGNRQ4). This tool is handy either when you need much stronger fingers for example to tighten nuts or whenever you need much longer fingers - when you have to reach a place not reachable by your fingers.
 
 2. [**Phillips Screwdriver**](http://www.amazon.com/gp/product/B000XDNSQ2). This tool is to handle large screws with phillips head. Such screws were used to attach speakers, passive radiators, front and back panels.
 
@@ -41,7 +41,7 @@ The following images show the tools which were used while making Peppy player ha
 
 6. [**Small Phillips Head Screwdriver**](http://www.amazon.com/Stanley-66-039-Jewelers-Precision-Screwdriver/dp/B00002X29G). Almost all hardware components in Peppy player were mounted using this screwdriver which can handle small (2-3 mm) screws with Phillips head.
 
-7. **Hexagonal Spanner**. This tools is required to tighten screws in the aluminum knobs attached to the rotary encoders.
+7. **Hexagonal Spanner**. This tool is required to tighten screws in the aluminum knobs attached to the rotary encoders.
 
 8. **Wire Cutters**. This is a must-have tool for any electronic project. It's used to cut wires and to shorten pins of the electronic components.
 
