@@ -10,7 +10,7 @@ There are two small pads on the back of the PiTFT. The PiTFT comes with those pa
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/tft-2.jpg|alt=tft-2]]
 </p>
 
-PiTFT can be connected to 40-pin GPIO connector of the Raspberry Pi 2 using the first 26 pins. PiTFT doesn't use all those pins but I found that it's much easier to create 26-pin ribbon cable rather than to connect individual pins between Raspberry Pi's GPIO and PiTFT connector. The details of preparing such cable will be discussed in the ['cabling'](https://github.com/project-owner/Peppy.doc/wiki/Cabling) chapter.
+PiTFT can be connected to 40-pin GPIO connector of the Raspberry Pi 2 using the first 26 pins. PiTFT doesn't use all those pins but I found that it's much easier to create 26-pin ribbon cable rather than to connect individual pins between Raspberry Pi's GPIO and PiTFT connector. The details of preparing such cable will be discussed in the ['Cabling'](https://github.com/project-owner/Peppy.doc/wiki/Cabling) chapter.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/tft-3.jpg|alt=tft-3]]
