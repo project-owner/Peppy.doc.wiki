@@ -1,4 +1,4 @@
-There are nine genres in Peppy player. Each genre has its own playlist for each supported language.
+There are nine genres in Peppy player. Each genre has its own radio playlist for each supported language.
 
 1. **News**. News and sport stations.
 2. **Culture**. Science and talk-show stations.
