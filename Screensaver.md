@@ -6,12 +6,12 @@ The Screensaver type can be chosen from the following items:
 
 1. **Clock**.
 2. **Logo**.
-3. **Slideshow**.
+3. **Slideshow** (default).
 4. **VU Meter**.
 
 The Screensaver delay is the time of inactivity (no user actions) after which screensaver starts. The delay can be one of the following:
 
-1. **1 minute**.
+1. **1 minute** (default).
 2. **3 minutes**.
 3. **Off**.
 
@@ -22,13 +22,15 @@ The Clock screensaver displays the current time using format HH:MM. The clock ch
 </p>
 
 ###Logo Screensaver###
-The Logo Screensaver displays the current radio station logo. It changes logo position on screen every 4 seconds.
+The Logo Screensaver displays the current radio station logo for the Radio mode and current album art for the File Playback mode. It changes image position on screen every 4 seconds.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-2.jpg|alt=saver-2]]
 </p>
 
 ###Slideshow Screensaver###
-This screensaver shows images from the folder ```Peppy/screensaver/slideshow/slides```. It shows images in the loop. The delay between images is 6 seconds. If image doesn't fit to the screen it will be scaled so that the whole image is visible on screen.
+For the Radio mode this screensaver shows images from the folder ```Peppy/screensaver/slideshow/slides```. It shows images in the loop. The delay between images is 6 seconds. If image doesn't fit to the screen it will be scaled so that the whole image is visible on screen. 
+
+For the File Playback mode this screensaver shows images from the album art folder if the folder exists. If the folder doesn't exist it shows images from the ```Peppy/screensaver/slideshow/slides``` folder.
 
 Each release of the Peppy player will have new set of images for slideshow. Peppy releases will be dedicated to the famous artists. The release will be named after that artist. The paintings of that artist will be placed in the slides folder. For example the first release 'Leonardo' is dedicated to Leonardo Da Vinci and there are three his paintings in the slides folder.
 <p align="center">
