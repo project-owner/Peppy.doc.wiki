@@ -4,8 +4,8 @@ The Peppy player configuration file is located in the root folder ```Peppy/confi
 The properties in this section allow to define screen information.
 ```
 [screen.info]
-width = 480
-height = 320
+width = 320
+height = 240
 depth = 32
 frame.rate = 30
 ```
@@ -15,43 +15,47 @@ The property ```frame.rate``` defines the screen frame rate. 30 frames per secon
 This section contains properties which can switch on/off different functionality in Peppy player.
 ```
 [usage]
+use.touchscreen = True
+use.mouse = False
 use.lirc = True
-use.rotary.encoders = True
+use.rotary.encoders = False
 use.web = True
 use.logging = False
 ```
+During debugging using VNC server/client the property **use.touchscreen** should be set to False.
 
 ####audio####
 Peppy software supports two audio players **mpd** and **mplayer**. The following settings should be defined in ```audio``` section for **mpd** player:
 ```
 [audio]
-server.folder = FOLDER_NAME_WHERE_YOUR_MPD_PLAYER_LOCATED  e.g. C:\\mpd-0.17.4-win32\\bin
+server.folder = FOLDER_NAME_WHERE_YOUR_AUDIO_PLAYER_LOCATED  e.g. C:\mpd-0.17.4-win32\bin
 server.command = mpd mpd.conf
-client.name = mpc
+client.name = mpdsocket
+music.folder = MUSIC_FOLDER. This property is required for 'mpd' player. It should be the same as defined in mpd.conf e.g. C:\music
 ```
-This section defines the folder name where **mpd** player is located. It also defines the command used to start this player. And finally client name can be specified here as well. The folder information is required only if Peppy player is running on Windows platform. On Linux platforms the player folder should be available through the PATH environment variable.
-The **client.name** for **mpd** player can be one of the following values:
-* **mpc** - all mpd commands in this case will be piped to **mpd** through **mpc**.
-* **mpcsocket** - this property activates the code which sends commands directly to the TCP/IP socket of the **mpd** server.
+This section defines the folder name where audio player is located. It also defines the command used to start the player.
+The **client.name** for **mpd** player:
+* **mpdsocket** - this client sends commands directly to the TCP/IP socket of the **mpd** server.
 
-Here is the example of setting **mplayer** settings:
-```
-[audio]
-server.folder = FOLDER_NAME_WHERE_YOUR_MPLAYER_LOCATED  e.g. C:\\mplayer-svn-37551-2
-server.command = mplayer -af volnorm=2:0.75 -idle -slave -nofontconfig -quiet
-client.name = mplayer
-```
+The **client.name** for **mplayer** player:
+* **mplayer** - this client sends commands to **mpplayer** using OS pipe.
+
+The examples of settings in this section of the configuration file can be found in the corresponding wiki section for each player.
 
 ####current####
-The properties in this section define which playlist will be loaded and which radio station will start playing upon system startup. This section will be updated by the Peppy player during system shutdown.
+This is dynamic section. It will be updated by the Peppy player during system shutdown. Therefore user should not change these settings manually as they will be overwritten during shutdown process. By default all settings are blank 
 ```
 [current]
-mode = radio
-language = en_us
-playlist = news
-station = 0
-screensaver = slideshow
-screensaver.delay = delay.1
+mode = 
+language = 
+playlist = 
+station = 
+screensaver = 
+screensaver.delay = 
+volume = 
+folder = 
+file = 
+track.time = 
 ```
 
 ####web.server####
@@ -67,7 +71,8 @@ The colors in this section define the color scheme of the whole UI.
 [colors]
 color.web.bgr = 0,38,40
 color.dark = 0,70,75
-color.medium = 70,110,120
+color.dark.light = 20,90,100
+color.medium = 70,140,150
 color.bright = 160,190,210
 color.contrast = 255,190,120
 color.logo = 20,190,160
@@ -81,7 +86,7 @@ font.name = FiraSans.ttf
 ```
 
 ####previous####
-This section contains properties which define station numbers for each genre. It is updated upon system shutdown. If you switch to new genre the last played station from that genre will start playing.
+This section contains properties which define radio station numbers for each genre. It is updated upon system shutdown. If you switch to new genre the last played station from that genre will start playing.
 ```
 [previous]
 news = 0
@@ -100,10 +105,10 @@ The properties in these sections define the order of menu items in different scr
 ```
 [order.home.menu]
 radio = 1
-screensaver = 2
-language = 3
-about = 4
-hard.drive = 5
+audio-files = 2
+screensaver = 3
+language = 4
+about = 5
 stream = 6
 ```
 ```
@@ -130,6 +135,7 @@ contemporary = 9
 clock = 1
 logo = 2
 slideshow = 3
+vumeter = 4
 ```
 ```
 [order.screensaver.delay.menu]
