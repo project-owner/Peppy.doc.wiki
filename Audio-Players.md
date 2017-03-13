@@ -6,7 +6,7 @@ The following table lists the functionality available on different platforms for
 |:--------------|:-----------:|:-----------:|:-------------:|:---------------:|
 | Web Radio     | x           | x           | x             | x               |
 | File Playback | x           | x           | x             | x               |
-| UTF-8 Support | x           |             | x             |                 |
+| Support for UTF-8 filenames | x           |             | x             |                 |
 | VU Meter Screensaver | x           |            |              |                |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
