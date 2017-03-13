@@ -43,6 +43,7 @@ The **client.name** for **mplayer** player:
 The examples of settings in this section of the configuration file can be found in the corresponding wiki section for each player.
 
 ####file.browser####
+This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File Player). Here are the default properties:
 ```
 [file.browser]
 audio.file.extensions = mp3, flac, wav, ape
@@ -51,6 +52,12 @@ cover.art.folders = covers, artwork, scans, art
 auto.play.next.track = True
 cyclic.playback = True
 ```
+* **audio.file.extensions** - only files with extensions listed in this property will be displayed in the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File Browser).
+* **folder.images** - file names listed in this property define album art images which will be displayed in the [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File Player)
+* **cover.art.folders** - this property lists folder names which will be used by Slideshow screensaver. The screensaver will display all images from these folders in the loop.
+* **auto.play.next.track** - starts playing next track automatically if **True**.
+* **cyclic.playback** - starts playing the first track automatically if **True**.
+
 ####current####
 This is dynamic section. It will be updated by the Peppy player during system shutdown. Therefore user should not change these settings manually as they will be overwritten during shutdown process. By default all settings are blank 
 ```
