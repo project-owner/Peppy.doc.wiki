@@ -3,10 +3,11 @@ The Home screen serves the dispatching purpose. Through this screen you can tran
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home.png|alt=home]]
 </p>
 * [**Radio**](https://github.com/project-owner/Peppy.doc/wiki/Station). Switch to the Radio Station screen.
+* [**Audio Files**](https://github.com/project-owner/Peppy.doc/wiki/File Player). Switch to the File Playback Screen.
 * [**Screensaver**](https://github.com/project-owner/Peppy.doc/wiki/Screensaver). Open the screen for managing screensaver settings.
 * [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language). Brings the screen where language can be selected.
 * [**About**](https://github.com/project-owner/Peppy.doc/wiki/About). Shows the About screen with application info.
 
-The greyed-out buttons are not implemented yet.
+The Stream functionality is not implemented yet.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio Station)
