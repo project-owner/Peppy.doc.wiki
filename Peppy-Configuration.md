@@ -42,6 +42,15 @@ The **client.name** for **mplayer** player:
 
 The examples of settings in this section of the configuration file can be found in the corresponding wiki section for each player.
 
+####file.browser####
+```
+[file.browser]
+audio.file.extensions = mp3, flac, wav, ape
+folder.images = folder.jpg, folder.png, cover.jpg, cover.png, front.jpg, front.png
+cover.art.folders = covers, artwork, scans, art
+auto.play.next.track = True
+cyclic.playback = True
+```
 ####current####
 This is dynamic section. It will be updated by the Peppy player during system shutdown. Therefore user should not change these settings manually as they will be overwritten during shutdown process. By default all settings are blank 
 ```
