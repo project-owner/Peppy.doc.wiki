@@ -1,1 +1,12 @@
+Peppy player can currently leverage two popular media players: ['mpd'](https://github.com/project-owner/Peppy.doc/wiki/mpd) and ['mplayer'](https://github.com/project-owner/Peppy.doc/wiki/mplayer). It can handle these players on Linux and Windows platforms. Peppy player provides GUI for those players running in a headless (no GUI) mode. The support for 'vlc' player will be added in the future releases. Though 'mplayer' can also play video files Peppy player supports only audio functionality.
+
+The following table lists the functionality available on different platforms for all supported audio players.
+
+| Features      | mpd/Linux   | mpd/Windows | mplayer/Linux | mplayer/Windows |
+|:--------------|:-----------:|:-----------:|:-------------:|:---------------:|
+| Web Radio     | x           | x           | x             | x               |
+| File Playback | x           | x           | x             | x               |
+| UTF-8 Support | x           |             | x             |                 |
+| VU Meter Screensaver | x           |            |              |                |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
