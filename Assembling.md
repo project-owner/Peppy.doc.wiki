@@ -1,11 +1,11 @@
 The following images show the assembling process of the hardware components.
 
-1. The frame from the perforated sheets assembled. The power push-button and [power supply](https://github.com/project-owner/Peppy.doc/wiki/Power Supply) installed and wired.
+1. The frame from the perforated sheets assembled. The power push-button and [power supply](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply) installed and wired.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-1.jpg|alt=a-1]]
 </p>
 
-2. [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2) and [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) installed and connected to the [power supply](https://github.com/project-owner/Peppy.doc/wiki/Power Supply).
+2. [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2) and [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) installed and connected to the [power supply](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply).
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-2.jpg|alt=a-2]]
 </p>
@@ -15,12 +15,12 @@ The following images show the assembling process of the hardware components.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-3.jpg|alt=a-3]]
 </p>
 
-4. The GPIO [cable](https://github.com/project-owner/Peppy.doc/wiki/Cabling) with soldered [infrared sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared Sensor) and [rotary encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders) connected to the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) and to the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen).
+4. The GPIO [cable](https://github.com/project-owner/Peppy.doc/wiki/Cabling) with soldered [infrared sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) and [rotary encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) connected to the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) and to the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen).
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-4.jpg|alt=a-4]]
 </p>
 
-5. The [speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers) and [passive radiators](https://github.com/project-owner/Peppy.doc/wiki/Passive Radiators) connected to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware). The [speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers) connected to the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier).
+5. The [speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers) and [passive radiators](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators) connected to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware). The [speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers) connected to the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier).
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-6.jpg|alt=a-6]]
 </p>
