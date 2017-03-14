@@ -12,12 +12,12 @@ Amp+ is ready-to-use right out of the box. You just have to install optional spa
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/pi-spacers.jpg|alt=pi-spacers]]
 </p>
 
-Amp+ has 40-pin connector with pins which protrude through the board and allow to connect any other devices which need GPIO signals. Peppy player leverages that connector on Amp+ to connect another external hardware components: [IR Sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared Sensor), [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders) and [Touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen). Just remember that [pins used by Amp+](https://support.hifiberry.com/hc/en-us/articles/205376201-GPIO-usage-of-HiFiBerry-boards) should not be used by any other component.
+Amp+ has 40-pin connector with pins which protrude through the board and allow to connect any other devices which need GPIO signals. Peppy player leverages that connector on Amp+ to connect another external hardware components: [IR Sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor), [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) and [Touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen). Just remember that [pins used by Amp+](https://support.hifiberry.com/hc/en-us/articles/205376201-GPIO-usage-of-HiFiBerry-boards) should not be used by any other component.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/pi-amp.jpg|alt=pi-amp]]
 </p>
 
-After attaching Amp+ to GPIO connector on Raspberry Pi 2 some software configuration should be done to make Amp+ work properly. The details of that process will be covered in the separate [chapter](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry Amp).
+After attaching Amp+ to GPIO connector on Raspberry Pi 2 some software configuration should be done to make Amp+ work properly. The details of that process will be covered in the separate [chapter](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp).
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen)
