@@ -1,4 +1,4 @@
-**File Browser** screen allows to navigate through the file system and select audio files for playback. The screen can be opened from the [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File Player) screen and consists of the following components:
+**File Browser** screen allows to navigate through the file system and select audio files for playback. The screen can be opened from the [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player) screen and consists of the following components:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb.png|alt=fb]]
 </p>
@@ -16,4 +16,4 @@ Here are the button assignments for the **Navigation Menu**.
 | Back to File Player | Back               | Esc      | Go back to the File Player |
 | Next Page     | >>                       | Page Up   | Switch to the next page |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio Genres) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File Player)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
