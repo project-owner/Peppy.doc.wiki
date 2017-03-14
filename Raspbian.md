@@ -14,6 +14,7 @@ sudo raspi-config
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/rc-1.png|alt=rc-1]]
 </p>
 I used the following menu items from the raspi-config program:
+
 * Expanded Filesystem (1) so that the whole space on the SD flash card would be available.
 * Changed Boot options (3) for booting to console with autologin rather than to the desktop which is default option.
 * Changed timezone settings (5)
