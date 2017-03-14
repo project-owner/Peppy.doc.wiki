@@ -46,4 +46,4 @@ To use file playback functionality with 'mpd' the property **music.folder** in *
 
 Peppy player doesn't update mpd's dictionary. Therefore don't forget to run command '**mpc update**' whenever new folder/file was added to the music directory.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
