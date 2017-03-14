@@ -16,7 +16,7 @@ The details about installation and configuration of each software component will
 * **[Audio Player](https://github.com/project-owner/Peppy.doc/wiki/Audio-Player)**
 * **[Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)**
 
-###Software Tools###
+### Software Tools
 Here are the main Software Tools which were used for Peppy player development:
 
 1. **[Eclipse](https://www.eclipse.org/)**. This is popular IDE for Software Development.
