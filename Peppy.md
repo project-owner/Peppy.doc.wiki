@@ -10,7 +10,7 @@ Make sure that Peppy player is working:
 ```
 sudo python peppy.py
 ```
-When Peppy player starts in invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy Configuration) ```config.txt```.
+When Peppy player starts in invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) ```config.txt```.
 
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
@@ -31,4 +31,4 @@ To disable all booting messages during startup remove properties ```fbcon=map:10
 dwc_otg.lpm_enable=0 console=ttyAMA0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pylirc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy Configuration)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pylirc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
