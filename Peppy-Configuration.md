@@ -1,6 +1,6 @@
 The Peppy player configuration file is located in the root folder ```Peppy/config.txt```. This file contains properties which can control different areas of the player functionality. Some properties in this file are updated by the player during the shutdown operation. Therefore any manual settings for these properties can be overwritten by the player. The following paragraphs explain the meaning of the properties and their default values.
 
-####screen.info####
+#### screen.info
 The properties in this section allow to define screen information.
 ```
 [screen.info]
@@ -11,7 +11,7 @@ frame.rate = 30
 ```
 The property ```frame.rate``` defines the screen frame rate. 30 frames per second is the default value. This property affects the animation speed of the scrolling title.
 
-####usage####
+#### usage
 This section contains properties which can switch on/off different functionality in Peppy player.
 ```
 [usage]
@@ -24,7 +24,7 @@ use.logging = False
 ```
 During debugging using VNC server/client the property **use.touchscreen** should be set to False.
 
-####audio####
+#### audio
 Peppy software supports two audio players **mpd** and **mplayer**. The following settings should be defined in ```audio``` section for **mpd** player:
 ```
 [audio]
@@ -42,7 +42,7 @@ The **client.name** for **mplayer** player:
 
 The examples of settings in this section of the configuration file can be found in the corresponding wiki section for each player.
 
-####file.browser####
+#### file.browser
 This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Here are the default properties:
 ```
 [file.browser]
@@ -58,7 +58,7 @@ cyclic.playback = True
 * **auto.play.next.track** - starts playing next track automatically if **True**.
 * **cyclic.playback** - starts playing the first track automatically if **True**.
 
-####current####
+#### current
 This is dynamic section. It will be updated by the Peppy player during system shutdown. Therefore user should not change these settings manually as they will be overwritten during shutdown process. By default all settings are blank 
 ```
 [current]
@@ -74,14 +74,14 @@ file =
 track.time = 
 ```
 
-####web.server####
+#### web.server
 The only property necessary to configure web server is the port number. The host IP address will be detected by the Peppy player automatically.
 ```
 [web.server]
 http.port = 8000
 ```
 
-####colors####
+#### colors
 The colors in this section define the color scheme of the whole UI.
 ```
 [colors]
@@ -94,14 +94,14 @@ color.contrast = 255,190,120
 color.logo = 20,190,160
 ```
 
-####font####
+#### font
 The font for Peppy player is located in folder ```Peppy/font/```. It can be changed for any other font and its name should be defined here. This allows to switch between fonts placed in that folder.
 ```
 [font]
 font.name = FiraSans.ttf
 ```
 
-####previous####
+#### previous
 This section contains properties which define radio station numbers for each genre. It is updated upon system shutdown. If you switch to new genre the last played station from that genre will start playing.
 ```
 [previous]
@@ -116,7 +116,7 @@ rock = 0
 contemporary = 0
 ```
 
-####order sections####
+#### order sections
 The properties in these sections define the order of menu items in different screens.
 ```
 [order.home.menu]
