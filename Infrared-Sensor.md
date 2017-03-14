@@ -17,4 +17,4 @@ The front panel of the Peppy player is made of the black opaque acrylic glass wh
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/ir-3.jpg|alt=ir-3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Power Supply) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Rotary Encoders)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders)
