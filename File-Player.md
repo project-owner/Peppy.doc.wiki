@@ -6,7 +6,7 @@ When **'Audio File'** mode was selected from the [Home](https://github.com/proje
 To proceed to the [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) either **OK** button should be clicked on the Remote Control or CD image should be tapped on touchscreen.
 
 ###File Playback Screen###
-After selecting audio file in the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) the file starts playing and control transfers to the File Playback screen, which has the following components:
+After selecting audio file in the [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) the file starts playing and control transfers to the File Playback screen, which has the following components:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fp-2.png|alt=fp-2]]
 </p>
