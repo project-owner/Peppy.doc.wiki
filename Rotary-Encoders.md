@@ -15,4 +15,4 @@ The RE used for Peppy player have push-button functionality. One push-button ser
 
 The usage of REs don't need any changes in the system configuration files. Peppy software handles all RE functionality.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Infrared Sensor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other Control Devices)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
