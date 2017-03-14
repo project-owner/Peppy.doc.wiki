@@ -13,4 +13,4 @@ After switching to new language all UI labels will be displayed using that new l
 
 There is just one font in the player which is used to display text - [FiraSans.ttf](https://github.com/mozilla/Fira/tree/master/ttf). This font supports all four languages used in player - English, German, French and Russian.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
