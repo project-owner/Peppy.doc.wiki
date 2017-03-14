@@ -3,4 +3,4 @@ Python comes with [Raspbian](https://github.com/project-owner/Peppy.doc/wiki/Ras
 sudo ln -s -f /usr/bin/python3.4 /usr/bin/python
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry Amp) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pygame)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pygame)
