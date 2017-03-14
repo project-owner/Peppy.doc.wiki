@@ -9,6 +9,7 @@ The speaker which passed these filtering criteria was car speaker [Sony XS-GTF10
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/sp-1.jpg|alt=sp-1]]
 </p>
 The high frequencies are provided by the separate twitter sitting in the center of the speaker. Each speaker can be easily mounted on case with four screws which come with speaker.
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/sp-2.jpg|alt=sp-2]]
 </p>
@@ -18,4 +19,4 @@ The speaker and grill are attached to the body by the same screws.
 </p>
 While connecting speakers to Amp+ remember that the signal has polarity (+ and -). Therefore positive and negative pins on the speakers should be connected to the corresponding signals on the Amp+ module.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive Radiators)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
