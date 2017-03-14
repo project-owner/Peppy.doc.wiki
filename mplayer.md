@@ -1,9 +1,9 @@
-###Installation###
+### Installation
 For Linux platform (e.g. Raspbian) the following command installs 'mplayer' in folder /usr/bin
 ```
 sudo apt-get install mplayer2
 ```
-###Configuration###
+### Configuration
 The following example shows parameters which should be added to the **audio** section of the **config.txt** file in order to use **mplayer** on Linux platform:
 ```
 [audio]
