@@ -19,7 +19,7 @@ http://kidspublicradio2.got.net:8000/lullaby
 http://kidspublicradio2.got.net:8000/pipsqueaks
 ```
 
-###Station Index##
+### Station Index
 The number after the comment character defines the order of the radio station in the station menu. The station logo image which is located in the same folder as playlist file should be named after this number. For example for the playlist shown above there are two images for the station logos:
 ```
 /home/pi/Peppy/stations/en_us/children/0.png
@@ -27,10 +27,10 @@ The number after the comment character defines the order of the radio station in
 ```
 The station logo image can be of any size. The images for the default stations have resolution 200*200 pixels.
 
-###Station Name###
+### Station Name
 This name will be displayed in the title bar on the Station Screen. If the name needs character set other than ASCII then the playlist file should be saved in UTF-8 encoding.
 
-###The URL to station stream###
+### The URL to station stream
 The Peppy player will send this URL to audio player (e.g. Mpd) for playback when corresponding station will be selected in the Station Menu.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI)
