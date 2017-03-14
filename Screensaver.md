@@ -46,4 +46,4 @@ This screensaver displays volume level in a form of traditional VU Meter. There 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-4.jpg|alt=saver-4]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Language) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Language) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
