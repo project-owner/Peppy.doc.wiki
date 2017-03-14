@@ -8,4 +8,5 @@ Also you can [buy](https://www.amazon.com/CanaKit-Raspberry-Complete-Starter-9-I
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/sd.jpg|alt=rpi-2]]
 </p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Hardware) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Amplifier)
