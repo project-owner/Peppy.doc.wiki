@@ -1,4 +1,4 @@
-###Installation###
+### Installation
 For Linux platform (e.g. Raspbian) the following command installs 'mpd' player in folder /usr/bin
 ```
 sudo apt-get install mpd
@@ -8,7 +8,7 @@ For debugging and updating 'mpd' dictionary it's recommended to install 'mpc' as
 sudo apt-get install mpc
 ```
 
-###Configuration###
+### Configuration
 Set 'mpd' mixer type to 'software' to control volume from Peppy UI. For that uncomment the line with mixer_type in file /etc/mpd.conf:
 ```
 audio_output {
@@ -41,7 +41,8 @@ server.command = mpd mpd.conf
 client.name = mpdsocket
 music.folder = C:\music
 ```
-###Usage###
+
+### Usage
 To use file playback functionality with 'mpd' the property **music.folder** in **config.txt** should be set to the same value as property **music_directory** in **mpd.conf** file.
 
 Peppy player doesn't update mpd's dictionary. Therefore don't forget to run command '**mpc update**' whenever new folder/file was added to the music directory.
