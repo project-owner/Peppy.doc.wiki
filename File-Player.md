@@ -3,6 +3,7 @@ When **'Audio File'** mode was selected from the [Home](https://github.com/proje
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fp-1.png|alt=fp-1]]
 </p>
+
 To proceed to the [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) either **OK** button should be clicked on the Remote Control or CD image should be tapped on touchscreen.
 
 ###File Playback Screen###
