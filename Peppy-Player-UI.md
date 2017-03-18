@@ -1,4 +1,4 @@
-There are six screens in Pappy player. Each screen will be discussed in detail in the corresponding chapters.
+There are eight screens in Pappy player. Each screen will be discussed in detail in the corresponding chapters.
 
 1. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 2. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
@@ -6,6 +6,8 @@ There are six screens in Pappy player. Each screen will be discussed in detail i
 4. [**Genre**](https://github.com/project-owner/Peppy.doc/wiki/Genre)
 5. [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language)
 6. [**Screensaver**](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
+7. [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
+8. [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
 
 The possible transitions between screens can be found in the following image.
 
