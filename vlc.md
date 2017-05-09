@@ -1,3 +1,11 @@
+### Communication
+
+The communication with 'vlc' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/vlc.png|alt=vlc]]
+</p>
+
 ### Functionality
 
 The following table lists the functionality available from 'vlc' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
