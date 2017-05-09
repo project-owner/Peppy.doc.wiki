@@ -9,7 +9,9 @@ Make sure that Peppy player is working:
 ```
 sudo python peppy.py
 ```
-When Peppy player starts it invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) ```config.txt```.
+You can run this command using VNC connection.
+
+When Peppy player starts it launches audio player which in turn starts playing the current radio station defined in Peppy's configuration file.
 
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
