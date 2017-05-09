@@ -1,3 +1,26 @@
+### Installation
+
+Before installing 'vlc' player make sure that you updated your system. Otherwise you can face issues during player installation.
+```
+sudo apt-get update
+```
+To install 'vlc' player on Linux platform (e.g. Raspbian) run the following command:
+```
+sudo apt-get install vlc
+```
+That will install the player in folder /usr/bin.
+
+In addition to the 'vlc' player itself the Python binding library should be installed as well. It will alow Peppy Player to talk to the 'vlc' player using Python. To install vlc Python binding run the following commands:
+```
+sudo git clone https://github.com/oaubert/python-vlc.git
+cd python-vlc
+sudo python setup.py install
+```
+In case of successful installation the following command executed from the Python's prompt should not cause any exception:
+```
+>> import vlc
+```
+
 ### Communication
 
 The communication with 'vlc' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
