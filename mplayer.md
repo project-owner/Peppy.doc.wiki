@@ -40,7 +40,10 @@ The following table lists the functionality available from 'mplayer' on differen
 | Web Radio     | x             | x               |
 | File Playback | x             | x               |
 | m3u Playlist  | x             | x               |
+| cue Playlist  |               |                 |
+| Streaming Server  |       |           |  
 | Streaming Client  | x         | x               |
 | Support for UTF-8 filenames | x       | x       |
+| VU Meter Screensaver |     |             |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
