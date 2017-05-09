@@ -55,4 +55,19 @@ The communication with 'mpd' player includes commands which UI sends to the play
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpd-client.png|alt=mpd-client]]
 </p>
 
+### Functionality
+
+The following table lists the functionality available from 'mpd' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
+
+| Features      | mpd/Linux   | mpd/Windows |
+|:--------------|:-----------:|:-----------:|
+| Web Radio     | x           | x           |
+| File Playback | x           | x           |
+| m3u Playlist  | x           | x           |
+| cue Playlist  | x           | x           |
+| Streaming Server  | x       | x           |
+| Streaming Client  | x       | x           |
+| Support for UTF-8 filenames | x           |
+| VU Meter Screensaver | x    |             |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
