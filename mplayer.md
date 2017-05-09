@@ -22,4 +22,13 @@ server.command = mplayer -af volnorm=2:0.75 -idle -slave -nofontconfig -quiet -m
 client.name = mplayer
 music.folder = 
 ```
+
+### Communication
+
+The communication with 'mplayer' includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mplayer.png|alt=mplayer]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
