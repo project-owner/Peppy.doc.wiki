@@ -15,8 +15,10 @@ The following table lists the functionality available from 'vlc' on different pl
 | Web Radio     | x           | x           |
 | File Playback | x           | x           |
 | m3u Playlist  | x           | x           |
+| cue Playlist  |             |             | 
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
 | Support for UTF-8 filenames | x           | x   |
+| VU Meter Screensaver |      |             |  
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mplayer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
