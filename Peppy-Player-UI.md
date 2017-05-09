@@ -1,4 +1,4 @@
-There are eight screens in Pappy player. Each screen will be discussed in detail in the corresponding chapter.
+There are nine screens in Pappy player. Each screen will be discussed in detail in the corresponding chapter.
 
 1. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 2. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
