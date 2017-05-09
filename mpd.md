@@ -47,4 +47,12 @@ To use file playback functionality with 'mpd' the property **music.folder** in *
 
 Peppy player doesn't update mpd's dictionary. Therefore don't forget to run command '**mpc update**' whenever new folder/file was added to the music directory.
 
+### Communication
+
+The communication with 'mpd' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpd-client.png|alt=mpd-client]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
