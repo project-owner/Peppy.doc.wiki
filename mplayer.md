@@ -31,4 +31,16 @@ The communication with 'mplayer' includes commands which UI sends to the player 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mplayer.png|alt=mplayer]]
 </p>
 
+### Functionality
+
+The following table lists the functionality available from 'mplayer' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
+
+| Features      | mplayer/Linux | mplayer/Windows |
+|:--------------|:-------------:|:---------------:|
+| Web Radio     | x             | x               |
+| File Playback | x             | x               |
+| m3u Playlist  | x             | x               |
+| Streaming Client  | x         | x               |
+| Support for UTF-8 filenames | x       | x       |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
