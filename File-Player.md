@@ -24,4 +24,4 @@ When current track finishes playing next track starts playing automatically if p
 
 Playlists are not supported in the current implementation of the File Player.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
