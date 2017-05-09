@@ -2,11 +2,15 @@ Peppy player can currently leverage two popular media players: ['mpd'](https://g
 
 The following table lists the functionality available on different platforms for all supported audio players.
 
-| Features      | mpd/Linux   | mpd/Windows | mplayer/Linux | mplayer/Windows |
-|:--------------|:-----------:|:-----------:|:-------------:|:---------------:|
-| Web Radio     | x           | x           | x             | x               |
-| File Playback | x           | x           | x             | x               |
-| Support for UTF-8 filenames | x           |             | x             |                 |
-| VU Meter Screensaver | x           |            |              |                |
+| Features      | mpd/Linux   | mpd/Windows | mplayer/Linux | mplayer/Windows | vlc/Linux | vlc/Windows |
+|:--------------|:-----------:|:-----------:|:-------------:|:---------------:|:---------:|:-----------:|
+| Web Radio     | x           | x           | x             | x               | x         | x           |
+| File Playback | x           | x           | x             | x               | x         | x           |
+| m3u Playlist  | x           | x           | x             | x               | x         | x           |
+| cue Playlist  | x           | x           |               |                 |           |             |
+| Streaming Server  | x       | x           |               |                 | x         | x           |
+| Streaming Client  | x       | x           | x             | x               | x         | x           |
+| Support for UTF-8 filenames | x           |               | x               | x         | x           | x   |
+| VU Meter Screensaver | x    |             |               |                 |           |             |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
