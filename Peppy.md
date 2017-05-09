@@ -3,14 +3,13 @@ Download Peppy software component from [github](https://github.com/project-owner
 cd /home/pi
 mkdir Peppy
 cd Peppy
-git init
-git pull https://github.com/project-owner/Peppy.git
+git clone https://github.com/project-owner/Peppy.git
 ```
 Make sure that Peppy player is working:
 ```
 sudo python peppy.py
 ```
-When Peppy player starts in invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) ```config.txt```.
+When Peppy player starts it invokes Mpc client which in turn launches Mpd player. It should start playing the current radio station defined in Peppy's [configuration file](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) ```config.txt```.
 
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
