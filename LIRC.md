@@ -31,4 +31,4 @@ dtoverlay=lirc-rpi,gpio_in_pin=23
 ```
 If you don't provide pin number the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) will not work because it's using GPIO pin #18. LIRC is using the same pin by default. 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mplayer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
