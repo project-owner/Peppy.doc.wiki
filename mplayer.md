@@ -46,4 +46,4 @@ The following table lists the functionality available from 'mplayer' on differen
 | Support for UTF-8 filenames | x       | x       |
 | VU Meter Screensaver |     |             |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/vlc)
