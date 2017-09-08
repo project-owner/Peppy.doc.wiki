@@ -13,7 +13,7 @@ The details about installation and configuration of each software component will
 * **[Pygame](https://github.com/project-owner/Peppy.doc/wiki/Pygame)**
 * **[LIRC](https://github.com/project-owner/Peppy.doc/wiki/LIRC)**
 * **[PyLIRC](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)**
-* **[Audio Player](https://github.com/project-owner/Peppy.doc/wiki/Audio-Player)**
+* **[Audio Player](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players)**
 * **[Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)**
 
 ### Software Tools
