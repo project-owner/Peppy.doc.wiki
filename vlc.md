@@ -13,7 +13,7 @@ That will install the player in folder /usr/bin.
 In addition to the 'vlc' player itself the Python binding library should be installed as well. It will alow Peppy Player to talk to the 'vlc' player using Python. To install vlc Python binding run the following commands:
 ```
 sudo git clone https://github.com/oaubert/python-vlc.git
-cd python-vlc
+cd python-vlc/generated/2.2
 sudo python setup.py install
 ```
 In case of successful installation the following command executed from the Python's prompt should not cause any exception:
