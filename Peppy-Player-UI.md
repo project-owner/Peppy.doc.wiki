@@ -2,13 +2,13 @@ There are nine screens in Pappy player. Each screen will be discussed in detail 
 
 1. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 2. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
-3. [**Station**](https://github.com/project-owner/Peppy.doc/wiki/Station)
-4. [**Genre**](https://github.com/project-owner/Peppy.doc/wiki/Genre)
+3. [**Radio Player**](https://github.com/project-owner/Peppy.doc/wiki/Station)
+4. [**Radio Genre**](https://github.com/project-owner/Peppy.doc/wiki/Genre)
 5. [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language)
 6. [**Screensaver**](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
 7. [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
 8. [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
-9. [**Audiobooks**](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks)
+9. [**Audiobooks player**](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks)
 10. [**Stream**](https://github.com/project-owner/Peppy.doc/wiki/Stream)
 
 The possible transitions between screens can be found in the following image.
