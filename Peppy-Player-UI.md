@@ -8,7 +8,8 @@ There are nine screens in Pappy player. Each screen will be discussed in detail 
 6. [**Screensaver**](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
 7. [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
 8. [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
-9. [**Stream**](https://github.com/project-owner/Peppy.doc/wiki/Stream)
+9. [**Audiobooks**](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks)
+10. [**Stream**](https://github.com/project-owner/Peppy.doc/wiki/Stream)
 
 The possible transitions between screens can be found in the following image.
 
