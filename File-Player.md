@@ -22,4 +22,4 @@ To switch to the volume slider the speaker button should be clicked. To switch b
 
 When current track finishes playing next track starts playing automatically if property **auto.play.next.track** in config.txt is **True**. Whenever last track in the folder finishes playing the first track starts playing automatically if property **cyclic.playback** is **True** in config.txt.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-player)
