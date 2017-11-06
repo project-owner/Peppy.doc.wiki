@@ -1,0 +1,46 @@
+For Audiobooks functionality Peppy Player leverages such web sites as loyalbooks.com, librivox.org, archive.org and audiokniga.club.
+
+### Audiobooks Menu
+
+Depending on the current language the book menu will display books in the corresponding language. The following screenshots demo books menu (screen resolution 480*320).
+
+Here is the example of menu with books in English:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-en.png|en]]
+</p>
+
+Menu with audiobooks in German:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-de.png|en]]
+</p>
+
+Next screenshot shows menu with audiobooks in French:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-fr.png|en]]
+</p>
+
+Here is the example of menu with books in Russian.
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-ru.png|en]]
+</p>
+
+The following image shows the structure of the items in the book menu:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book.png|en]]
+</p>
+
+It's possible to jump to the particular page in the book menu by typing page number either on the remote control or the keyboard. The touchscreen currently supports only sequential page access.
+
+### Audiobooks Player
+
+The book playback starts right after selecting the book in the books menu. The following screenshots demo the playback of the books in different languages (screen resolution 320*240):
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book-player.png|en]]
+</p>
+
+To open the book track menu either the book cover should be touched (in case of touchscreen) or OK button should be clicked on the remote control. The track menu allows to select the particular book track (screen resolution 480*320):
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book-tracks.png|en]]
+</p>
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
