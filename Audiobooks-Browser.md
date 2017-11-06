@@ -10,4 +10,4 @@ After clicking on the Audiobooks item in the Home menu player shows main book me
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/author-books.png|author]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
