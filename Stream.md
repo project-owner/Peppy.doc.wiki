@@ -67,4 +67,4 @@ stream.server.port = 8080
 ```
 In this case Peppy web client will open one connection to Peppy web server (e.g. port 8000) for UI control and another to streaming server (e.g. port 8080) for audio playback. This will allow to playback lossless FLAC streams in browser. Currently only Firefox 51.0 (or higher) can playback streams this way (with two ports). Because of CORS restrictions (using two different ports) Chrome currently doesn't allow audio playback in Peppy web client.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
