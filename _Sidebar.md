@@ -40,6 +40,7 @@
     * [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
     * [File Player](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
     * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
+    * [Audiobooks Browser](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
     * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Screensaver](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
