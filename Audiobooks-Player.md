@@ -43,4 +43,4 @@ To open the book track menu either the book cover should be touched (in case of 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book-tracks.png|en]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Stream)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
