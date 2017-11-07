@@ -1,8 +1,5 @@
-Download Peppy software component from [github](https://github.com/project-owner/Peppy):
+Download Peppy software component from [github](https://github.com/project-owner/Peppy) by running in /home/pi:
 ```
-cd /home/pi
-mkdir Peppy
-cd Peppy
 git clone https://github.com/project-owner/Peppy.git
 ```
 Make sure that Peppy player is working:
