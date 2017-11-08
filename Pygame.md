@@ -6,7 +6,7 @@ You shouldn't see any exceptions. If you'll see import exception that means ther
 
 The [Raspbian Jessie](https://github.com/project-owner/Peppy.doc/wiki/Raspbian) has some incompatibility issues with SDL 2.x used by Pygame. That makes the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) unusable. The workaround is to get SDL 1.2 from the previous Raspbian version - Wheezy. How to do that was explained [here](https://learn.adafruit.com/adafruit-2-4-pitft-hat-with-resistive-touchscreen-mini-kit/pitft-pygame-tips).
 
-The workaround is to create and run the script [installsdl.sh](https://github.com/project-owner/Peppy.doc/blob/master/files/installsdl.sh):
+The workaround is to create and run the script file. All files which can be found on the Internet have 'stable' for the Linux version in that file. I had the issue with it - the SDL update didn't come through. So I changed that to 'jessie' and that resolved the issue. Here is the modified file [installsdl.sh](https://github.com/project-owner/Peppy.doc/blob/master/files/installsdl.sh). Create that file (e.g. in /home/pi folder), make it executable and run it:
 ```
 sudo chmod +x installsdl.sh
 sudo ./installsdl.sh
