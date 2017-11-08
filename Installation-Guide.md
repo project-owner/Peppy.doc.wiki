@@ -98,7 +98,7 @@ sudo python setup.py install
 
 ### Configure HiFiBerry Amp
 
-Configure amplifier driver by adding the following line to the file /boot/config.txt:
+Configure amplifier driver by adding new line to the file /boot/config.txt:
 ```
 sudo nano /boot/config.txt
 ```
