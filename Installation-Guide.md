@@ -2,7 +2,7 @@
 
 This guide assumes that the following hardware is in use:
 * Raspberry Pi 3 (the steps for Pi 2 should be the same but it was not tested)
-* Adafruit 3.5" PiTFT Touchscreen with resolution 420x320
+* Adafruit 3.5" PiTFT Touchscreen with resolution 480x320
 * HiFiBerry Amp+ amplifier. Speakers connected to amplifier.
 * IR sensor attached to GPIO pin 23 (optional)
 * Rotary encoders connected to GPIO (optional)
