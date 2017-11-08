@@ -28,6 +28,7 @@
     * [Pylirc](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
     * [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
     * [Radio Playlists](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists)
+    * [Quick Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Quick-Installation-Guide)
 * [Peppy Configuration](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
     * [config.txt](https://github.com/project-owner/Peppy.doc/wiki/config.txt)
     * [players.txt](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
