@@ -6,7 +6,7 @@
 
 If folder contains one of the image files listed in the property **folder.images** then that image will be scaled down and displayed as folder icon in the Folder/File menu. If folder doesn't have such images then the default **folder** icon will be displayed instead.
 
-Here are the button assignments for the **Navigation Menu**.
+### Navigation
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
 |:---------|:--------------|:------------------------:|:--------:|:------------|
