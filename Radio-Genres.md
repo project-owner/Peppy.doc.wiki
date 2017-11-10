@@ -24,7 +24,7 @@ Three things happen upon genre selection:
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
 |:---------|:--------------|:------------------------:|:--------:|:------------|
-| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
