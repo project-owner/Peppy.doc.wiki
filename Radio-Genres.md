@@ -1,4 +1,4 @@
-There are nine genres in Peppy player. Each genre has its own radio playlist for each supported language.
+There are nine genres in Peppy player. Each genre has its own radio playlist for each supported language. To navigate to the the particular genre use either arrow keys on a remote control or keyboard. To select the genre either touch the button on a touchscreen or press OK button on a remote control or keyboard.
 
 1. **News**. News and sport stations.
 2. **Culture**. Science and talk-show stations.
@@ -19,5 +19,12 @@ Three things happen upon genre selection:
 1. Player switches to the corresponding playlist. 
 2. The previously saved station for the selected genre will be loaded from the configuration file.
 3. Player switches to [Station](https://github.com/project-owner/Peppy.doc/wiki/Station) screen and starts playing the station selected in the previous step.
+
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
+|:---------|:--------------|:------------------------:|:--------:|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
