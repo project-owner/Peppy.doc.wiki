@@ -39,6 +39,7 @@ The following table lists the functionality available from 'vlc' on different pl
 | File Playback | x           | x           |
 | m3u Playlist  | x           | x           |
 | cue Playlist  |             |             | 
+| Audiobooks    | x           | x           |
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
 | Support for UTF-8 filenames | x           | x   |
