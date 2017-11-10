@@ -56,6 +56,6 @@ To open the book track menu either the book cover should be touched (in case of 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book-tracks.png|en]]
 </p>
 
-The buttons in the tracks navigation menu has the same assignments as the buttons on the Audiobooks screendescribed above.
+The buttons in the tracks navigation menu have the same assignments as the buttons on the Audiobooks screen described above.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
