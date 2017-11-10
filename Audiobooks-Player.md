@@ -31,6 +31,19 @@ The following image shows the structure of the items in the book menu:
 
 It's possible to jump to the particular page in the book menu by typing page number either on the remote control or the keyboard. The touchscreen currently supports only sequential page access.
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
+|:---------|:--------------|:------------------------:|:--------:|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | Switch to the previous page |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home          | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home     | Go to Home Screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/abc-icon.png) | Alphabet | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S        | Select book by author |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/new-books-icon.png) | Audiobooks   | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        | Open Audiobooks screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/book-genre-icon.png) | Audiobooks Genre | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        | Open Audiobooks Genre screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space        | Open current player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back to File Player | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | Go back to the File Player |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Next Page     | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up   | Switch to the next page |
+
 ### Audiobooks Player
 
 The book playback starts right after selecting the book in the books menu. The following screenshots demo the playback of the books in different languages (screen resolution 320*240):
