@@ -65,6 +65,7 @@ The following table lists the functionality available from 'mpd' on different pl
 | File Playback | x           | x           |
 | m3u Playlist  | x           | x           |
 | cue Playlist  | x           | x           |
+| Audiobooks    |             |             |
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
 | Support for UTF-8 filenames | x           |
