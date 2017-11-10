@@ -41,6 +41,7 @@ The following table lists the functionality available from 'mplayer' on differen
 | File Playback | x             | x               |
 | m3u Playlist  | x             | x               |
 | cue Playlist  |               |                 |
+| Audiobooks    | x             | x               |
 | Streaming Server  |       |           |  
 | Streaming Client  | x         | x               |
 | Support for UTF-8 filenames | x       | x       |
