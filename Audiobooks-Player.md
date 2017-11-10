@@ -1,4 +1,4 @@
-For Audiobooks functionality Peppy Player leverages such web sites as loyalbooks.com, librivox.org, archive.org and audiokniga.club. HiFiBerry Amp+ amplifier used in Peppy Player doesn't support sample rate 22050 Hz. Therefore the audiobooks with this sample rate will sound like white noise. HiFiBerry MiniAmp amplifier used in µPeppy can handle such audiobooks without any issues.
+For Audiobooks functionality Peppy Player leverages such web sites as loyalbooks.com, librivox.org, archive.org and audioknigi.club. HiFiBerry Amp+ amplifier used in Peppy Player doesn't support sample rate 22050 Hz. Therefore the audiobooks with this sample rate will sound like white noise. HiFiBerry MiniAmp amplifier used in µPeppy can handle such audiobooks without any issues.
 
 ### Audiobooks Menu
 
