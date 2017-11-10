@@ -15,6 +15,13 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 2. **3 minutes**.
 3. **Off**.
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
+|:---------|:--------------|:------------------------:|:--------:|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
+
 ### Clock Screensaver
 The Clock screensaver displays the current time using format HH:MM. The clock changes its position every 4 seconds. New time will be displayed when it changes position.
 <p align="center">
