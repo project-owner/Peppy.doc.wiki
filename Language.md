@@ -13,4 +13,11 @@ After switching to new language all UI labels will be displayed using that new l
 
 There is just one font in the player which is used to display text - [FiraSans.ttf](https://github.com/mozilla/Fira/tree/master/ttf). This font supports all four languages used in player - English, German, French and Russian.
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
+|:---------|:--------------|:------------------------:|:--------:|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
