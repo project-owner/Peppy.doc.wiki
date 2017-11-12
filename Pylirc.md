@@ -46,7 +46,9 @@ The application name **radio** should be specified as a parameter during **pylir
 ```
 self.lirc.init("radio")
 ```
-And finally **power** is the key code received by application in **lirc** event. To simplify event handling Peppy player maps all remote control events to the keyboard keys using dictionary **lirc_keyboard_map** in file **/home/pi/Peppy/event/dispatcher.py**. Here is the example of mapping remote control code **power** to the keyboard key **end**:
+And finally **power** is the key code received by application in **lirc** event. 
+
+To simplify event handling Peppy player maps all remote control events to the keyboard keys using dictionary **lirc_keyboard_map** in file **/home/pi/Peppy/event/dispatcher.py**. Here is the example of mapping remote control code **power** to the keyboard key **end**:
 ```
 "power" : pygame.K_END
 ```
