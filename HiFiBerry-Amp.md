@@ -15,7 +15,12 @@ ctl.!default {
 }
 ```
 
-Either remove or comment out the line ```snd_bcm2835``` in file ```/etc/modules```. That will disable on-board [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2) audio system. Reboot the system:
+Either remove or comment out the line ```dtparam=audio=on``` in file ```/boot/config.txt```. That will disable on-board [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2) audio system: 
+```
+#dtparam=audio=on
+```
+
+Reboot the system:
 ```
 sudo reboot
 ```
