@@ -25,4 +25,39 @@ pi@raspberrypi ~ $ python test-lirc.py
 ['down']
 ```
 
+### How It Works
+
+Separate file **[/etc/lirc/lircrc](https://github.com/project-owner/Peppy.doc/blob/master/files/lircrc)** should be created to support IR remote control in Python applications. Each button used to control application should be defined in that file. Here is the example of button definition:
+```
+begin
+button=KEY_POWER
+prog=radio
+config=power
+end
+```
+Here **begin** and **end** define the boundaries for each button definition.
+
+**KEY_POWER** defines the button code. It should be the same as defined in file **lircd.conf**:
+```
+KEY_POWER 0x48B7
+```
+
+The application name **radio** should be specified as a parameter during **pylirc** initialization in file **/home/pi/Peppy/event/dispatcher.py**:
+```
+self.lirc.init("radio")
+```
+And finally **power** is the key code received by application in **lirc** event. To simplify event handling Peppy player maps all remote control events to the keyboard keys using dictionary **lirc_keyboard_map** in file **/home/pi/Peppy/event/dispatcher.py**. Here is the example of mapping remote control code **power** to the keyboard key **end**:
+```
+"power" : pygame.K_END
+```
+When Peppy player receives remote control event it generates two keyboard events: **key down** and **key up**:
+```
+d[KEY_ACTION] = pygame.KEYDOWN
+event = pygame.event.Event(USER_EVENT_TYPE, **d)
+pygame.event.post(event)
+d[KEY_ACTION] = pygame.KEYUP
+event = pygame.event.Event(USER_EVENT_TYPE, **d)
+pygame.event.post(event)
+```
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/LIRC) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
