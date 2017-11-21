@@ -26,6 +26,14 @@ file.playlist =
 file = 
 track.time = 
 ```
+#### audiobooks
+```
+site = 
+book.title = 
+book.url = 
+book.track.filename = 
+book.time = 
+```
 #### screensaver
 ```
 [screensaver]
