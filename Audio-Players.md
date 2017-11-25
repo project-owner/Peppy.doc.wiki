@@ -1,3 +1,5 @@
 Peppy player can leverage three popular media players: ['mpd'](https://github.com/project-owner/Peppy.doc/wiki/mpd),  ['mplayer'](https://github.com/project-owner/Peppy.doc/wiki/mplayer) and ['vlc'](https://github.com/project-owner/Peppy.doc/wiki/vlc). It can handle these players on Linux and Windows platforms. Peppy player provides GUI for those players running in a headless (no GUI) mode. Though 'mplayer' and 'vlc' can also play video files Peppy player supports only audio functionality.
 
+Only one media player is required for Peppy player. There is no need to install all three players (mpd, mplayer or vlc). That could be done only if you want to compare the functionality of different media players. To choose the particular media player check the functionality tables on the wiki page related to that media player. The table lists different features which are available in Peppy player for each media player. 
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
