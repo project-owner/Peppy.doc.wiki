@@ -20,7 +20,7 @@ Here is what Nadia said about the project:
 
 Here are Lyubo's comments about the project:
 
-> I am a 3D jewelry modeller and my 3D printer is Raspberry based so I was impressed how powerfull is this minicomputer. My old passion is HiFi and since I am a DIY oriented, the Woodware project grab my attention. Now I added a nice online radio player to my home HiFi setup. May be I will make a wooden or acrylic case in the future, but for now I am happy with the "naked" design of the player :)
+> I am a 3D jewelry modeller and my 3D printer is Raspberry based so I was impressed how powerfull is this minicomputer. My old passion is HiFi and since I am a DIY oriented, the Woodware project grabbed my attention. Now I added a nice online radio player to my home HiFi setup. Maybe I will make a wooden or acrylic case in the future, but for now I am happy with the "naked" design of the player :)
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/gallery/b1.jpg|alt=image3]]
