@@ -22,9 +22,19 @@ Three things happen upon genre selection:
 
 ### Navigation
 
-| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
-|:---------|:--------------|:------------------------:|:--------:|:------------|
-| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:--------:|:---------|:------------------------:|:--------:|:--------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/news-icon.png) | News |  |  | news | Switch to News playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/culture-icon.png) | Culture |  |  | culture | Switch to Culture playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/retro-icon.png) | Oldies |  |  | oldies, retro | Switch to Oldies playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/children-icon.png) | Children |  |  | children | Switch to Children playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/classical-icon.png) | Classical |  |  | classical | Switch to Classical playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/pop-icon.png) | Pop |  |  | pop | Switch to Pop playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/jazz-icon.png) | Jazz |  |  | jazz | Switch to Jazz playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/rock-icon.png) | Rock |  |  | rock | Switch to Rock playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/contemporary-icon.png) | Contemporary |  |  | contemporary | Switch to Contemporary playlist |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
