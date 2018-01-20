@@ -6,7 +6,7 @@ The About screen consists of the application name, application logo and version 
 ### Navigation
 
 | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
-|:--------:|:------------------------:|:--------:|:-------------:|------------:|
+|:---------|:------------------------:|:--------:|:-------------:|:------------|
 | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter | ok, select | Go back to the Home  screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
