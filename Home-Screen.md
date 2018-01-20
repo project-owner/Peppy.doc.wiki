@@ -12,12 +12,16 @@ Arrow keys (on a IR remote control or keyboard) should be used to navigate throu
 
 ### Navigation
 
-| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
-|:---------|:--------------|:------------------------:|:--------:|:------------|
-| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | Go back to the previous screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/screensaver-icon.png) | Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S      | Open Screensaver Settings screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | Open Language screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Open current player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open About screen with application info |
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/screensaver-icon.png) | Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S      | screensaver, saver | Open Screensaver Settings screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | language, go language, change language | Open Language screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | about, go about | Open About screen with application info |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/radio-icon.png) | Radio |  |  | radio, go radio | Open Radio screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-files-icon.png) | Audio Files |  |  | files, go files, audio files | Open File playback screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/stream-icon.png) | Stream|  |  | stream, go stream | Open Stream player screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station)
