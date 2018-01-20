@@ -33,7 +33,7 @@ Player switches to the Page Mode after clicking on the current station logo. In 
 | ![](/project-owner/Peppy.doc/blob/master/images/software/volume-icon.png) | Volume Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Keypad -      | volume down | Decrease volume |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-icon.png) | Mute | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X      | mute | Mute sound |
 |  | Select | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter      | okay, select | Switch to Page Mode (Station Mode), Select station (Page Mode) |
-|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate Voice Assistant |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 ### Common Buttons
 Both modes Station and Page have the following common buttons:
