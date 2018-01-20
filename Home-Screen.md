@@ -19,6 +19,7 @@ Arrow keys (on a IR remote control or keyboard) should be used to navigate throu
 | ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | language, go language, change language | Open Language screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | about, go about | Open About screen with application info |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/radio-icon.png) | Radio |  |  | radio, go radio | Open Radio screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-files-icon.png) | Audio Files |  |  | files, go files, audio files | Open File playback screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
