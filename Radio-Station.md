@@ -19,20 +19,21 @@ Player switches to the Page Mode after clicking on the current station logo. In 
 
 ### Navigation
 
-| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Description |
-|:---------|:--------------|:------------------------:|:--------:|:------------|
-| ![](/project-owner/Peppy.doc/blob/master/images/software/shutdown-icon.png) | Shutdown | ![](/project-owner/Peppy.doc/blob/master/images/software/power-button.png) | End      | Shutdown player (should be pressed twice) |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/left-icon.png) | Previous Station | ![](/project-owner/Peppy.doc/blob/master/images/software/left-button.png) | Left arrow key      | Go to the previous station |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down      | Go to the previous stations page |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | Open Home screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/play-icon.png) | Play/Pause | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | Play/Pause |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/right-icon.png) | Next Station | ![](/project-owner/Peppy.doc/blob/master/images/software/right-button.png) | Right arrow key      | Go to the next station |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Next Page | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up      | Go to the next stations page |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/genre-icon.png) | Genre | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | Open genres screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/volume-icon.png) | Volume Up | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Keypad +      | Increase volume |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/volume-icon.png) | Volume Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Keypad -      | Decrease volume |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/mute-icon.png) | Mute | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X      | Mute sound |
-|  | Select | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter      | Switch to Page Mode (Station Mode), Select station (Page Mode) |
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/shutdown-icon.png) | Shutdown | ![](/project-owner/Peppy.doc/blob/master/images/software/power-button.png) | End      | shut down | Shutdown player (should be pressed twice) |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/left-icon.png) | Previous Station | ![](/project-owner/Peppy.doc/blob/master/images/software/left-button.png) | Left arrow key      | previous | Go to the previous station |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down      | previous page | Go to the previous stations page |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/play-icon.png) | Play/Pause | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | play, pause | Play/Pause |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/right-icon.png) | Next Station | ![](/project-owner/Peppy.doc/blob/master/images/software/right-button.png) | Right arrow key      | next | Go to the next station |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Next Page | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up      | next page | Go to the next stations page |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/genre-icon.png) | Genre | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | genre, go genre | Open genres screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/volume-icon.png) | Volume Up | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Keypad +      | volume up | Increase volume |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/volume-icon.png) | Volume Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Keypad -      | volume down | Decrease volume |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/mute-icon.png) | Mute | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X      | mute | Mute sound |
+|  | Select | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter      | okay, select | Switch to Page Mode (Station Mode), Select station (Page Mode) |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate Voice Assistant |
 
 ### Common Buttons
 Both modes Station and Page have the following common buttons:
