@@ -1,4 +1,4 @@
-Here is the recommended procedure for updating current version of the Peppy player software by new version:
+Currently Peppy player doesn't have any update utility. Therefore the updating process is mostly manual. Here is the recommended procedure for updating current version of the Peppy player software by new version:
 
 1. Before installing new version of the Peppy player software create the backup copy of the current folder:
 ```
