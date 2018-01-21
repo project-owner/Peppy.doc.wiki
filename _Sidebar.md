@@ -47,6 +47,7 @@
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Screensaver](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
+    * [Headless Mode](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
     * [Resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution)
 * [Woodware](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
     * [Design](https://github.com/project-owner/Peppy.doc/wiki/Design)
