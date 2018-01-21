@@ -30,4 +30,4 @@ The following pictures where taken from the Samsung smartphone running Chrome br
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/web-ui.jpg|alt=web-ui]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screensaver) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Resolution)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screensaver) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Headless Mode)
