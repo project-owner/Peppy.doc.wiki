@@ -17,6 +17,7 @@ I used the following menu items from the raspi-config program:
 
 * Expanded Filesystem (1) so that the whole space on the SD flash card would be available.
 * Changed Boot options (3) for booting to console with autologin rather than to the desktop which is default option.
+* Set 'Wait for Network at Boot' (4) to Yes.
 * Changed timezone settings (5)
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Software) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Adafruit-PiTFT)
