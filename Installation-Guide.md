@@ -255,6 +255,6 @@ sudo reboot
 ```
 Congratulations! At this point you should have running Peppy player.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Updating-Guide)
 
 
