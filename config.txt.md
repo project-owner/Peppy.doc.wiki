@@ -8,8 +8,14 @@ width = 320
 height = 240
 depth = 32
 frame.rate = 30
+hdmi = False
+no.frame = False
 ```
 The property ```frame.rate``` defines the screen frame rate. 30 frames per second is the default value. This property affects the animation speed of the scrolling title.
+
+The property ```hdmi``` should be used if HDMI display was connected to the Raspberry Pi board.
+
+```no.frame``` property allows to display Peppy UI without window frame. That can be useful when player was started in X Window and there is the need to use it in full-screen mode.
 
 #### usage
 This section contains properties which can switch on/off different functionality in Peppy player.
@@ -24,8 +30,14 @@ use.logging = False
 use.stdout = True
 use.stream.server = False
 use.browser.stream.player = False
+use.voice.assistant = False
+use.headless = False
 ```
 In order to use web client the property **use.web** should be set to **True**
+
+For using voice assistant functionality the property ```use.voice.assistant``` should be set to **True**
+
+The property ```use.headless``` should be set to **True** to run Peppy player in a headless mode.
 
 #### file.browser
 This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Here are the default properties:
@@ -57,6 +69,16 @@ This property defines port number which will be used by Peppy web client to list
 ```
 [stream.server]
 stream.server.port = 8080
+```
+
+#### voice.assistant
+The properties specific for the Voice Assistant should be defined in this section.
+```
+[voice.assistant]
+type = Google Assistant
+credentials = /home/pi/credentials.json
+device.model.id = Peppy
+device.id = my_peppy
 ```
 
 #### colors
