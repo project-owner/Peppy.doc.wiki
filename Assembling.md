@@ -30,14 +30,16 @@ The following images show the assembling process of the hardware components.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-7.jpg|alt=a-7]]
 </p>
 
-7. The front panel attached to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware).
+7. The back panel attached to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware).
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-9.jpg|alt=a-9]]
+</p>
+
+8. The front panel attached to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware). Done!
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-8.jpg|alt=a-8]]
 </p>
 
-8. The back panel attached to the [wooden case](https://github.com/project-owner/Peppy.doc/wiki/Woodware).
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/a-9.jpg|alt=a-9]]
-</p>
+
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Networking) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Software)
