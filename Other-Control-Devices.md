@@ -15,7 +15,7 @@ Any USB keyboard can be also connected to the spare USB connector on the Raspber
 A microphone should be added to your system in order to use Voice Assistant which allows to control Peppy player by voice commands. Depending on the the microphone model it can be connected either through mic input connector (e.g. on Windows machines) or through USB connector (Raspberry Pi). The image bellow shows two microphone types which I used for the project. Any other microphone model can be used as well.
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/mic.png|alt=mic]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/mic.jpg|alt=mic]]
 </p>
 
 Like a mouse and keyboard a microphone is also standard input device and doesn't need any additional configuration.
