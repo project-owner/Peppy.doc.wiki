@@ -11,7 +11,7 @@ You can run this command using VNC connection.
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
 cd /home/pi/Peppy/
-sudo python peppy.py
+python peppy.py
 ```
 After all these changes reboot the system:
 ```
