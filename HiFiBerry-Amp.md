@@ -15,7 +15,7 @@ ctl.!default {
 }
 ```
 
-Either remove or comment out the line ```dtparam=audio=on``` in file ```/boot/config.txt```. That will disable on-board [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2) audio system: 
+Either remove or comment out the line ```dtparam=audio=on``` in file ```/boot/config.txt```. That will disable on-board [Raspberry Pi 3](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-3) audio system: 
 ```
 #dtparam=audio=on
 ```
