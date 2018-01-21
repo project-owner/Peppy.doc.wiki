@@ -2,9 +2,9 @@ Download Peppy software component from [github](https://github.com/project-owner
 ```
 git clone https://github.com/project-owner/Peppy.git
 ```
-Make sure that Peppy player is working:
+Make sure that Peppy player is working (assuming you are in /home/pi/Peppy folder):
 ```
-sudo python peppy.py
+python peppy.py
 ```
 You can run this command using VNC connection.
 
@@ -12,12 +12,9 @@ When Peppy player starts it launches audio player which in turn starts playing t
 
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
-sleep 10
 cd /home/pi/Peppy/
 sudo python peppy.py
 ```
-The line ```sleep 10``` is required to let the system load network libraries before starting Peppy player. Without this delay Peppy player will not be able to start Web Server. If you don't use Web UI to control Peppy player you can delete or comment out this line. That will reduce the player startup time.
-
 After all these changes reboot the system:
 ```
 sudo reboot
