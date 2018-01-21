@@ -8,8 +8,6 @@ python peppy.py
 ```
 You can run this command using VNC connection.
 
-When Peppy player starts it launches audio player which in turn starts playing the current radio station defined in Peppy's configuration file.
-
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
 ```
 cd /home/pi/Peppy/
