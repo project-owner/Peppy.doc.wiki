@@ -84,9 +84,7 @@ When asked - **Do you want to continue? [Y/n]** type: **Y**
 
 Install VLC Python Binding:
 ```
-sudo git clone https://github.com/oaubert/python-vlc.git
-cd python-vlc/generated/2.2
-sudo python setup.py install
+pip install python-vlc
 ```
 
 ### Configure HiFiBerry Amp
