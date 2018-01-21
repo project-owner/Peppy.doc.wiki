@@ -10,7 +10,7 @@ The sensor was mounted above the [touchscreen](https://github.com/project-owner/
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/ir-2.jpg|alt=ir-2]]
 </p>
 
-Any infrared remote could be used to control Peppy player. I had a spare remote from WD TV Live player so I configured the Peppy player to use that remote. The separate [chapter](https://github.com/project-owner/Peppy.doc/wiki/LIRC) will explain how to configure a remote control for Raspberry Pi 2.
+Any infrared remote could be used to control Peppy player. I had a spare remote from WD TV Live player so I configured the Peppy player to use that remote. The separate [chapter](https://github.com/project-owner/Peppy.doc/wiki/LIRC) will explain how to configure a remote control for Raspberry Pi.
 
 All buttons required to control Peppy player were outlined in the following image:
 
