@@ -2,7 +2,7 @@
 * [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home)
 * [Peppy Home](https://github.com/project-owner/Peppy.doc/wiki/Home)
 * [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
-    * [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2)
+    * [Raspberry Pi 3](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-3)
     * [Amplifier](https://github.com/project-owner/Peppy.doc/wiki/Amplifier)
     * [Touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen)
     * [Speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers)
