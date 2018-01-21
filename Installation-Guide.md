@@ -30,6 +30,7 @@ sudo raspi-config
 Select the following items in menu:
 1. Expand Filesystem
 3. Boot Options - B2 Console Autologin 
+4. Wait for Network at Boot
 5. Internatialization Options. I2 Change Timezone
 
 Click **Finish**. When asked - **Would you like to reboot now?** select - **Yes**. 
@@ -222,7 +223,7 @@ server.command = --aout=alsa --alsa-audio-device=hw --verbose=-1
 ```
 Make sure that Peppy Player works fine by running the following command in folder **/home/pi/Peppy**:
 ```
-sudo python peppy.py
+python peppy.py
 ```
 You should see Peppy UI in the touchscreen. Test the main functionality by selecting different modes - Radio, Audio Files etc. Check that touchscreen works fine, remote control works fine etc.
 
@@ -234,9 +235,8 @@ sudo nano /etc/rc.local
 ```
 Add the following lines:
 ```
-sleep 10
 cd /home/pi/Peppy/
-sudo python peppy.py
+python peppy.py
 ```
 To disable all booting messages during startup remove properties **fbcon=map:10** and **fbcon=font:VGA8x8** from the corresponding line in file **/boot/cmdline.txt**:
 ```
