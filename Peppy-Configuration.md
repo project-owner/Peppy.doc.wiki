@@ -6,4 +6,4 @@ There are three configuration files in Peppy Player:
 
 During startup Peppy Player reads all three files and configures player accordingly. During shutdown player stores the current state in file **current.txt**. Hence this file should not be changed manually as any manual changes will be overwritten during next shutdown.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/config.txt)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Updating-Guide) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/config.txt)
