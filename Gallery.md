@@ -1,4 +1,4 @@
-This section will demo the projects created by other people who used Peppy player for their projects.
+This section will demo the projects created by other people who used the Peppy player for their own projects.
 
 ### Siam's Music Box by Nadia & 4Men (France)
 
