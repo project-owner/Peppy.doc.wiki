@@ -8,7 +8,7 @@ If folder contains one of the image files listed in the property **folder.images
 
 ### Navigation
 
-| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Assistant | Description |
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | previous page | Switch to the previous page |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home          | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home     | home, go home | Go to Home Screen |
