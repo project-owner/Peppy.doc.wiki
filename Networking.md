@@ -1,4 +1,4 @@
-There are two main methods to connect Raspberry Pi 2 to the network:
+There are two main methods to connect Raspberry Pi to the network:
 * [**Wired Ethernet connection**](#wired)
 * [**Wireless WiFi connection**](#wifi)
 
