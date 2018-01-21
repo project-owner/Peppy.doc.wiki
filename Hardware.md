@@ -56,4 +56,4 @@ There are two main electrical tools which I needed to assemble the hardware part
 
 2. [**Multimeter**](http://www.ebay.com/itm/LCD-Display-Digital-Ammeter-Voltmeter-Ohmmeter-Capacimeter-Multitester-w-Lead-/321883656749). This tool is used to define DC polarity, to make sure that voltage from power supply is correct and to find out the proper wires either in the cables or connectors.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Home) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-2)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Home) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-3)
