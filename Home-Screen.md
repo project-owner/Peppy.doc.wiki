@@ -5,7 +5,7 @@ The Home screen serves the dispatching purposes. Through this screen you can sta
 
 Arrow keys (on a IR remote control or keyboard) should be used to navigate through the mode menu. To select playback mode press **OK** on a remote control, **Enter** on a keyboard or touch the menu item on a touchscreen. Peppy player currently supports four modes:
 
-* [Radio](https://github.com/project-owner/Peppy.doc/wiki/Station). Switch to the Radio Station screen.
+* [Radio](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station). Switch to the Radio Station screen.
 * [Audio Files](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Switch to the File Playback Screen.
 * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player). Switch to the Audiobooks Player.
 * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream). Switch to the Stream Screen.
