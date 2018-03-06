@@ -25,21 +25,26 @@ After installing 'mpd' it's automatically configured as a service and it will st
 sudo service mpd stop
 sudo update-rc.d mpd disable
 ```
-The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mpd** on Linux platform:
+The following example shows parameters which should be defined in **audio** section of the **players.txt** file in order to use **mpd**:
 ```
 [audio]
+player.name = mpd
+music.folder.linux = /music
+music.folder.windows = C:\music
+```
+The following parameters defined in **players.txt** file will be used to run **mpd** player on Linux platform:
+```
+[mpd.linux]
 server.folder = /usr/bin
 server.command = mpd
 client.name = mpdsocket
-music.folder = /music
 ```
-The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mpd** on Windows platform:
+The following parameters defined in **players.txt** file will be used to run **mpd** player on Windows platform:
 ```
-[audio]
+[mpd.windows]
 server.folder = C:\mpd-0.17.4-win32\bin
 server.command = mpd mpd.conf
 client.name = mpdsocket
-music.folder = C:\music
 ```
 
 ### Usage
