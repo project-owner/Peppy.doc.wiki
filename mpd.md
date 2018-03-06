@@ -25,7 +25,7 @@ After installing 'mpd' it's automatically configured as a service and it will st
 sudo service mpd stop
 sudo update-rc.d mpd disable
 ```
-The following example shows parameters which should be added to the **audio** section of the **config.txt** file in order to use **mpd** on Linux platform:
+The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mpd** on Linux platform:
 ```
 [audio]
 server.folder = /usr/bin
@@ -33,7 +33,7 @@ server.command = mpd
 client.name = mpdsocket
 music.folder = /music
 ```
-The following example shows parameters which should be added to the **audio** section of the **config.txt** file in order to use **mpd** on Windows platform:
+The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mpd** on Windows platform:
 ```
 [audio]
 server.folder = C:\mpd-0.17.4-win32\bin
@@ -43,7 +43,7 @@ music.folder = C:\music
 ```
 
 ### Usage
-To use file playback functionality with 'mpd' the property **music.folder** in **config.txt** should be set to the same value as property **music_directory** in **mpd.conf** file.
+To use file playback functionality with 'mpd' the property **music.folder** in **players.txt** should be set to the same value as property **music_directory** in **mpd.conf** file.
 
 Peppy player doesn't update mpd's dictionary. Therefore don't forget to run command '**mpc update**' whenever new folder/file was added to the music directory.
 
