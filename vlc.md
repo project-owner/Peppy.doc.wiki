@@ -14,6 +14,11 @@ In addition to the 'vlc' player itself the Python binding library should be inst
 ```
 pip install python-vlc
 ```
+If this commands doesn't work run it using 'sudo':
+```
+sudo pip install python-vlc
+```
+
 In case of successful installation the following command executed from the Python's prompt should not cause any exception:
 ```
 >> import vlc
