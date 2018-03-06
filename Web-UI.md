@@ -6,6 +6,10 @@ Run the following command to install Tornado web server:
 ```
 pip install tornado
 ```
+If this commands doesn't work run it using 'sudo':
+```
+sudo pip install tornado
+```
 
 ### Configuration
 
