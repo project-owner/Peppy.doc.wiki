@@ -227,6 +227,10 @@ Make sure that Peppy Player works fine by running the following command in folde
 ```
 python peppy.py
 ```
+If this commands doesn't work run it using 'sudo':
+```
+sudo python peppy.py
+```
 You should see Peppy UI in the touchscreen. Test the main functionality by selecting different modes - Radio, Audio Files etc. Check that touchscreen works fine, remote control works fine etc.
 
 Stop Peppy Player by typing **Ctrl-C**.
@@ -239,6 +243,11 @@ Add the following lines:
 ```
 cd /home/pi/Peppy/
 python peppy.py
+```
+Use 'sudo' if required:
+```
+cd /home/pi/Peppy/
+sudo python peppy.py
 ```
 To disable all booting messages during startup remove properties **fbcon=map:10** and **fbcon=font:VGA8x8** from the corresponding line in file **/boot/cmdline.txt**:
 ```
