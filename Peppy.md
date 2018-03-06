@@ -6,6 +6,10 @@ Make sure that Peppy player is working (assuming you are in /home/pi/Peppy folde
 ```
 python peppy.py
 ```
+If this commands doesn't work run it using 'sudo':
+```
+sudo python peppy.py
+```
 You can run this command using VNC connection.
 
 To start Peppy player automatically during the system startup add the following commands to the file ```/etc/rc.local```:
@@ -13,6 +17,8 @@ To start Peppy player automatically during the system startup add the following 
 cd /home/pi/Peppy/
 python peppy.py
 ```
+Use 'sudo' if required.
+
 After all these changes reboot the system:
 ```
 sudo reboot
