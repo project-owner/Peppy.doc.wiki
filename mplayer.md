@@ -4,7 +4,7 @@ For Linux platform (e.g. Raspbian) the following command installs 'mplayer' in f
 sudo apt-get install mplayer2
 ```
 ### Configuration
-The following example shows parameters which should be added to the **audio** section of the **config.txt** file in order to use **mplayer** on Linux platform:
+The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mplayer** on Linux platform:
 ```
 [audio]
 server.folder = /usr/bin
@@ -14,7 +14,7 @@ music.folder =
 ```
 The property **music.folder** is not required for **mplayer** and can be left blank.
 
-The following example shows parameters which should be added to the **audio** section of the **config.txt** file in order to use **mplayer** on Windows platform:
+The following example shows parameters which should be added to the **audio** section of the **players.txt** file in order to use **mplayer** on Windows platform:
 ```
 [audio]
 server.folder = C:\mplayer-svn-37551-2
