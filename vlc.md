@@ -24,6 +24,31 @@ In case of successful installation the following command executed from the Pytho
 >> import vlc
 ```
 
+### Configuration
+The following example shows parameters which should be defined in **audio** section of the **players.txt** file in order to use **vlc**:
+```
+[audio]
+player.name = vlc
+music.folder.linux =
+music.folder.windows =
+```
+The property **music.folder** is not required for **vlc** and can be left blank.
+
+The following parameters defined in **players.txt** file will be used to run **vlc** player on Linux platform:
+```
+[vlc.linux] 
+server.command = --aout=alsa --alsa-audio-device=hw --verbose=-1
+client.name = vlcclient
+stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+```
+The following parameters defined in **players.txt** file will be used to run **vlc** player on Windows platform:
+```
+[vlc.windows]
+server.command = --verbose=-1
+client.name = vlcclient
+stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+```
+
 ### Communication
 
 The communication with 'vlc' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
