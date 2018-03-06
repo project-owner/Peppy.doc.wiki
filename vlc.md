@@ -29,8 +29,8 @@ The following example shows parameters which should be defined in **audio** sect
 ```
 [audio]
 player.name = vlc
-music.folder.linux =
-music.folder.windows =
+music.folder.linux = /music
+music.folder.windows = C:\music
 ```
 The property **music.folder** is not required for **vlc** and can be left blank.
 
