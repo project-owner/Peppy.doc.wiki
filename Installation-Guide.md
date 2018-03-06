@@ -86,6 +86,10 @@ Install VLC Python Binding:
 ```
 pip install python-vlc
 ```
+If this commands doesn't work run it using 'sudo':
+```
+sudo pip install python-vlc
+```
 
 ### Configure HiFiBerry Amp
 
