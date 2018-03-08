@@ -41,7 +41,7 @@ Putty terminates the current session. After rebooting the console will be displa
 
 ### Update Raspbian
 
-Connect to Raspberry Pi through SSH using Putty (login as: **pi** password: **raspberry**). Run the following command:
+Connect to Raspberry Pi through SSH using Putty (login as: **pi** password: **raspberry**). Run the following commands:
 ```
 sudo apt-get update
 sudo apt-get install
