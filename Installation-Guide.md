@@ -210,7 +210,14 @@ If you are planning to control Peppy Player using web browser running on any oth
 ```
 use.web = True
 ```
-All other properties can be left untouched.
+All other properties can be left untouched. Also you need to install 'tornado' web server:
+```
+pip install tornado
+```
+If this commands doesn't work run it using 'sudo':
+```
+sudo pip install tornado
+```
 
 As this guide assumes that VLC player will be in use the property **player.name** should be set to **vlc** in file **/home/pi/Peppy/players.txt**:
 ```
