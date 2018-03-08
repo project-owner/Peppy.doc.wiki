@@ -15,7 +15,7 @@ sudo pip install tornado
 
 To activate Web UI functionality the property **use.web** in the [config.txt](https://github.com/project-owner/Peppy.doc/wiki/config.txt) should be set to **True**. 
 
-The IP Address of the Peppy player should be specified as URL in Web Browser. Here is the example URL (you should provide you own IP Address):
+The IP Address of the Peppy player should be specified as URL in Web Browser. Here is the example URL (you should provide your own IP Address):
 ```
 http://192.168.1.75:8000
 ```
