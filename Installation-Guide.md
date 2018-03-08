@@ -33,6 +33,8 @@ Select the following items in menu:
 4. Wait for Network at Boot
 5. Internatialization Options. I2 Change Timezone
 
+To improve the system security you can also change the default password.
+
 Click **Finish**. When asked - **Would you like to reboot now?** select - **Yes**. 
 
 Putty terminates the current session. After rebooting the console will be displayed in the touchscreen instead of graphical desktop.
