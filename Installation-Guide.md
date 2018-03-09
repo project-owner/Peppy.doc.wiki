@@ -39,12 +39,11 @@ Click **Finish**. When asked - **Would you like to reboot now?** select - **Yes*
 
 Putty terminates the current session. After rebooting the console will be displayed in the touchscreen instead of graphical desktop.
 
-### Update Raspbian
+### Resynchronize Raspbian package index files
 
 Connect to Raspberry Pi through SSH using Putty (login as: **pi** password: **raspberry**). Run the following commands:
 ```
 sudo apt-get update
-sudo apt-get install
 ```
 When finished reboot the system:
 ```
