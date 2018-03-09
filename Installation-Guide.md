@@ -33,7 +33,7 @@ Select the following items in menu:
 4. Wait for Network at Boot
 5. Internatialization Options. I2 Change Timezone
 
-To improve the system security you can also change the default password.
+To improve the system security do change the default password. Use that password instead of the default one mentioned in this guide.
 
 Click **Finish**. When asked - **Would you like to reboot now?** select - **Yes**. 
 
