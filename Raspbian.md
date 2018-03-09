@@ -16,7 +16,7 @@ sudo raspi-config
 I used the following menu items from the raspi-config program:
 
 * Expanded Filesystem (1) so that the whole space on the SD flash card would be available.
-* To improve the system security you can change the default password (2)
+* To improve the system security do change the default password (2)
 * Changed Boot options (3) for booting to console with autologin rather than to the desktop which is default option.
 * Set 'Wait for Network at Boot' (4) to Yes.
 * Changed timezone settings (5)
