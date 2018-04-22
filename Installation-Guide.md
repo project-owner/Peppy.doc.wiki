@@ -212,11 +212,11 @@ use.web = True
 ```
 All other properties can be left untouched. Also you need to install 'tornado' web server:
 ```
-pip install tornado
+pip install tornado==4.5.3
 ```
 If this commands doesn't work run it using 'sudo':
 ```
-sudo pip install tornado
+sudo pip install tornado==4.5.3
 ```
 
 As this guide assumes that VLC player will be in use the property **player.name** should be set to **vlc** in file **/home/pi/Peppy/players.txt**:
