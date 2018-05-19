@@ -4,7 +4,7 @@ Here is the list of Pappy player screens. Each screen will be discussed in detai
 2. [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language)
 3. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 4. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
-5. [**Radio Player**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station)
+5. [**Radio Player**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
 6. [**Radio Genre**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres)
 7. [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
 8. [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
