@@ -25,4 +25,4 @@ Arrow keys (on a IR remote control or keyboard) should be used to navigate throu
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/stream-icon.png) | Stream|  |  | stream, go stream | Open Stream player screen |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
