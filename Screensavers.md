@@ -27,4 +27,7 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 | ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
+### Screensaver Configuration parameters
+Each screensaver has its own configuration file called **screensaver-config.txt**. This file is located in screensaver's folder. For example **Clock** screensaver has configuration file in folder **/home/pi/Peppy/screensaver/clock**. The configuration file contains parameters which can be used to adjust behavior of the particular screensaver.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Resolution) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Clock)
