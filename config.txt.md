@@ -22,16 +22,15 @@ This section contains properties which can switch on/off different functionality
 ```
 [usage]
 use.touchscreen = True
-use.mouse = False
-use.lirc = True
+use.mouse = True
+use.lirc = False
 use.rotary.encoders = False
 use.web = False
-use.logging = False
-use.stdout = True
 use.stream.server = False
 use.browser.stream.player = False
 use.voice.assistant = False
 use.headless = False
+use.vu.meter = False
 ```
 In order to use web client the property **use.web** should be set to **True**
 
@@ -40,7 +39,7 @@ For using voice assistant functionality the property ```use.voice.assistant``` s
 The property ```use.headless``` should be set to **True** to run Peppy player in a headless mode.
 
 #### logging
-The properties required for logging configuration were grouped in this section. To enable logging the property **use.logging** in the section **usage** should be set to **True**.
+The properties required for logging configuration were grouped in this section.
 ```
 file.logging = False
 log.filename = /home/pi/Peppy/peppy.log
