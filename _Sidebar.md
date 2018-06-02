@@ -46,7 +46,6 @@
     * [Audiobooks Browser](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
     * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
-    * [Screensaver](https://github.com/project-owner/Peppy.doc/wiki/Screensaver)
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Headless Mode](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
     * [Resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution)
