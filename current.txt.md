@@ -26,6 +26,13 @@ file.playlist =
 file = 
 track.time = 
 ```
+#### cd.playback
+```
+cd.drive.id = 
+cd.drive.name = 
+cd.track = 
+cd.track.time =
+``` 
 #### audiobooks
 ```
 site = 
