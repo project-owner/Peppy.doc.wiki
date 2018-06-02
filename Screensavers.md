@@ -1,0 +1,30 @@
+The Screensaver screen has two menus to change such screensaver settings as Screensaver Type and Screensaver delay. 
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/screensaver.png|alt=screensaver]]
+</p>
+The Screensaver type can be chosen from the following items:
+
+1. [**Clock**](https://github.com/project-owner/Peppy.doc/wiki/Clock).
+2. [**Logo**](https://github.com/project-owner/Peppy.doc/wiki/Logo).
+3. [**Slideshow**](https://github.com/project-owner/Peppy.doc/wiki/Slideshow) (default).
+4. [**VU Meter**](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter).
+
+The Screensaver delay is the time of inactivity (no user actions) after which screensaver starts. The delay can be one of the following:
+
+1. **1 minute** (default).
+2. **3 minutes**.
+3. **Off**.
+
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player | Open current player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/clock-icon.png) | Clock |  |  | clock | Switch to Clock screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/logo-icon.png) | Logo |  |  | logo | Switch to Logo screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/slideshow-icon.png) | Slideshow |  |  | slide show | Switch to Slideshow screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Resolution) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Clock)
