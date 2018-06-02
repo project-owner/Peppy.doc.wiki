@@ -39,6 +39,21 @@ For using voice assistant functionality the property ```use.voice.assistant``` s
 
 The property ```use.headless``` should be set to **True** to run Peppy player in a headless mode.
 
+#### logging
+The properties required for logging configuration were grouped in this section. To enable logging the property **use.logging** in the section **usage** should be set to **True**.
+```
+file.logging = False
+log.filename = /home/pi/Peppy/peppy.log
+console.logging = False
+enable.stdout = True
+show.mouse.events = False
+```
+* **file.logging** - enable/disable logging to file.
+* **log.filename** - log file name. Log messages will be saved in this file if file logging was enabled.
+* **console.logging** - enable/disable console log messages.
+* **enable.stdout** - enables stdout for messages. Should be set to True in most cases.
+* **show.mouse.events** - enable/disable log messages for mouse events.
+
 #### file.browser
 This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Here are the default properties:
 ```
@@ -69,6 +84,17 @@ This property defines port number which will be used by Peppy web client to list
 ```
 [stream.server]
 stream.server.port = 8080
+```
+
+#### home.menu
+These properties allow to enable/disable different player modes.
+```
+[home.menu]
+radio = True
+audio-files = True
+audiobooks = True
+stream = True
+cd-player = False
 ```
 
 #### voice.assistant
