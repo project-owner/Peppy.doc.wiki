@@ -57,4 +57,3 @@
     * [Sanding](https://github.com/project-owner/Peppy.doc/wiki/Sanding)
     * [Finishing](https://github.com/project-owner/Peppy.doc/wiki/Finishing)
 * [Sketches](https://github.com/project-owner/Peppy.doc/wiki/Sketches)
-* [Gallery](https://github.com/project-owner/Peppy.doc/wiki/Gallery)
