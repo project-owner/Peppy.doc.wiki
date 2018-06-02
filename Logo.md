@@ -1,6 +1,17 @@
-The Logo Screensaver displays the current radio station logo for the Radio mode and current album art for the File Playback mode. It changes image position on screen every 4 seconds.
+The Logo Screensaver displays the current radio station logo for the Radio mode and current album art for the File Playback mode. It periodically changes image position on screen. The time interval for image updates can be defined in parameter **update.period**.
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-2.jpg|alt=saver-2]]
 </p>
+
+### Configuration Parameters
+Logo screensaver has the following configuration parameters in file **screensaver-config.txt**:
+```
+[Plugin Configuration]
+update.period = 5
+vertical.size.percent = 30
+```
+* **update.period** - defines in seconds time interval for image position updates.
+* **vertical.size.percent** - defines the image size in relation to the screen height.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Clock) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Slideshow)
