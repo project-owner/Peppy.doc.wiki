@@ -1,0 +1,7 @@
+This screensaver displays volume level in a form of traditional VU Meter. There are several configuration settings which should be done in order to use this screensaver. The details of these settings are described in the [PeppyMeter wiki](https://github.com/project-owner/PeppyMeter.doc/wiki/Configuration).
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-4.jpg|alt=saver-4]]
+</p>
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Slideshow) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
