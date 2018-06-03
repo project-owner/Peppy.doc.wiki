@@ -1,12 +1,3 @@
-### Hardware
-
-This guide assumes that the following hardware is in use:
-* Raspberry Pi 3 (the steps for Pi 2 should be the same but it was not tested)
-* Adafruit 3.5" PiTFT Touchscreen with resolution 480x320
-* HiFiBerry Amp+ amplifier. Speakers connected to amplifier.
-* IR sensor attached to GPIO pin 23 (optional)
-* Rotary encoders connected to GPIO (optional)
-
 ### Prepare Flash Card
 
 I've used 8GB SD Card. Smaller cards can be used as well. Windows machine was used to prepare flash card. Download disk image with Raspbian (file 2016-11-08-pitft-35r.zip) from 
