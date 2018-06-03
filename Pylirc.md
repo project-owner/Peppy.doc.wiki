@@ -1,22 +1,29 @@
 Pylirc is LIRC Python wrapper and it's required to access LIRC from Python programs. To install Pylirc you should complete the following steps.
 
-Install files required by pylirc:
+Install Pylirc dependencies:
 ```
-sudo apt-get install python-dev
+sudo apt-get install python3-dev
 sudo apt-get install liblircclient-dev
 ```
-Create folder
+Install Pylirc:
 ```
-mkdir /home/pi/pylirc2-0.1
+wget https://files.pythonhosted.org/packages/a9/e1/a19ed9cac5353ec07294be7b1aefc8f89985987b356e916e2c39b5b03d9a/pylirc2-0.1.tar.gz
+tar xvf pylirc2-0.1.tar.gz
+cd pylirc2-0.1
 ```
-Download pylirc (pylirc2-0.1.tar.gz) from: [https://pypi.python.org/pypi/pylirc2](https://pypi.python.org/pypi/pylirc), extract files to the newly created folder ```/home/pi/pylirc2-0.1```
+There is currently incompatibility between Python 3 and Pylirc. The problem was explained [here](http://stackoverflow.com/questions/34691314/python3-4-pylirc-module-not-loaded-although-is-installed-on-my-system). To fix the problem you should either follow the steps described [here](https://github.com/offlinehacker-playground/pylirc2/issues/3#issuecomment-170238377) or just download the file **pylircmodule.c** which I prepared using those instructions. The file should be placed in folder ```/home/pi/pylirc2-0.1```. Then Pylirc should be recompiled and installed.
 
-There is currently incompatibility between Python 3 and Pylirc. The problem was explained [here](http://stackoverflow.com/questions/34691314/python3-4-pylirc-module-not-loaded-although-is-installed-on-my-system). To fix the problem you should either follow the steps described [here](https://github.com/offlinehacker-playground/pylirc2/issues/3#issuecomment-170238377) or just download the file [pylircmodule.c](https://github.com/project-owner/Peppy.doc/blob/master/files/pylircmodule.c) which I prepared using those instructions. The file should be placed in folder ```/home/pi/pylirc2-0.1```. Then Pylirc should be recompiled and installed. Also one file should be renamed:
+Replace file pylircmodule.c:
 ```
-cd /home/pi/pylirc2-0.1
-sudo python setup.py install
-sudo mv /usr/local/lib/python3.4/dist-packages/pylircmodule.cpython-34m.so /usr/local/lib/python3.4/dist-packages/pylirc.cpython-34m.so
+rm pylircmodule.c
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/pylircmodule.c
 ```
+Install Pylirc:
+```
+sudo python3 setup.py install
+sudo mv /usr/local/lib/python3.5/dist-packages/pylircmodule.cpython-35m-arm-linux-gnueabihf.so /usr/local/lib/python3.5/dist-packages/pylirc.cpython-35m-arm-linux-gnueabihf.so
+```
+
 After completing all these steps you can test Pylirc by running my testing program [test-pylirc.py](https://github.com/project-owner/Peppy.doc/blob/master/files/test-pylirc.py) and pressing buttons on your IR remote control. The output in the console means that Pylirc works fine:
 ```
 pi@raspberrypi ~ $ python test-lirc.py
