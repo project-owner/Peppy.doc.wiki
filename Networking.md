@@ -16,4 +16,6 @@ This is more convenient method as it doesn't need any network cable but less rel
 
 [This web page](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md) explains how to configure WiFi for Raspberry Pi.
 
+If Raspberry Pi 3 board is not placed in metallic enclosure then its on-board WiFi can be used as well.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Cabling) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Assembling)
