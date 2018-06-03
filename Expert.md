@@ -1,90 +1,97 @@
 ### Prepare Flash Card
 
-I've used 8GB SD Card. Smaller cards can be used as well. Windows machine was used to prepare flash card. Download disk image with Raspbian (file 2016-11-08-pitft-35r.zip) from 
-**[here](https://learn.adafruit.com/adafruit-pitft-3-dot-5-touch-screen-for-raspberry-pi/easy-install)** by clicking on link **Download Jessie-based PiTFT 3.5" Resistive Image for Pi1 1, Pi 2 and Pi 3 (Sept 23, 2016 image, made Nov 10)**
+The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download disk image with Raspbian (e.g. Stretch Lite **2018-04-18-raspbian-stretch-lite.zip**) from **[here](https://www.raspberrypi.org/downloads/raspbian/)**
 
-Extract image file **2016-11-08-pitft-35r.img**
+Unzip file to get image file **2018-04-18-raspbian-stretch-lite.img**
 
 Using Win32 Disk Imager write image to SD card. If any issue was faced then run program as administrator.
 If card access issue was faced then format SD card by using SD Card Formatter before writing image to a card. It can be downloaded from this **[web site](https://www.sdcard.org/downloads/formatter_4/)**.
 
+**IMPORTANT** After writing image to SD card create empty file with name **ssh** and copy it to the root of the SD card. This will allow to login to Raspberry Pi using SSH.
+
 ### Start player.
-Insert SD card to Raspberry Pi. Switch on hardware. Graphical desktop should be displayed on the touchscreen.
+Insert SD card to Raspberry Pi. Switch power on. Wait until green LED (indicating CPU activity) on Raspberry Pi stops blinking.
 
 ### Configure Raspbian
-
 Connect through SSH using Putty (login as: **pi** password: **raspberry**).
-Run the following command:
+
+Run the following command to re-synchronize Raspbian package index files:
+```
+sudo apt-get update 
+```
+Run command:
 ```
 sudo raspi-config 
 ```
 Select the following items in menu:
-1. Expand Filesystem
-3. Boot Options - B2 Console Autologin 
-4. Wait for Network at Boot
-5. Internatialization Options. I2 Change Timezone
+* **Change User Password**. To improve the system security do change the default password. Use new password instead of the default one mentioned in this guide.
+* **Boot Options**
+    * **Desktop / CLI**
+        * **Console Autologin** To login to console with automatic login as **pi** user
+* **Boot Options**
+    * **Wait for Network at Boot**. Wait until all required network libraries being loaded
+* **Localization Options**
+    * **Change Timezone**. Change timezone according to your timezone. This is required for Peppy Player to show correct time in **Clock** screensaver.
+* **Advanced Options**
+    * **Expand Filesystem** to utilize all available space on the flash card
 
-To improve the system security do change the default password. Use that password instead of the default one mentioned in this guide.
-
-Click **Finish**. When asked - **Would you like to reboot now?** select - **Yes**. 
-
-Putty terminates the current session. After rebooting the console will be displayed in the touchscreen instead of graphical desktop.
-
-### Resynchronize Raspbian package index files
-
-Connect to Raspberry Pi through SSH using Putty (login as: **pi** password: **raspberry**). Run the following commands:
-```
-sudo apt-get update
-```
-When finished reboot the system:
+Click **Finish**. If asked - **Would you like to reboot now?** select - **Yes** to reboot. Otherwise run command:
 ```
 sudo reboot
-```
+``` 
+
 Putty terminates the current session.
 
-### Update SDL for Pygame (to make touchscreen usable)
+### pi User Configuration
 
-Connect through SSH using Putty (login as: **pi** password: **raspberry**).
-Create file **installsdl.sh** in folder **/home/pi**:
+In order to run Peppy Player under **pi** user instead of **sudo** add **pi** user to the **tty** group:
 ```
-nano installsdl.sh
+sudo usermod -a -G tty pi
 ```
-add the content from [this file](https://github.com/project-owner/Peppy.doc/blob/master/files/installsdl.sh)
+Also change access rights to **tty** device by changing **udev** rules:
+```
+sudo nano /lib/udev/rules.d/50-udev-default.rules
+```
+change line:
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0620"
+```
+to:
+```
+SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
+```
+Without these changes Pygame will crash with exception **Unable to open console** when started under **pi** user.
 
-Make file executable:
+### VLC configuration
+Install VLC media player:
 ```
+sudo apt-get install vlc
+```
+Install Python 3 package management utility **pip3**:
+```
+sudo apt-get install python3-pip
+```
+Install VLC Python wrapper required for Peppy Player to communicate with VLC player:
+```
+pip3 install python-vlc
+```
+
+### Pygame Configuration
+Install Pygame library required by Peppy Player for GUI purposes:
+```
+sudo apt-get install python3-pygame
+```
+Pygame should be patched in order to make touchscreen usable. Create new script file **installsdl.sh** in folder **/home/pi**:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/installsdl.sh
 chmod +x installsdl.sh
 ```
-Run the file:
+Run the script:
 ```
 sudo ./installsdl.sh
 ```
 
-### Configure Python
-
-Relink Python from 2.7 to 3.4:
-```
-sudo ln -s -f /usr/bin/python3.4 /usr/bin/python
-```
-
-### Install VLC and VLC Python binding:
-
-To install VLC run the following command:
-```
-sudo apt-get install vlc
-```
-When asked - **Do you want to continue? [Y/n]** type: **Y**
-
-Install VLC Python Binding:
-```
-pip install python-vlc
-```
-If this commands doesn't work run it using 'sudo':
-```
-sudo pip install python-vlc
-```
-
-### Configure HiFiBerry Amp
+### Configure HiFiBerry Amp2
 
 Configure amplifier driver by adding new line to the file **/boot/config.txt**:
 ```
@@ -92,178 +99,142 @@ sudo nano /boot/config.txt
 ```
 add the line to the end of file:
 ```
-dtoverlay=hifiberry-amp
+dtoverlay=hifiberry-dacplus
 ```
 Comment out the following line to disable the default onboard audio system:
 ```
 #dtparam=audio=on
 ```
-Create file **/etc/asound.conf**:
-```
-sudo nano /etc/asound.conf
-```
-Add the following content to the file:
-```
-pcm.!default  {
- type hw card 0
-}
-ctl.!default {
- type hw card 0
-}
-```
-
-### Configure LIRC and Pylirc (required only if you will use IR Remote Control)
-
-Install LIRC:
-```
-sudo apt-get install lirc
-```
-When asked - **Do you want to continue? [Y/n]** type: **Y**
-Modify lirc properties in **/boot/config.txt**:
-```
-sudo nano /boot/config.txt
-```
-More likely the lirc property was defined in the file. Either comment it out and add new one or modify it to the following line (assuming that IR sensor connected to GPIO pin 23):
-```
-dtoverlay=lirc-rpi,gpio_in_pin=23
-```
-
-Prepare remote control specific files:
-1. /etc/lirc/hardware.conf
-2. /etc/lirc/lircd.conf
-3. /etc/lirc/lircrc
-
-Install pylirc:
-```
-sudo apt-get install python-dev
-sudo apt-get install liblircclient-dev
-```
-Download file **[pylirc2-0.1.tar.gz](https://pypi.python.org/packages/a9/e1/a19ed9cac5353ec07294be7b1aefc8f89985987b356e916e2c39b5b03d9a/pylirc2-0.1.tar.gz)** and transfer it to raspberry pi using **WinSCP** to folder **/home/pi/**.
-
-Extract file running the following command in folder **/home/pi**:
-```
-tar -xzf pylirc2-0.1.tar.gz
-```
-Files will be extracted to the folder **/home/pi/pylirc2-0.1**. Go to that folder:
-```
-cd pylirc2-0.1/
-```
-Create the backup copy of the existing file:
-```
-mv pylircmodule.c pylircmodule.c.bak
-```
-Create new file **pylircmodule.c**
-```
-nano pylircmodule.c
-```
-with content from [this file](https://github.com/project-owner/Peppy.doc/blob/master/files/pylircmodule.c)
-
-Rebuild **Pylirc**:
-```
-sudo python setup.py install
-sudo mv /usr/local/lib/python3.4/dist-packages/pylircmodule.cpython-34m.so /usr/local/lib/python3.4/dist-packages/pylirc.cpython-34m.so
-```
-Reboot the system:
+Reboot:
 ```
 sudo reboot
 ```
-Putty terminates the current session.
+Run **alsamixer** and set Analogue volume to 0 and Digital to 70.
 
-### Install Peppy Player
 
-Connect through SSH using Putty (login as: **pi** password: **raspberry**).
+
+
+### Peppy Player Configuration
+Install all required libraries which Peppy Player depends on:
+```
+sudo apt-get install eject
+pip3 install tornado==4.5.3
+pip3 install RPi.GPIO
+```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
 git clone https://github.com/project-owner/Peppy.git
 ```
-That will install the latest version of Peppy Player (Bosch Edition as of 11/08/2017) in folder **/home/pi/Peppy**.
-Change screen resolution according to the resolution of your screen by modifying the following properties in file **/home/pi/Peppy/config.txt**:
+To start Peppy Player during boot add the following lines to **/etc/rc.local** before **exit 0**:
 ```
-nano /home/pi/Peppy/config.txt
-```
-set width and height properties in **screen.info** section (assuming screen resolution is 480x320):
-```
-[screen.info]
-width = 480
-height = 320
-```
-If you use touchscreen then both properties use.touchscreen and use.mouse should be set to True in section '**usage**':
-```
-use.touchscreen = True
-use.mouse = True
-```
-If you use IR remote control and rotary encoders then relative properties should be set to True as well:
-```
-use.lirc = True
-use.rotary.encoders = True
-```
-If you are planning to control Peppy Player using web browser running on any other device then set property use.web:
-```
-use.web = True
-```
-All other properties can be left untouched. Also you need to install 'tornado' web server:
-```
-pip install tornado==4.5.3
-```
-If this commands doesn't work run it using 'sudo':
-```
-sudo pip install tornado==4.5.3
+sleep 10
+su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
 ```
 
-As this guide assumes that VLC player will be in use the property **player.name** should be set to **vlc** in file **/home/pi/Peppy/players.txt**:
+### Adafruit 3.5" LCD Configuration
+Download and run Adafruit LCD driver installation script:
 ```
-player.name = vlc
+wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/adafruit-pitft.sh
+chmod +x adafruit-pitft.sh
+sudo ./adafruit-pitft.sh
 ```
-Also the property **server.command** in section **vlc.linux** should be changed according to your audio device in file **/home/pi/Peppy/players.txt**:
+In displayed menu select the following options:
 ```
-nano /home/pi/Peppy/players.txt
+Select configuration:
+PiTFT 3.5" resistive touch (320x480)
+Select rotation:
+270 degrees (landscape)
 ```
-Set:
-```
-[vlc.linux]
-server.command = --aout=alsa --alsa-audio-device=hw --verbose=-1
-```
-Make sure that Peppy Player works fine by running the following command in folder **/home/pi/Peppy**:
-```
-python peppy.py
-```
-If this commands doesn't work run it using 'sudo':
-```
-sudo python peppy.py
-```
-You should see Peppy UI in the touchscreen. Test the main functionality by selecting different modes - Radio, Audio Files etc. Check that touchscreen works fine, remote control works fine etc.
-
-Stop Peppy Player by typing **Ctrl-C**.
-
-Setup automatic Peppy Player startup when system boots:
-```
-sudo nano /etc/rc.local
-```
-Add the following lines:
-```
-cd /home/pi/Peppy/
-python peppy.py
-```
-Use 'sudo' if required:
-```
-cd /home/pi/Peppy/
-sudo python peppy.py
-```
-To disable all booting messages during startup remove properties **fbcon=map:10** and **fbcon=font:VGA8x8** from the corresponding line in file **/boot/cmdline.txt**:
-```
-sudo nano /boot/cmdline.txt
-```
-It should look like this:
-```
-dwc_otg.lpm_enable=0 console=serial0,115200 console=tty1 root=/dev/mmcblk0p2 rootfstype=ext4 elevator=deadline fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles
-```
-
-### Reboot
-
-The last step:
+Reboot:
 ```
 sudo reboot
 ```
+
+### Splash Screen Configuration
+Install program which will display splash image during booting:
+```
+sudo apt-get install fbi
+```
+Download service file for splash screen:
+```
+wget https://github.com/project-owner/Peppy.doc/blob/master/files/splash.service
+```
+Move that file to the services folder:
+```
+sudo mv splash.service  /etc/systemd/system
+```
+Enable and start Splash Screen service:
+```
+sudo systemctl enable splash
+sudo systemctl start splash
+```
+
+### Configure LIRC and Pylirc (required only if you will use IR Remote Control)
+
+Install LIRC - the library which handles IR remote controls:
+```
+sudo apt-get install lirc
+```
+After LIRC installation new folder will be created with the following content:
+```
+pi@raspberrypi:~ $ ls /etc/lirc
+irexec.lircrc       lircd.conf    lircd.conf.dist  lircmd.conf.dist   lirc_options.conf.dist
+irexec.lircrc.dist  lircd.conf.d  lircmd.conf      lirc_options.conf
+```
+Three IR Remote Control configuration files should be created. You can use provided files for WD TV Live as an example.
+
+First you need to create file with extension **conf**. This file is specific for each IR Remote Control type. The file should be placed in folder **/etc/lirc/lircd.conf.d**. [Here](https://github.com/project-owner/Peppy.doc/blob/master/files/lircd.conf) is the example content of that file for WD TV Live remote control.
+
+[This web site](https://sourceforge.net/p/lirc-remotes/code/ci/master/tree/remotes/) can be used for downloading this file for specific remote control type.
+
+The second file **lircrc** is required for Peppy Player to handle remote control events. You can download the file this way:
+```
+wget https://github.com/project-owner/Peppy.doc/blob/master/files/lircrc
+sudo mv lircrc /etc/lirc
+```
+The third file can be downloaded the same way:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/hardware.conf
+sudo mv hardware.conf /etc/lirc
+```
+Modify file **/etc/lirc/lirc_options.conf** by setting the following values:
+```
+driver = default
+device = /dev/lirc0
+```
+Find the following line in file **/boot/config.txt**:
+```
+#dtoverlay=lirc-rpi
+```
+And change it to the following line assuming that IR sensor connected to GPIO pin #23:
+```
+dtoverlay=lirc-rpi,gpio_in_pin=23
+```
+Install Pylirc dependencies:
+```
+sudo apt-get install python3-dev
+sudo apt-get install liblircclient-dev
+```
+Install Pylirc:
+```
+wget https://files.pythonhosted.org/packages/a9/e1/a19ed9cac5353ec07294be7b1aefc8f89985987b356e916e2c39b5b03d9a/pylirc2-0.1.tar.gz
+tar xvf pylirc2-0.1.tar.gz
+cd pylirc2-0.1
+```
+Replace file pylircmodule.c:
+```
+rm pylircmodule.c
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/pylircmodule.c
+```
+Install Pylirc:
+```
+sudo python3 setup.py install
+sudo mv /usr/local/lib/python3.5/dist-packages/pylircmodule.cpython-35m-arm-linux-gnueabihf.so /usr/local/lib/python3.5/dist-packages/pylirc.cpython-35m-arm-linux-gnueabihf.so
+```
+
+### Rotary Encoders Configuration
+To enable Rotary Encoders set parameter **use.rotary.encoders** in file **/home/pi/Peppy/config.txt** to **True**.
+
 Congratulations! At this point you should have running Peppy player.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Express) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Updating-Guide)
