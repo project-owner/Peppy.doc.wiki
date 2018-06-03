@@ -1,23 +1,13 @@
-[The HiFiBerry web site](https://www.hifiberry.com/guides/configuring-linux-3-18-x/) explains all steps required to install and configure the software for HiFiBerry Amp+ amplifier. I've got the driver for Amp+ with Raspbian Jessie which I downloaded from the Adafruit web site. There are still some steps required to complete the amplifier configuration.
+[The HiFiBerry web site](https://www.hifiberry.com/guides/configuring-linux-3-18-x/) explains all steps required to install and configure the software for HiFiBerry Amp2 amplifier. Amplifier driver comes with Raspbian OS. There are also some steps required to complete the amplifier configuration.
+
+Comment out the on-board audio system in file ```/boot/config.txt```:
+```
+#dtparam=audio=on
+```
 
 Add the following line to file ```/boot/config.txt```:
 ```
-dtoverlay=hifiberry-amp
-```
-
-Create file ```/etc/asound.conf``` with the following content:
-```
-pcm.!default  {
- type hw card 0
-}
-ctl.!default {
- type hw card 0
-}
-```
-
-Either remove or comment out the line ```dtparam=audio=on``` in file ```/boot/config.txt```. That will disable on-board [Raspberry Pi 3](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-3) audio system: 
-```
-#dtparam=audio=on
+dtoverlay=hifiberry-dacplus
 ```
 
 Reboot the system:
@@ -25,31 +15,20 @@ Reboot the system:
 sudo reboot
 ```
 
-Verify that AMP+ was configured properly by running the following program:
+By default the volume level will be set to 100% which is very loud level. Use ```alsamixer``` to reduce the volume level. Run in console:
 ```
-aplay -l
+alsamixer
 ```
-The output from that program should look like this:
-```
-**** List of PLAYBACK Hardware Devices ****
-card 0: sndrpihifiberry [snd_rpi_hifiberry_amp], device 0: HifiBerry AMP HiFi tas5713-hifi-0 []
-  Subdevices: 1/1
-  Subdevice #0: subdevice #0
-```
-
-By default the volume level will be set to 100% which is very loud level. Use ```amixer``` to reduce the volume level:
-```
-amixer sset Master 70%
-```
-The volume range of the audio player (e.g. Mpd) will be restricted by this setting. Its maximum (100%) will not be louder than defined by ```amixer``` (70%).
+Set Analogue level to 0 and Digital to 70. The volume range of the audio player (e.g. Mpd) will be restricted by this setting. Its maximum (100%) will not be louder than defined by ```alsamixer``` (70%).
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpd.png|alt=mpd]]
 </p>
 
-To test amplifier and speakers run ```speaker-test``` program:
+To test amplifier and speakers run the following commands in console:
 ```
-speaker-test -Dhw -c2 -tsine -f200
+aplay /usr/share/sounds/alsa/Side_Left.wav
+aplay /usr/share/sounds/alsa/Side_Right.wav
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Adafruit-PiTFT) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Python)
