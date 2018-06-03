@@ -6,7 +6,7 @@
 
 The [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) component of the **Peppy** has the following features:
 * It is based on the popular single-board computer [Raspberry Pi 3](https://github.com/project-owner/Peppy.doc/wiki/Raspberry-Pi-3).
-* High quality audio achieved by using integrated Amplifier module [HiFiBerry Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) and [Sony speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers).
+* High quality audio achieved by using integrated Amplifier module [HiFiBerry Amp2](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) and [Sony speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers).
 * The [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware) has seven "senses" to control its functionality:
     * [Mouse](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices#mouse)
     * [Keyboard](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices#keyboard)
