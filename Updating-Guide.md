@@ -12,4 +12,4 @@ git clone https://github.com/project-owner/Peppy.git
 ```
 3. If any changes were made in one of the configuration files (config.txt, players.txt) those changes should be transferred to the same files in new installation. 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Expert) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
