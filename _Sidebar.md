@@ -17,7 +17,7 @@
 * [Software](https://github.com/project-owner/Peppy.doc/wiki/Software)
     * [Raspbian](https://github.com/project-owner/Peppy.doc/wiki/Raspbian)
     * [Adafruit PiTFT](https://github.com/project-owner/Peppy.doc/wiki/Adafruit-PiTFT)
-    * [HiFiBerry Amp+](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp)
+    * [HiFiBerry Amp2](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp)
     * [Python](https://github.com/project-owner/Peppy.doc/wiki/Python)
     * [Pygame](https://github.com/project-owner/Peppy.doc/wiki/Pygame)
     * [Audio Players](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players)
