@@ -275,6 +275,6 @@ sudo reboot
 ```
 Congratulations! At this point you should have running Peppy player.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Updating-Guide)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Express)
 
 
