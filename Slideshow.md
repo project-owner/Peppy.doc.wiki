@@ -16,6 +16,6 @@ update.period = 6
 slides.folder = 
 ```
 * **update.period** - defines in seconds time interval for image updates.
-* **slides.folder** - if specified defines the folder from which screensaver will load images. If not specified will read images from folder ```/home/pi/Peppy/screensaver/slideshow/slides```
+* **slides.folder** - if specified defines the folder from which screensaver will load images. If not specified then screensaver will load images from folder ```/home/pi/Peppy/screensaver/slideshow/slides```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Logo) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter)
