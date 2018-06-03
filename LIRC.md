@@ -1,34 +1,41 @@
-The LIRC is required if you are going to control Peppy player using Infrared Remote Control. To check that LIRC is installed on your system run the program 'irw' which comes with LIRC (this is the program for testing IR remote):
-```
-pi@raspberrypi ~ $ irw
--bash: irw: command not found
-```
-I installed Raspbian from Adafruit web site and in my case LIRC was not included into the Raspbian distro. To install LIRC run the following command:
+Install LIRC - the library which handles IR remote controls:
 ```
 sudo apt-get install lirc
-``` 
-This command will install LIRC libraries and it will create folder ```/etc/lirc``` with default files in it:
 ```
-pi@raspberrypi ~ $ ls /etc/lirc
-hardware.conf  lircrc  lircd.conf
+After LIRC installation new folder will be created with the following content:
 ```
-You should prepare your own files and replace the default files. There are many [tutorials](http://alexba.in/blog/2013/01/06/setting-up-lirc-on-the-raspberrypi/) in the Internet explaining how to create these files. You can use my files created for WD TV Live remote for reference:
+pi@raspberrypi:~ $ ls /etc/lirc
+irexec.lircrc       lircd.conf    lircd.conf.dist  lircmd.conf.dist   lirc_options.conf.dist
+irexec.lircrc.dist  lircd.conf.d  lircmd.conf      lirc_options.conf
+```
+Three IR Remote Control configuration files should be created. You can use files provided for WD TV Live as an example.
 
-* [**hardware.conf**](https://github.com/project-owner/Peppy.doc/blob/master/files/hardware.conf)
-* [**lircd.conf**](https://github.com/project-owner/Peppy.doc/blob/master/files/lircd.conf)
-* [**lircrc**](https://github.com/project-owner/Peppy.doc/blob/master/files/lircrc)
+First you need to create file with extension **conf**. This file is specific for each IR Remote Control type. The file should be placed in folder **/etc/lirc/lircd.conf.d**. [Here](https://github.com/project-owner/Peppy.doc/blob/master/files/lircd.conf) is the example content of that file for WD TV Live remote control.
 
-To test LIRC run the program 'irw' again and press buttons on your remote. You should see the output in the console:
+[This web site](https://sourceforge.net/p/lirc-remotes/code/ci/master/tree/remotes/) can be used for downloading this file for specific remote control type.
+
+The second file **lircrc** is required for Peppy Player to handle remote control events. You can download the file this way:
 ```
-pi@raspberrypi ~ $ irw
-00000000219e10ef 00 KEY_OK WD_TVLIVE
-00000000219ea05f 00 KEY_UP WD_TVLIVE
-00000000219e00ff 00 KEY_DOWN WD_TVLIVE
+wget https://github.com/project-owner/Peppy.doc/blob/master/files/lircrc
+sudo mv lircrc /etc/lirc
 ```
-Finally you have to modify file ```/boot/config.txt```. Remove comments from line with ```dtoverlay=lirc-rpi``` and add GPIO pin number which will receive signal from IR sensor. In my case it's GPIO pin #23:
+The third file can be downloaded the same way:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/hardware.conf
+sudo mv hardware.conf /etc/lirc
+```
+Modify file **/etc/lirc/lirc_options.conf** by setting the following values:
+```
+driver = default
+device = /dev/lirc0
+```
+Find the following line in file **/boot/config.txt**:
+```
+#dtoverlay=lirc-rpi
+```
+And change it to the following line assuming that IR sensor connected to GPIO pin #23:
 ```
 dtoverlay=lirc-rpi,gpio_in_pin=23
 ```
-If you don't provide pin number the [Amp+](https://github.com/project-owner/Peppy.doc/wiki/Amplifier) will not work because it's using GPIO pin #18. LIRC is using the same pin by default. 
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
