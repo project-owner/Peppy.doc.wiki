@@ -47,6 +47,8 @@
     * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
     * [Audiobooks Browser](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
     * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream)
+    * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player)
+    * [CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Headless Mode](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
