@@ -8,8 +8,8 @@ Here is the sequence of steps for Express installation:
 7. In order to use IR remote control [IR sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) should be connected to GPIO pin #23. To enable IR remote control functionality remove comment from the following line in file **/boot/config.txt**: ```dtoverlay=lirc-rpi,gpio_in_pin=23```. If you have IR remote control for WD TV LIVE player you can start using it right away. Otherwise you need to provide your own LIRC configuration files. The parameter **```use.lirc```** in Peppy configuration file **```config.txt```** should be set to **True**.
 8. To enable Rotary Encoders parameter **```use.rotary.encoders```** in Peppy configuration file **```config.txt```** should be set to **True**.
 9. Reboot.
-10. Enjoy.
 
+After completing all these steps Peppy Player should be ready to use.
 
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Expert)
