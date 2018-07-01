@@ -189,7 +189,7 @@ First you need to create file with extension **conf**. This file is specific for
 
 The second file **lircrc** is required for Peppy Player to handle remote control events. You can download the file this way:
 ```
-wget https://github.com/project-owner/Peppy.doc/blob/master/files/lircrc
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/lircrc
 sudo mv lircrc /etc/lirc
 ```
 The third file can be downloaded the same way:
