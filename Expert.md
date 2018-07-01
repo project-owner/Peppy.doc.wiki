@@ -157,7 +157,7 @@ sudo apt-get install fbi
 ```
 Download service file for splash screen:
 ```
-wget https://github.com/project-owner/Peppy.doc/blob/master/files/splash.service
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/splash.service
 ```
 Move that file to the services folder:
 ```
