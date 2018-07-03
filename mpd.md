@@ -70,7 +70,7 @@ The following table lists the functionality available from 'mpd' on different pl
 | File Playback | x           | x           |
 | m3u Playlist  | x           | x           |
 | cue Playlist  | x           | x           |
-| Audiobooks    | x           |             |
+| Audiobooks    | x           | x           |
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
 | CD Player     | x           |             |
