@@ -70,6 +70,7 @@ The following table lists the functionality available from 'vlc' on different pl
 | Audiobooks    | x           | x           |
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
+| CD Player     | x           | x           |
 | Support for UTF-8 filenames | x           | x   |
 | VU Meter Screensaver * |      |             |  
 
