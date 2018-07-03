@@ -51,6 +51,7 @@ The following table lists the functionality available from 'mplayer' on differen
 | Audiobooks    | x             | x               |
 | Streaming Server  |       |           |  
 | Streaming Client  | x         | x               |
+| CD Player     | x             | x               |
 | Support for UTF-8 filenames | x       | x       |
 | VU Meter Screensaver * |     |             |
 
