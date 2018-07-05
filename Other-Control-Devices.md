@@ -12,7 +12,7 @@ Another advantage of the mouse is the fact that all touchscreen events are event
 Any USB keyboard can be also connected to the spare USB connector on the Raspberry Pi. And it will be also automatically recognized and configured by the OS. A keyboard as well as mouse is helpful only during debugging and development. During regular usage there is no need to connect a keyboard to the Peppy player. Though the Peppy [software](https://github.com/project-owner/Peppy.doc/wiki/Software) handles the keyboard key strokes as well.
 
 ### Microphone
-A microphone should be added to your system in order to use Voice Assistant which allows to control Peppy player by voice commands. Depending on the the microphone model it can be connected either through mic input connector (e.g. on Windows machines) or through USB connector (Raspberry Pi). The image bellow shows two microphone types which I used for the project. Any other microphone model can be used as well.
+A microphone should be added to your system in order to use Voice Assistant which allows to control Peppy player by voice commands. Depending on the microphone model it can be connected either through mic input connector (e.g. on Windows machines) or through USB connector (Raspberry Pi). The image bellow shows two microphone types which I used for the project. Any other microphone model can be used as well.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/mic.jpg|alt=mic]]
