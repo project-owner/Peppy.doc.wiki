@@ -9,7 +9,7 @@ It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Z
 
 You can use any other Bluetooth device which you have in your disposal. The connection/configuration procedure is the same for all types of Bluetooth devices.
 
-Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if one of the Rubens Edition Disk Images was in use. Also **bluealsa** library is available on **Raspbian Stretch with Desktop**. Only **Stretch Lite** needs **bluealsa** installation.
+Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. The library allows to use Bluetooth devices as ALSA devices. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if one of the Rubens Edition Disk Images was in use. Also **bluealsa** library is available on **Raspbian Stretch with Desktop**. Only **Stretch Lite** needs **bluealsa** installation.
 
 Install **bluealsa** library using the following command:
 ```
@@ -17,10 +17,109 @@ sudo apt-get install bluealsa
 ```
 
 Bluetooth device connection procedure includes the following steps:
-1. **Find a [MAC Address](https://en.wikipedia.org/wiki/MAC_address)** of your Bluetooth device. This address serves as unique identifier for network devices.
-2. **Use the MAC Address** found in the previous step for pairing and connecting your Bluetooth device to Peppy player.
-3. **Configure automatic connection** of the Bluetooth device to the Peppy player during startup.
+* **Find a [MAC Address](https://en.wikipedia.org/wiki/MAC_address)** of your Bluetooth device. This address serves as unique identifier for network devices.
+* **Pair and connect** your device manually using the MAC Address found in the previous step for pairing and connecting your Bluetooth device to Peppy player.
+* **Configure Bluetooth speaker as ALSA device**.
+* **Configure automatic connection** of the Bluetooth device to the Peppy player during startup.
 
 ### Find a MAC Address
+
+Start Bluetooth control utility:
+```
+sudo bluetoothctl -a
+```
+Start scanning for Bluetooth devices:
+```
+scan on
+```
+Switch your Bluetooth device on and wait until you see it appears in the list of discovered devices. Here is example of output for RAVEtone speaker:
+```
+[CHG] Controller B8:27:EB:E3:B5:16 Discovering: yes
+...
+[NEW] Device 30:22:00:00:2C:B7 RAVEtone BTa2
+```
+Write down the MAC address of your device. For example the address of RAVEtone device in the example above is **30:22:00:00:2C:B7** Every device has its own unique address.
+
+### Pair and connect
+
+Start Bluetooth pairing process (please use your address here):
+```
+pair 30:22:00:00:2C:B7
+```
+Wait until you see the message:
+```
+Pairing successful
+```
+Start trust process (use your address):
+```
+trust 30:22:00:00:2C:B7
+```
+In the end of this process you should see the message:
+```
+Changing 30:22:00:00:2C:B7 trust succeeded
+```
+Connect to the Bluetooth device (use your address):
+```
+connect 30:22:00:00:2C:B7
+```
+The following message should be displayed when connection finished:
+```
+Connection successful
+```
+
+### Configure Bluetooth speaker as ALSA device
+
+Create file **.asoundrc** if it doesn't exist:
+```
+nano /home/pi/.asoundrc
+```
+with the following content:
+```
+pcm.bluealsa {
+    type plug
+    slave.pcm {
+        type bluealsa
+        interface "hci0"
+        device "30:22:00:00:2C:B7"
+        profile "a2dp"
+        delay -20000 # to fix VLC issue
+    }
+}
+```
+You need to specify MAC address of your Bluetooth device in **device** parameter.
+
+Define this ALSA device as output device for Peppy media players in file **/home/pi/Peppy/players.txt**. Here is example for **vlc** player:
+```
+[vlc.linux]
+server.command = --aout=alsa --alsa-audio-device=bluealsa --verbose=-1
+```
+
+### Configure automatic connection
+
+In order to connect Bluetooth device to Peppy player automatically during startup process the script should be created:
+```
+nano /home/pi/connect-bluetooth.sh
+```
+with the following content (use MAC address of your Bluetooth device):
+```
+#!/bin/bash
+bluetoothctl
+connect 30:22:00:00:2C:B7
+quit
+```
+Make script executable:
+```
+chmod +x /home/pi/connect-bluetooth.sh
+```
+Add the script to to the file **/etc/rc.local**:
+```
+sudo nano /etc/rc.local
+```
+After the line where Peppy player starts add the following line:
+```
+sudo cd /home/pi; ./connect-bluetooth.sh
+```
+
+After rebooting and switching on your Bluetooth device it should be automatically connected to the Peppy player.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
