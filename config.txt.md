@@ -10,12 +10,15 @@ depth = 32
 frame.rate = 30
 hdmi = False
 no.frame = False
+flip.touch.xy = False
 ```
 The property ```frame.rate``` defines the screen frame rate. 30 frames per second is the default value. This property affects the animation speed of the scrolling title.
 
 The property ```hdmi``` should be used if HDMI display was connected to the Raspberry Pi board.
 
 ```no.frame``` property allows to display Peppy UI without window frame. That can be useful when player was started in X Window and there is the need to use it in full-screen mode.
+
+Using property ```flip.touch.xy``` it's possible to flip X,Y coordinates for touchscreen events.
 
 #### usage
 This section contains properties which can switch on/off different functionality in Peppy player.
@@ -96,6 +99,17 @@ stream = True
 cd-player = False
 ```
 
+#### screensaver.menu
+These properties allow to enable/disable the particular screensaver. When disabled it will not show up in the Screensaver menu.
+```
+[screensaver.menu]
+clock = True
+logo = True
+slideshow = True
+peppymeter = True
+peppyweather = True
+```
+
 #### voice.assistant
 The properties specific for the Voice Assistant should be defined in this section.
 ```
@@ -124,50 +138,6 @@ The font for Peppy player is located in folder ```Peppy/font/```. It can be chan
 ```
 [font]
 font.name = FiraSans.ttf
-```
-
-#### order sections
-The properties in these sections define the order of menu items in different screens.
-```
-[order.home.menu]
-radio = 1
-audio-files = 2
-screensaver = 3
-language = 4
-about = 5
-stream = 6
-```
-```
-[order.language.menu]
-en_us = 1
-de = 2
-fr = 3
-ru = 4
-```
-```
-[order.genre.menu]
-news = 1
-culture = 2
-retro = 3
-children = 4
-classical = 5
-pop = 6
-jazz = 7
-rock = 8
-contemporary = 9
-```
-```
-[order.screensaver.menu]
-clock = 1
-logo = 2
-slideshow = 3
-vumeter = 4
-```
-```
-[order.screensaver.delay.menu]
-delay.1 = 1
-delay.3 = 2
-delay.off = 3
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
