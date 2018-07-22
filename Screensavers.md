@@ -34,4 +34,6 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 ### Screensaver Configuration parameters
 Each screensaver has its own configuration file called **screensaver-config.txt**. This file is located in screensaver's folder. For example **Clock** screensaver has configuration file in folder **/home/pi/Peppy/screensaver/clock**. The configuration file contains parameters which can be used to adjust behavior of the particular screensaver.
 
+The Weather screensaver has its own configuration file **weather-config.txt**. The file is located in the language specific folder.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Resolution) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Clock)
