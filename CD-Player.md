@@ -28,7 +28,7 @@ If **CD Player** mode was enabled but CD player was not connected to Raspberry P
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/cd-5.png|alt=cd-5]]
 </p>
 
-After selecting CD track in **[CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)** the **CD Player** screen will be displayed. If Peppy player can find CD album art on web site **Discogs.com** then it will be displayed in UI. If album art cannot be found then the default CD image will be displayed instead. Here are several screenshots of the CD player with CD album art discovered on **Discogs.com** web site for some CDs from my collection:
+After selecting CD track in **[CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)** the **CD Player** screen will be displayed. If Peppy player can find CD album art on web site **Discogs.com** then it will be displayed in UI. If album art cannot be found then the default CD image will be displayed instead. Here are several screenshots of the CD player with CD album art fetched from **Discogs.com** web site for some CDs from my collection:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/cd-art-1.png|alt=cd-art-1]]
