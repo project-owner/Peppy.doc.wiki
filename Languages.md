@@ -160,7 +160,7 @@ Peppy player is using web site **librivox.org** for listening audiobooks. The au
 * Tamil
 * Urdu
 
-If the language which you are adding is not in this list then Audiobooks menu option will be disabled in Home menu and this functionality will not be available. Japanese is in the list and Audiobooks player for Japanese audiobooks looks like this:
+If the language which you are adding is not in this list then Audiobooks menu option will be disabled in Home menu and this functionality will not be available. Japanese is in the list and Audiobooks player for Japanese looks like this:
 
 <p align="left">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/j-4.png|alt=j-4]]
