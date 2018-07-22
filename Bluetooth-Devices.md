@@ -119,7 +119,7 @@ sudo nano /etc/rc.local
 ```
 After the line where Peppy player starts add the following line:
 ```
-sudo cd /home/pi; ./connect-bluetooth.sh
+sudo /home/pi/connect-bluetooth.sh
 ```
 
 After rebooting and switching on your Bluetooth device it should be automatically connected to the Peppy player.
