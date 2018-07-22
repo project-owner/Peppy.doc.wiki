@@ -1,4 +1,4 @@
-It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Zero W. There are many different Bluetooth devices on the market. The following portable Bluetooth speakers have been tested with Peppy player:
+It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Zero W. There are many different Bluetooth devices on the market. The following portable Bluetooth speakers were tested with Peppy player:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/bt.jpg|alt=bt]]
@@ -7,7 +7,7 @@ It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Z
 1. [RAVEtone 20W Wireless HD Stereo Speaker](https://www.amazon.com/Portable-Bluetooth-Speakers-RAVEtone-Hands-free/dp/B079HSWWNC)
 2. [Bluetooth Speaker Pink Flower Print Ashley Mary](https://www.ebay.com/sch/i.html?_nkw=Bluetooth+Speaker+Pink+Flower+Print+Ashley+Mary)
 
-You can use any other Bluetooth device which you have in your disposal. The connection/configuration procedure is the same for all types of Bluetooth devices.
+You can use any other Bluetooth device which you have in your disposal. The configuration procedure is the same for all types of Bluetooth devices.
 
 Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. The library allows to use Bluetooth devices as ALSA devices. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if one of the Rubens Edition Disk Images was in use. Also **bluealsa** library is available on **Raspbian Stretch with Desktop**. Only **Stretch Lite** needs **bluealsa** installation.
 
