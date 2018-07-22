@@ -1,4 +1,5 @@
 The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo Weather web service. It allows to get weather conditions for any location in the world. Here are the screenshots of the screensaver for English-USA, German, French and Russian (resolution 320*240):
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-us.png|alt=weather-us]]
 </p>
@@ -11,6 +12,8 @@ The Weather screensaver displays today's weather and 6 days weather forecast. Th
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-ru.png|alt=weather-ru]]
 </p>
+
+Many thanks to Nadia (France) and Klaus (Germany) for their help in localization of the weather labels.
 
 ### Configuration Parameters
 The screensaver has its own configuration file **weather-config.txt**. This file is located in the folder specific for each language. For example for German it's located in folder **/home/pi/Peppy/languages/German**. Here is the description of the most important configuration parameters:
