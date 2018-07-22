@@ -122,4 +122,4 @@ sudo cd /home/pi; ./connect-bluetooth.sh
 
 After rebooting and switching on your Bluetooth device it should be automatically connected to the Peppy player.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Speakers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
