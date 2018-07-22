@@ -62,20 +62,6 @@ SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
 ```
 Without these changes Pygame will crash with exception **Unable to open console** when started under **pi** user.
 
-### VLC configuration
-Install VLC media player:
-```
-sudo apt-get install vlc
-```
-Install Python 3 package management utility **pip3**:
-```
-sudo apt-get install python3-pip
-```
-Install VLC Python wrapper required for Peppy Player to communicate with VLC player:
-```
-pip3 install python-vlc
-```
-
 ### Pygame Configuration
 Install Pygame library required by Peppy Player for GUI purposes:
 ```
@@ -89,6 +75,22 @@ chmod +x installsdl.sh
 Run the script:
 ```
 sudo ./installsdl.sh
+```
+
+### Install pip3
+This package management utility is required for installing different libraries for Python 3. To install **pip3** run the following command:
+```
+sudo apt-get install python3-pip
+```
+
+### VLC configuration
+Install VLC media player:
+```
+sudo apt-get install vlc
+```
+Install VLC Python wrapper required for Peppy Player to communicate with VLC player:
+```
+pip3 install python-vlc
 ```
 
 ### Configure HiFiBerry Amp2
@@ -111,15 +113,20 @@ sudo reboot
 ```
 Run **alsamixer** and set Analogue volume to 0 and Digital to 70.
 
+### git installation
+This version control system is required to install Peppy Player code from GitHub. It can be installed by running the following command:
+```
+sudo apt-get install git
+```
 
-
-
-### Peppy Player Configuration
+### Peppy Player Installation
 Install all required libraries which Peppy Player depends on:
 ```
 sudo apt-get install eject
 pip3 install tornado==4.5.3
 pip3 install RPi.GPIO
+pip3 install discogs_client
+sudo apt-get install bluealsa
 ```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
