@@ -9,6 +9,8 @@ It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Z
 
 You can use any other Bluetooth device which you have in your disposal. The configuration procedure is the same for all types of Bluetooth devices.
 
+This installation/configuration guide was inspired by the work which was done in this area by Klaus (Munich). His [very  detailed guide](https://forum-raspberrypi.de/forum/thread/38902-bluetooth-audio-for-headless-raspbian-jessie/?postID=330844#post330844) is available on German Raspberry Pi forum.
+
 Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. The library allows to use Bluetooth devices as ALSA devices. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if one of the Rubens Edition Disk Images was in use. Also **bluealsa** library is available on **Raspbian Stretch with Desktop**. Only **Stretch Lite** needs **bluealsa** installation.
 
 Install **bluealsa** library using the following command:
