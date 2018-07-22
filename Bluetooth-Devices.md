@@ -75,14 +75,14 @@ nano /home/pi/.asoundrc
 ```
 with the following content:
 ```
-pcm.bluealsa {
+pcm.my-bluealsa-device {
     type plug
     slave.pcm {
         type bluealsa
         interface "hci0"
         device "30:22:00:00:2C:B7"
         profile "a2dp"
-        delay -20000 # to fix VLC issue
+        delay -20000
     }
 }
 ```
@@ -91,7 +91,7 @@ You need to specify MAC address of your Bluetooth device in **device** parameter
 Define this ALSA device as output device for Peppy media players in file **/home/pi/Peppy/players.txt**. Here is example for **vlc** player:
 ```
 [vlc.linux]
-server.command = --aout=alsa --alsa-audio-device=bluealsa --verbose=-1
+server.command = --aout=alsa --alsa-audio-device=my-bluealsa-device --verbose=-1
 ```
 
 ### Configure automatic connection
