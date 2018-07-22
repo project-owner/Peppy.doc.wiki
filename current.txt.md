@@ -62,4 +62,4 @@ rock =
 contemporary = 
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/players.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/players.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Languages)
