@@ -16,6 +16,8 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 2. **3 minutes**.
 3. **Off**.
 
+Each screensaver can be enabled/disabled in the configuration file [**config.txt**](https://github.com/project-owner/Peppy.doc/wiki/config.txt) in section [**screensaver.menu**](https://github.com/project-owner/Peppy.doc/wiki/config.txt#screensavermenu). When disabled the screensaver will not show up in the menu.
+
 ### Navigation
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
