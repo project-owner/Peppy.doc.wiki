@@ -5,10 +5,7 @@ This file contains properties which define the current state of the Peppy Player
 [current]
 mode = 
 language = 
-radio.playlist = 
-station = 
 stream = 
-stream.server = 
 ```
 #### player.settings
 ```
@@ -46,20 +43,6 @@ book.time =
 [screensaver]
 name = 
 delay = 
-```
-#### previous.stations
-This section contains properties which define radio station numbers for each genre. It is updated upon system shutdown. If you switch to new genre the last played station from that genre will start playing.
-```
-[previous.stations]
-news = 
-culture = 
-retro = 
-children = 
-classical = 
-pop = 
-jazz = 
-rock = 
-contemporary = 
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/players.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Languages)
