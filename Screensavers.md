@@ -8,6 +8,7 @@ The Screensaver type can be chosen from the following items:
 2. [**Logo**](https://github.com/project-owner/Peppy.doc/wiki/Logo).
 3. [**Slideshow**](https://github.com/project-owner/Peppy.doc/wiki/Slideshow) (default).
 4. [**VU Meter**](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter).
+5. [**Weather**](https://github.com/project-owner/Peppy.doc/wiki/Weather).
 
 The Screensaver delay is the time of inactivity (no user actions) after which screensaver starts. The delay can be one of the following:
 
