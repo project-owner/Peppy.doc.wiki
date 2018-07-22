@@ -26,6 +26,7 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 | ![](/project-owner/Peppy.doc/blob/master/images/software/logo-icon.png) | Logo |  |  | logo | Switch to Logo screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/slideshow-icon.png) | Slideshow |  |  | slide show | Switch to Slideshow screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/peppyweather.png) | Weather |  |  | weather | Switch to Weather screensaver |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 ### Screensaver Configuration parameters
