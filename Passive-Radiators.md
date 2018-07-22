@@ -13,4 +13,4 @@ PR also adds some completed look to the back side of the system. The following i
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/pr-3.jpg|alt=pr-3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Speakers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Devices) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply)
