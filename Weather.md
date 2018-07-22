@@ -20,7 +20,7 @@ The screensaver has its own configuration file **weather-config.txt**. This file
 * **country** - define country in this parameter
 * **region** - this parameter can be used to avoid ambiguity. For example almost all states in USA have city/town called Washington. D.C. should be defined in this parameter for USA capital.
 * **update.period** - update period can be defined in this parameter in seconds (default - 10 seconds). This period defines how often the screen with today's weather will be replaced by the 6 days forecast screen.
-* **unit** - this parameter can used to define temperature unit. It can be either C or F
+* **unit** - this parameter can be used to define temperature unit. It can be either 'c' for Celsius or 'f' for Fahrenheit.
 * **military.time.format** - this property can be used to specify military time format (e.g. 23:00).
 
 Here is example of configuration parameters for Munich:
