@@ -20,7 +20,7 @@ The process of adding new language involves the following steps:
 3. Add **flag.png** image which will serve as the label for the language.
 4. Prepare file **labels.properties**. This file consists of all UI labels.
 5. Prepare file **voice-commands.properties** which keeps all voice commands for voice assistant.
-6. Create file **weather-config.txt**. This files has configuration parameters for the Weather screensaver.
+6. Create file **weather-config.txt**. This file has configuration parameters for the Weather screensaver.
 7. Provide TTF font file for your language if the default font **FiraSans.ttf** doesn't support your language.
 8. Create web radio playlists.
 
