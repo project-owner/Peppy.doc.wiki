@@ -113,7 +113,7 @@ Make script executable:
 ```
 chmod +x /home/pi/connect-bluetooth.sh
 ```
-Add the script to to the file **/etc/rc.local**:
+Add the script to the file **/etc/rc.local**:
 ```
 sudo nano /etc/rc.local
 ```
