@@ -10,6 +10,11 @@ That backup copy will allow to transfer the current configuration settings to th
 ```
 git clone https://github.com/project-owner/Peppy.git
 ```
-3. If any changes were made in one of the configuration files (config.txt, players.txt) those changes should be transferred to the same files in new installation. 
+3. If any changes were made in one of the configuration files (config.txt, players.txt) those changes should be transferred to the same files in new installation.
+
+4. New dependencies/libraries which were added to the new version of the player should be installed as well. For example the following library should be installed for the Rubens Edition:
+```
+pip3 install discogs_client
+```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Expert) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration)
