@@ -48,13 +48,14 @@ In this mode Peppy player can playback streams received from a streaming server.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/stream-screen.png|alt=stream-screen]]
 </p>
 
-To add new stream to this menu the corresponding record should be made in file **/home/pi/Peppy/streams/streams.m3u**. It should contain three lines:
+To add new stream to this menu the corresponding record should be made in file **/home/pi/Peppy/streams/streams.m3u**. It should contain two lines:
 ```
-#0
 #Example Stream
 http://kuow.streamguys1.com/kuow2-hi.mp3
 ```
-The first line defines the index/order of the stream in menu. At the same time it specifies the filename of the stream image which will be displayed. If the file with such name (e.g. 0.png) doesn't exist the default image **default-stream.png** will be displayed instead. The second line defines the name of the stream. It will be displayed in the title area of the screen. The third line defines stream URL.
+The first line defines the name of the stream. It will be displayed in the title area of the screen. At the same time it specifies the filename of the stream image which will be displayed. If the file with such name doesn't exist the default image **default-stream.png** will be displayed instead.
+
+The third line defines the stream URL.
 
 The following properties should be defined in **config.txt** in order to use Peppy player web client as a streaming client:
 ```
