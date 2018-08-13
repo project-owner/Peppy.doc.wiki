@@ -19,7 +19,7 @@ By default the volume level will be set to 100% which is very loud level. Use ``
 ```
 alsamixer
 ```
-Set Analogue level to 0 and Digital to 70. The volume range of the audio player (e.g. Mpd) will be restricted by this setting. Its maximum (100%) will not be louder than defined by ```alsamixer``` (70%).
+Set Analogue level to 0 and Digital to 70. The volume range of the audio player (e.g. Mpd) will be restricted by this setting. Its maximum value (100%) will not be louder than the one defined by ```alsamixer``` (70%).
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpd.png|alt=mpd]]
