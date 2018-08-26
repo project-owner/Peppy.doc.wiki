@@ -24,4 +24,4 @@ If folder contains one of the image files listed in the property **folder.images
 |  | Select menu item | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter   | okay, select | Select highlighted menu item |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groupes) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
