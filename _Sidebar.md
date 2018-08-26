@@ -43,7 +43,7 @@
     * [About](https://github.com/project-owner/Peppy.doc/wiki/About)
     * [Home Screen](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
     * [Radio Player](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
-    * [Radio Genres](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres)
+    * [Radio Groups](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups)
     * [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
     * [File Player](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
     * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
