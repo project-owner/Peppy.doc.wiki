@@ -30,6 +30,7 @@
     * [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
     * [Radio Playlists](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists)
     * [Voice Assistant](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant)
+    * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
 * [Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
     * [Express](https://github.com/project-owner/Peppy.doc/wiki/Express)
     * [Expert](https://github.com/project-owner/Peppy.doc/wiki/Expert)
