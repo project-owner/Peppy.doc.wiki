@@ -107,5 +107,5 @@ Peppy Player shows album art for all radio stations which provide such informati
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/radio-album-art.jpg|alt=album-art]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups)
 
