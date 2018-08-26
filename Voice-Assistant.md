@@ -80,4 +80,4 @@ When Peppy player recognizes the voice command it will print it in the title bar
 
 To stop VA just say **stop** or tap/click on the title bar.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
