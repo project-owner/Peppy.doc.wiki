@@ -99,5 +99,13 @@ The single click on the volume knob will mute the sound.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/volume-2.png|alt=volume-2]]
 </p>
 
+### Album Art
+
+Peppy Player shows album art for all radio stations which provide such information as current artist and current song name. The images are retrieved from **discogs.com** web site. In most cases (~90%) the images are correct. In some cases the images are not correct either due to ambiguity in the query string or because of multiple results returned from **discogs.com**. Peppy player is always using the first image returned from the **discogs.com**. Here are some examples of Radio Player with album art from **discogs.com**.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/radio-album-art.jpg|alt=album-art]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres)
 
