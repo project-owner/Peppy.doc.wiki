@@ -2,7 +2,7 @@ Peppy Player leverages ALSA Equalizer plugin. It can be installed using the foll
 ```
 sudo apt-get install -y libasound2-plugin-equal
 ```
-After installation the entry for the Equalizer plugin should be added to the ALSA configuration file **.asoundrc**. The file should be created in folder **/home/pi** if it doesn't exist. Here is the content of that file:
+After installation the entry for the Equalizer plugin should be added to the ALSA configuration file **.asoundrc**. If the file doesnt't exist it should be created in the folder **/home/pi**. Here is the content of that file:
 ```
 pcm.!default {
   type plug
