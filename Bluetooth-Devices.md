@@ -124,4 +124,38 @@ sudo /home/pi/connect-bluetooth.sh
 
 After rebooting and switching on your Bluetooth device it should be automatically connected to the Peppy player.
 
+### Configuration for Bluetooth and Equalizer.
+
+If Bluetooth device and Equalizer are in use at the same time then the configuration file **.asoundrc** should looks like this:
+```
+pcm.!default {
+  type plug
+  slave.pcm plugequal;
+}
+ctl.!default {
+  type hw card 0
+}
+ctl.equal {
+  type equal;
+}
+pcm.plugequal {
+  type equal;
+  slave.pcm "my-bluealsa-device";
+}
+pcm.equal {
+  type plug;
+  slave.pcm plugequal;
+}
+pcm.my-bluealsa-device {
+    type plug
+    slave.pcm {
+        type bluealsa
+        interface "hci0"
+        device "30:22:00:00:2C:B7"
+        profile "a2dp"
+        delay -20000
+    }
+}
+```
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Speakers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
