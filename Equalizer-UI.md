@@ -26,6 +26,12 @@ During shutdown procedure the player stores the current equalizer profile and lo
 |:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player | Open current player screen |
+|  | Left | ![](/project-owner/Peppy.doc/blob/master/images/software/left-button.png) | Arrow key Left   | left, go left | Select next frequency band slider on the left |
+|  | Right| ![](/project-owner/Peppy.doc/blob/master/images/software/right-button.png) | Arrow key Right | right, go right | Select next frequency band slider on the right |
+|  | Up | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Arrow key Up   | up, go up | Increase value by 1 |
+|  | Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Arrow key Down   | down, go down | Decrease value by 1 |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Bulk Increase | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up   | next page | Increase value by 10 |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Bulk Decrease | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | previous page | Decrease value by 10 |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
