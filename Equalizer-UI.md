@@ -32,12 +32,12 @@ During shutdown procedure the player stores the current equalizer profile and lo
 |  | Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Arrow key Down   | down, go down | Decrease value by 1 |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Bulk Increase | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up   | next page | Increase value by 10 |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Bulk Decrease | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | previous page | Decrease value by 10 |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/classical-icon.png) | Classical | ![](/project-owner/Peppy.doc/blob/master/images/software/1.png) | 1 | classical | Set Classical profile | 
-| ![](/project-owner/Peppy.doc/blob/master/images/software/pop-icon.png) | Pop | ![](/project-owner/Peppy.doc/blob/master/images/software/2.png) | 2 | pop | Set Pop profile |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/jazz-icon.png) | Jazz | ![](/project-owner/Peppy.doc/blob/master/images/software/3.png) | 3 | jazz | Set to Jazz profile |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/rock-icon.png) | Rock | ![](/project-owner/Peppy.doc/blob/master/images/software/4.png) | 4 | rock | Set Rock profile |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/contemporary-icon.png) | Contemporary | ![](/project-owner/Peppy.doc/blob/master/images/software/5.png) | 5 | contemporary | Set Contemporary profile |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/neutral.png) | Neutral | ![](/project-owner/Peppy.doc/blob/master/images/software/6.png) | 6 |  | Set Neutral profile |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/classical-icon.png) | Classical | ![](/project-owner/Peppy.doc/blob/master/images/software/1.png) | 1 | one | Set Classical profile | 
+| ![](/project-owner/Peppy.doc/blob/master/images/software/pop-icon.png) | Pop | ![](/project-owner/Peppy.doc/blob/master/images/software/2.png) | 2 | two | Set Pop profile |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/jazz-icon.png) | Jazz | ![](/project-owner/Peppy.doc/blob/master/images/software/3.png) | 3 | three | Set to Jazz profile |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/rock-icon.png) | Rock | ![](/project-owner/Peppy.doc/blob/master/images/software/4.png) | 4 | four | Set Rock profile |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/contemporary-icon.png) | Contemporary | ![](/project-owner/Peppy.doc/blob/master/images/software/5.png) | 5 | five | Set Contemporary profile |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/neutral.png) | Neutral | ![](/project-owner/Peppy.doc/blob/master/images/software/6.png) | 6 | six | Set Neutral profile |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
