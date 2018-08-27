@@ -127,6 +127,8 @@ pip3 install tornado==4.5.3
 pip3 install RPi.GPIO
 pip3 install discogs_client
 sudo apt-get install bluealsa
+pip3 install pynanosvg
+sudo apt-get install -y libasound2-plugin-equal
 ```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
@@ -136,6 +138,42 @@ To start Peppy Player during boot add the following lines to **/etc/rc.local** b
 ```
 sleep 10
 su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+```
+
+### Equalizer Configuration
+If you are not going to use Equalizer then it can be disabled in file **/home/pi/Peppy/config.txt**:
+```
+[home.menu]
+...
+equalizer = False
+```
+If equalizer was disabled this section can be skipped.
+
+To use equalizer create **.asoundrc** file in folder **/home/pi** with the following content:
+```
+pcm.!default {
+  type plug
+  slave.pcm plugequal;
+}
+ctl.!default {
+  type hw card 0
+}
+ctl.equal {
+  type equal;
+}
+pcm.plugequal {
+  type equal;
+  slave.pcm "plughw:0,0";
+}
+pcm.equal {
+  type plug;
+  slave.pcm plugequal;
+}
+```
+Define **equal** device in file **/home/pi/Peppy/players.txt**:
+```
+[vlc.linux] 
+server.command = --aout=alsa --alsa-audio-device=equal --verbose=-1
 ```
 
 ### Adafruit 3.5" LCD Configuration
