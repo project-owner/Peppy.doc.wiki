@@ -20,7 +20,11 @@ audiobooks = True
 stream = True
 cd-player = False
 ```
-When the particular mode was disabled it will not show up in the Home menu.
+When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/no-connection.png|alt=no-connection]]
+</p>
 
 ### Navigation
 
