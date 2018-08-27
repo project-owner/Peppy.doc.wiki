@@ -29,4 +29,4 @@ If there are multiple CD/DVD drives installed then after selecting **CD Player**
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/CD-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/CD-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
