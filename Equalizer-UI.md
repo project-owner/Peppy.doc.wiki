@@ -1,4 +1,4 @@
-The Equalizer UI allows to set different values for 10 frequency bands. This functionality relies on ALSA Equalizer plugin.
+The Equalizer UI allows to set different values for 10 frequency bands. This functionality relies on ALSA Equalizer plugin. By default all frequency bands have the same value 66:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/eq-1.png|alt=eq-1]]
