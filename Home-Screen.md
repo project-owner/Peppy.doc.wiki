@@ -39,6 +39,7 @@ When the particular mode was disabled it will not show up in the Home menu. If t
 | ![](/project-owner/Peppy.doc/blob/master/images/software/radio-icon.png) | Radio |  |  | radio, go radio | Open Radio screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-files-icon.png) | Audio Files |  |  | files, go files, audio files | Open File playback screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/stream-icon.png) | Stream|  |  | stream, go stream | Open Stream player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/stream-icon.png) | Stream |  |  | stream, go stream | Open Stream player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/cd-player.png) | CD Player |  |  |  | Open CD Player screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
