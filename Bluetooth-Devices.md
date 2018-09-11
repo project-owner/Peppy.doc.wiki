@@ -126,7 +126,7 @@ After rebooting and switching on your Bluetooth device it should be automaticall
 
 ### Configuration for Bluetooth and Equalizer.
 
-If Bluetooth device and Equalizer are in use at the same time then the configuration file **.asoundrc** should looks like this:
+If Bluetooth device and Equalizer are in use at the same time then the configuration file **.asoundrc** should look like this:
 ```
 pcm.!default {
   type plug
