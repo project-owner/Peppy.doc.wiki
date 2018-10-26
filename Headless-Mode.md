@@ -8,6 +8,6 @@ As the only UI available in this case is Web UI the property enabling web server
 ```
 use.web = True
 ```
-The **Tornado** web server should be installed for this functionality. Pleaase refer [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI) page for installation details.
+The **Tornado** web server should be installed for this functionality. Please refer [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI) page for installation details.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Web-UI) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Resolution)
