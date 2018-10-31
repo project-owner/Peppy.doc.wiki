@@ -14,4 +14,10 @@ vertical.size.percent = 30
 * **update.period** - defines in seconds time interval for image position updates.
 * **vertical.size.percent** - defines the image size in relation to the screen height.
 
+The current album art will occupy the whole screen height when parameter **vertical.size.percent** is 100:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-5.jpg|alt=saver-5]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Clock) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Slideshow)
