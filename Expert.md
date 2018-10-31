@@ -176,6 +176,34 @@ Define **equal** device in file **/home/pi/Peppy/players.txt**:
 server.command = --aout=alsa --alsa-audio-device=equal --verbose=-1
 ```
 
+### Peppyalsa Plugin Configuration
+**peppyalsa** plugin should be installed in order to use VU Meter and Spectrum Analyzer screensavers. More detailed description about **peppyalsa** plugin can be found on its [wiki pages](https://github.com/project-owner/peppyalsa.doc/wiki).
+Here are the commands which will build the plugin and copy it to the folder **/usr/local/lib**:
+```
+cd /home/pi
+git clone https://github.com/project-owner/peppyalsa.git
+cd peppyalsa
+sudo apt-get install build-essential autoconf automake libtool libasound2-dev libfftw3-dev
+aclocal && libtoolize
+autoconf && automake --add-missing
+./configure && make
+```
+Get the ALSA configuration file which supports **peppyalsa** plugin:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-peppyalsa
+mv .asoundrc-peppyalsa /home/pi/.asoundrc
+```
+If you use both plugins: **equalizer** and **peppyalsa** then get the file which supports two plugins:
+```
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-equal-peppyalsa
+mv .asoundrc-equal-peppyalsa /home/pi/.asoundrc
+```
+Finally define **default** as output device in the configuration file **/home/pi/Peppy/players.txt**:
+```
+vlc.linux] 
+server.command = --aout=alsa --alsa-audio-device=default --verbose=-1
+```
+
 ### Adafruit 3.5" LCD Configuration
 Download and run Adafruit LCD driver installation script:
 ```
