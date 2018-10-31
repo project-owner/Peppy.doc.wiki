@@ -24,6 +24,10 @@ update.ui.interval = 0.02
 * **pipe.name** - the name of the named pipe from which the screensaver reads data.
 * **size** - the number of frequency bands in spectrum.
 * **amplifier** - this parameter defines amplitude amplifier. It can be used to increase spectrum amplitude.
-* **update.ui.interval** - defines in seconds UI update interval. 
+* **update.ui.interval** - defines in seconds UI update interval.
+
+<p align="center">
+[[https://raw.githubusercontent.com/project-owner/peppyalsa.doc/master/images/sa.png|alt=sa]]
+</p>
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Weather)
