@@ -1,7 +1,7 @@
 The Spectrum Analyzer screensaver displays spectrum data.
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-6.png|alt=saver-6]]
+[[https://raw.githubusercontent.com/project-owner/peppyalsa.doc/master/images/spectrum.png|alt=spectrum]]
 </p>
 
 This screensaver depends on the [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) plugin which provides spectrum data in the named pipe. The screensaver reads that data from the other end of the pipe.
