@@ -3,7 +3,7 @@ Peppy player leverages several ALSA plugins which are required for such function
 * **VU Meter screensaver** - this functionality requires **peppyalsa** plugin
 * **Spectrum Analyzer screensaver** - this screensaver also requires **peppyalsa** plugin
 
-The details about **peppyalsa** plugin installation and configuration can be found on the [corresponding wiki pages](https://github.com/project-owner/peppyalsa.doc/wiki). If you use one of the [**dick images**](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) then you can skip this chapetr as all plugins are installed and configured in all disk images.
+The details about **peppyalsa** plugin installation and configuration can be found on the [corresponding wiki pages](https://github.com/project-owner/peppyalsa.doc/wiki). If you use one of the [dick images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) then you can skip this chapetr as all plugins are installed and configured in all disk images.
 
 Each plugin should be declared as ALSA device either in the system file **/etc/asound.conf** for all users or in user-specific file for example **/home/pi/.asoundrc** for **pi** user. This chapter will describe user-specific file **.asoundrc**. The ALSA device defined in that file should be also specified in the configuration file **/home/pi/Peppy/players.txt**. For example **equal** device defined in **.asoundrc** should be defined the following way for VLC player on Linux:
 ```
