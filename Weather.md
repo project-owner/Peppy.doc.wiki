@@ -1,16 +1,16 @@
 The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo Weather web service. It allows to get weather conditions for any location in the world. Here are the screenshots of the screensaver for English-USA, German, French and Russian (resolution 320*240):
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-us.png|alt=weather-us]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-us-new.png|alt=weather-us]]
 </p>
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-de.png|alt=weather-de]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-de-new.png|alt=weather-de]]
 </p>
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-fr.png|alt=weather-fr]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-fr-new.png|alt=weather-fr]]
 </p>
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-ru.png|alt=weather-ru]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-ru-new.png|alt=weather-ru]]
 </p>
 
 Many thanks to Nadia (France) and Klaus (Germany) for their help in localization of the weather labels.
