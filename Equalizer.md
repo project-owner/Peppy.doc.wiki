@@ -34,4 +34,4 @@ server.command = --aout=alsa --alsa-audio-device=equal --verbose=-1
 ```
 At the moment Peppy Player doesn't provide Equalizer functionality on Windows platform.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration)
