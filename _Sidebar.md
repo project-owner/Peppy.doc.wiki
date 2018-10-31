@@ -31,6 +31,7 @@
     * [Radio Playlists](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists)
     * [Voice Assistant](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
+    * [ALSA Configuration](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration)
 * [Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
     * [Express](https://github.com/project-owner/Peppy.doc/wiki/Express)
     * [Expert](https://github.com/project-owner/Peppy.doc/wiki/Expert)
