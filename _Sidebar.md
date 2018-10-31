@@ -62,6 +62,7 @@
     * [Logo](https://github.com/project-owner/Peppy.doc/wiki/Logo)
     * [Slideshow](https://github.com/project-owner/Peppy.doc/wiki/Slideshow)
     * [VU Meter](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter)
+    * [Spectrum Analyzer](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer)
     * [Weather](https://github.com/project-owner/Peppy.doc/wiki/Weather)
 * [Woodware](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
     * [Design](https://github.com/project-owner/Peppy.doc/wiki/Design)
