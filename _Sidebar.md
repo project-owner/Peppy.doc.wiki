@@ -58,6 +58,7 @@
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Headless Mode](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
     * [Resolution](https://github.com/project-owner/Peppy.doc/wiki/Resolution)
+    * [Recursive Playback](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback)
 * [Screensavers](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
     * [Clock](https://github.com/project-owner/Peppy.doc/wiki/Clock)
     * [Logo](https://github.com/project-owner/Peppy.doc/wiki/Logo)
