@@ -12,4 +12,4 @@ Peppy Player software can support any resolution. There is no limit neither on t
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/vector.png|alt=vector]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback)
