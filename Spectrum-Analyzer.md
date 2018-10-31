@@ -4,7 +4,7 @@ The Spectrum Analyzer screensaver displays spectrum data.
 [[https://raw.githubusercontent.com/project-owner/peppyalsa.doc/master/images/spectrum.png|alt=spectrum]]
 </p>
 
-This screensaver depends on the [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) plugin which provides spectrum data in the named pipe. The screensaver reads that data from the other end of the pipe.
+This screensaver depends on the [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) plugin which provides spectrum data in the named pipe. The screensaver reads that data from the other end of the pipe. The plugin should be installed in order to use Spectrum Analyzer screensaver functionality.
 
 ### Configuration Parameters
 The screensaver has the following default parameters in file **screensaver-config.txt**:
