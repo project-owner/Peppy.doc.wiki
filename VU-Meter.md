@@ -4,6 +4,6 @@ This screensaver displays volume level in a form of traditional VU Meter. There 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-4.jpg|alt=saver-4]]
 </p>
 
-This screensaver depends on the [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) plugin which provides volume data in the named pipe. The screensaver reads that data from the other end of the pipe.
+This screensaver depends on the [**peppyalsa**](https://github.com/project-owner/peppyalsa.doc/wiki) plugin which provides volume data in the named pipe. The screensaver reads that data from the other end of the pipe. The plugin should be installed in order to use VU Meter screensaver functionality.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Slideshow) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer)
