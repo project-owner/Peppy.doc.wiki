@@ -1,4 +1,4 @@
-The Logo Screensaver displays the current radio station logo for the Radio mode and current album art for the File Playback and CD Player modes. It periodically changes image position on screen. The time interval for image updates can be defined in parameter **update.period**.
+For the Radio mode the Logo Screensaver displays either the current radio station logo or the album art (if found on discogs.com) for the current song. For the File Playback and CD Player modes it will display current album art The screensaver periodically changes image position on screen. The time interval for image updates can be defined in parameter **update.period**.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/saver-2.jpg|alt=saver-2]]
