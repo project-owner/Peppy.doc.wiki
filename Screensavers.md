@@ -9,6 +9,7 @@ The Screensaver type can be chosen from the following items:
 3. [**Slideshow**](https://github.com/project-owner/Peppy.doc/wiki/Slideshow) (default).
 4. [**VU Meter**](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter).
 5. [**Weather**](https://github.com/project-owner/Peppy.doc/wiki/Weather).
+6. [**Spectrum Analyzer**](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer).
 
 The Screensaver delay is the time of inactivity (no user actions) after which screensaver starts. The delay can be one of the following:
 
@@ -31,6 +32,7 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 | ![](/project-owner/Peppy.doc/blob/master/images/software/slideshow-icon.png) | Slideshow |  |  | slide show | Switch to Slideshow screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/peppyweather.png) | Weather |  |  | weather | Switch to Weather screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/spectrum-icon.png) | Spectrum Analyzer |  |  | spectrum | Switch to Spectrum Analyzer screensaver |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 ### Screensaver Configuration parameters
