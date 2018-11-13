@@ -1,4 +1,4 @@
-The following images show the assembling process of the hardware components.
+The following images show the assembling process of the hardware components. The Amp+ was mentioned in the descriptions. Now I use Amp2 but the assembling process is the same for both.
 
 1. The frame from the perforated sheets assembled. The power push-button and [power supply](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply) installed and wired.
 <p align="center">
