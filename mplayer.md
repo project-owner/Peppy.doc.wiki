@@ -53,7 +53,7 @@ The following table lists the functionality available from 'mplayer' on differen
 | Streaming Client  | x         | x               |
 | CD Player     | x             | x               |
 | Support for UTF-8 filenames | x       | x       |
-| VU Meter Screensaver * |     |             |
+| VU Meter Screensaver | x     | *            |
 
 *VU Meter screensaver will be displayed but it will show randomly generated values.
 
