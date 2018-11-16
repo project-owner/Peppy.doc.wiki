@@ -72,7 +72,7 @@ The following table lists the functionality available from 'vlc' on different pl
 | Streaming Client  | x       | x           |
 | CD Player     | x           | x           |
 | Support for UTF-8 filenames | x           | x   |
-| VU Meter Screensaver * |      |             |  
+| VU Meter Screensaver | x      | *             |  
 
 *VU Meter screensaver will be displayed but it will show randomly generated values.
 
