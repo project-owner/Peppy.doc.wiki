@@ -75,6 +75,8 @@ The following table lists the functionality available from 'mpd' on different pl
 | Streaming Client  | x       | x           |
 | CD Player     | x           |             |
 | Support for UTF-8 filenames | x           |
-| VU Meter Screensaver | x    |             |
+| VU Meter Screensaver | x    | *            |
+
+*VU Meter screensaver will be displayed but it will show randomly generated values.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
