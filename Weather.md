@@ -32,4 +32,4 @@ Here is example of configuration parameters for Munich:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/w-0.png|alt=w-0]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Lyrics)
