@@ -1,4 +1,4 @@
-The Random screensaver displays the screensavers from the list defined in the configuration file. The screensavers will be displayed in random order. By default all existing screensavers are listed. It's possible to remove any screensaver from the list.
+The Random screensaver displays the screensavers from the list defined in the configuration file. The screensavers will be displayed in random order. By default all existing screensavers are listed. Any screensaver can be removed from the list.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/random.png|alt=lyrics]]
 </p>
