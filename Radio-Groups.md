@@ -44,4 +44,4 @@ If there are more than nine radio groups then pagination buttons will be display
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Favorites)
