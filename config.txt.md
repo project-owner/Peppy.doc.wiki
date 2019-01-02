@@ -100,6 +100,8 @@ audio-files = True
 audiobooks = True
 stream = True
 cd-player = False
+equalizer = True
+timer = True
 ```
 
 #### screensaver.menu
@@ -111,6 +113,9 @@ logo = True
 slideshow = True
 peppymeter = True
 peppyweather = True
+spectrum = True
+lyrics = True
+random = True
 ```
 
 #### voice.assistant
@@ -134,6 +139,7 @@ color.medium = 70,140,150
 color.bright = 160,190,210
 color.contrast = 255,190,120
 color.logo = 20,190,160
+color.mute = 242,107,106
 ```
 
 #### font
