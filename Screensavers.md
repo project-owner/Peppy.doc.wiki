@@ -35,7 +35,7 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 | ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/peppyweather.png) | Weather |  |  | weather | Switch to Weather screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/spectrum-icon.png) | Spectrum Analyzer |  |  | spectrum | Switch to Spectrum Analyzer screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/lyrics-icon.png) | Song Lyrivs |  |  | lyrics | Switch to Song Lyrics screensaver |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/lyrics-icon.png) | Song Lyrics |  |  | lyrics | Switch to Song Lyrics screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/random-icon.png) | Random |  |  | random | Switch to Random screensaver |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
