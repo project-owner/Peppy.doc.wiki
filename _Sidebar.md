@@ -66,6 +66,8 @@
     * [VU Meter](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter)
     * [Spectrum Analyzer](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer)
     * [Weather](https://github.com/project-owner/Peppy.doc/wiki/Weather)
+    * [Lyrics](https://github.com/project-owner/Peppy.doc/wiki/Lyrics)
+    * [Random](https://github.com/project-owner/Peppy.doc/wiki/Random)
 * [Woodware](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
     * [Design](https://github.com/project-owner/Peppy.doc/wiki/Design)
     * [Sawing](https://github.com/project-owner/Peppy.doc/wiki/Sawing)
