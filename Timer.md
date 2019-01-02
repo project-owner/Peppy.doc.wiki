@@ -41,4 +41,4 @@ During shutdown procedure the player stores the current timer settings and loads
 |  | Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Arrow key Down   | down, go down | Select increment/decrement position below |
 |  | Increment/Decrement time | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter   | okay, select | Increment/Decrement time |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Equalizer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Language)
