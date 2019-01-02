@@ -54,6 +54,7 @@
     * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player)
     * [CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
+    * [Timer](https://github.com/project-owner/Peppy.doc/wiki/Timer)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
     * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Headless Mode](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
