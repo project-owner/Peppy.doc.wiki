@@ -36,6 +36,7 @@ use.headless = False
 use.vu.meter = False
 use.album.art = True
 use.auto.play = True
+use.long.press.time.ms = 700
 ```
 In order to use web client the property **use.web** should be set to **True**
 
