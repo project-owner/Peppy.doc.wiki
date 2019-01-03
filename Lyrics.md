@@ -1,4 +1,7 @@
 The Lyrics screensaver displays the current song lyrics. The player fetches lyrics using the current artist name and current song name. Two web services are used to get lyrics: LyricWiki and Musixmatch.
+
+If the player cannot find lyrics for the current song then 'Lyrics not found' message will be displayed.
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/lyrics.png|alt=lyrics]]
 </p>
