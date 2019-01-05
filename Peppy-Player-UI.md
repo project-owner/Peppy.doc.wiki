@@ -2,7 +2,7 @@ Here is the list of Pappy player screens. Each screen will be discussed in detai
 
 1. [**Screensavers**](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
 2. [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language)
-3. [**Equalizer**](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
+3. [**Equalizer**](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
 4. [**Timer**](https://github.com/project-owner/Peppy.doc/wiki/Timer)
 5. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 6. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
