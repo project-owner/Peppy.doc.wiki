@@ -1,4 +1,14 @@
-The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo Weather web service. It allows to get weather conditions for any location in the world. Here are the screenshots of the screensaver for English-USA, German, French and Russian (resolution 320*240):
+The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo Weather web service. It allows to get weather conditions for any location in the world. 
+
+**WARNING!**
+```
+From Jan 3 2019 Yahoo retired YQL service:
+https://developer.yahoo.com/yql/
+That means that the Weather screensaver will not work anymore.
+The issue will be fixed in the next release.
+```
+
+Here are the screenshots of the screensaver for English-USA, German, French and Russian (resolution 320*240):
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/weather-us-new.png|alt=weather-us]]
