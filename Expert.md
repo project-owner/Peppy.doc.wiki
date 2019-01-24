@@ -187,6 +187,7 @@ sudo apt-get install build-essential autoconf automake libtool libasound2-dev li
 aclocal && libtoolize
 autoconf && automake --add-missing
 ./configure && make
+sudo make install
 ```
 Get the ALSA configuration file which supports **peppyalsa** plugin:
 ```
