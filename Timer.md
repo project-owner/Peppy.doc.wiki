@@ -1,4 +1,4 @@
-The Timer allows to schedule the time for switching the player into the sleep/poweroff mode and bringing it back from the sleep mode. Using both functionalities - sleep and and wake up provides ability to use the player in the autonomous mode without the need to switch player on and off manually.
+The Timer allows to schedule the time for switching the player into the sleep/poweroff mode and bringing it back from the sleep mode. Using both functionalities - sleep and wake up provides ability to use the player in the autonomous mode without the need to switch the player on and off manually.
 
 To open the Timer screen the 'Timer' icon should be clicked in the Home screen navigator:
 <p align="center">
