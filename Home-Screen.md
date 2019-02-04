@@ -1,4 +1,4 @@
-The Home screen serves the dispatching purposes. Through this screen you can start using a particular functionality of the Pappy player.
+The Home screen serves the dispatching purposes. From this screen you can start using a particular functionality of the Peppy player.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home.png|alt=home]]
 </p>
