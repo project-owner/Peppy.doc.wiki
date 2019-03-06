@@ -129,6 +129,8 @@ pip3 install discogs_client
 sudo apt-get install bluealsa
 pip3 install pynanosvg
 sudo apt-get install -y libasound2-plugin-equal
+pip3 install oauth2
+pip3 install feedparser
 ```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
