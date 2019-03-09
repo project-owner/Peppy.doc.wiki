@@ -15,6 +15,8 @@ Here is the list of Pappy player screens. Each screen will be discussed in detai
 13. [**Stream Player**](https://github.com/project-owner/Peppy.doc/wiki/Stream)
 14. [**CD Player**](https://github.com/project-owner/Peppy.doc/wiki/CD-Player)
 15. [**CD Browser**](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
+16. [**Podcasts Player**](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player)
+17. [**Podcasts Browser**](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
 
 The possible transitions between screens can be found in the following image.
 
