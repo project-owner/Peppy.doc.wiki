@@ -22,4 +22,4 @@ The possible transitions between screens can be found in the following image.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/sf.png|alt=sf]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Languages) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/About)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Startup-&--Shutdown-Scripts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/About)
