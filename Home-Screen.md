@@ -8,8 +8,9 @@ Arrow keys (on a IR remote control or keyboard) should be used to navigate throu
 * [Radio](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station). Switch to the Radio Station screen.
 * [Audio Files](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Switch to the File Playback Screen.
 * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player). Switch to the Audiobooks Player.
-* [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream). Switch to the Stream Screen.
+* [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream). Switch to the Stream Screen (disabled by default).
 * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player). Switch to the CD Player (disabled by default).
+* [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player). Switch to the CD Player.
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
