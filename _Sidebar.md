@@ -55,6 +55,8 @@
     * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream)
     * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player)
     * [CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
+    * [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player)
+    * [Podcasts Browser](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
     * [Timer](https://github.com/project-owner/Peppy.doc/wiki/Timer)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
