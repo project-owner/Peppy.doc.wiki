@@ -41,6 +41,7 @@
     * [players.txt](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
     * [current.txt](https://github.com/project-owner/Peppy.doc/wiki/current.txt)
 * [Languages](https://github.com/project-owner/Peppy.doc/wiki/Languages)
+* [Startup & Shutdown Scripts](https://github.com/project-owner/Peppy.doc/wiki/Startup-&--Shutdown-Scripts)
 * [Peppy Player UI](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI)
     * [About](https://github.com/project-owner/Peppy.doc/wiki/About)
     * [Home Screen](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
