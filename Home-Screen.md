@@ -18,8 +18,9 @@ Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/con
 radio = True
 audio-files = True
 audiobooks = True
-stream = True
+stream = False
 cd-player = False
+podcasts = True
 ```
 When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
 
