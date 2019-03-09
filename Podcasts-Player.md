@@ -1,4 +1,4 @@
-The Podcast Player allows to play podcast episodes online and offline. The same UI will be displayed in both cases.
+The Podcasts Player allows to play podcast episodes online and offline. The same UI will be displayed in both cases.
 
 After selecting the podcast episode in the [Podcast Episode Browser](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser) the podcast episode starts playing and control transfers to the Podcast Playback screen, which looks similar to the [File Player](https://github.com/project-owner/Peppy.doc/wiki/File-Player) screen and has the following components:
 
