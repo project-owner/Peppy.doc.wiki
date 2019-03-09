@@ -1,0 +1,1 @@
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
