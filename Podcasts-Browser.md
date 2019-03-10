@@ -10,7 +10,7 @@ The Podcasts Browser allows to select the particular podcast from the playlist. 
 </p>
 
 ### Podcast Episodes Browser
-Th Podcast Episodes Browser will be displayed upon clicking on the podcast in the Podcast Browser (see above). The episode browser will display three episodes per page. The episodes can be in one of the three states:
+The Podcast Episodes Browser will be displayed upon clicking on the podcast in the Podcast Browser (see above). The episode browser will display three episodes per page. The episodes can be in one of the three states:
 1. **Available**. This is the default state indicating that the episode is available online.
 2. **Loading**. This state indicates that the episode is currently loading to the local disk. 
 3. **Saved**. This state indicates that the episode was successfully downloaded to the disk. The saved episodes can be played back in the offline mode when there is no the Internet connection.
