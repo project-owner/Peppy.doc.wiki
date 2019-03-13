@@ -7,6 +7,7 @@
     * [Touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen)
     * [Speakers](https://github.com/project-owner/Peppy.doc/wiki/Speakers)
     * [Bluetooth Devices](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Devices)
+    * [USB Sound Card](https://github.com/project-owner/Peppy.doc/wiki/USB-Sound-Card)
     * [Passive Radiators](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
     * [Power Supply](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply)
     * [Infrared Sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor)
