@@ -158,4 +158,4 @@ pcm.my-bluealsa-device {
 }
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Speakers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Passive-Radiators)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Speakers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/USB-Sound-Card)
