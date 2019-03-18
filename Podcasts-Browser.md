@@ -1,4 +1,4 @@
-[The default podcasts playlist](https://github.com/project-owner/Peppy/blob/master/podcasts/podcasts.m3u) contains 12 links to the classical music podcasts. The playlist is located in the file **/home/pi/Peppy/podcasts/podcasts.m3u**. The default links to the podcasts can be removed from the playlist and new user-defined links can be added instead.
+[The default podcasts playlist](https://github.com/project-owner/Peppy/blob/master/podcasts/podcasts.m3u) contains 12 links to the classical music podcasts. The playlist is located in the file **/home/pi/Peppy/podcasts/podcasts.m3u**. The default links to the podcasts can be removed from the playlist and new user-defined links can be added instead. The link should point to the podcast's RSS feed.
 
 Peppy player can handle only audio podcasts. It doesn't handle video podcasts (files with extension 'mp4').
 
