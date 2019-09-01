@@ -1,8 +1,8 @@
 ### Prepare Flash Card
 
-The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download disk image with Raspbian (e.g. Stretch Lite **2018-04-18-raspbian-stretch-lite.zip**) from **[here](https://www.raspberrypi.org/downloads/raspbian/)**
+The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download Raspbian Lite OS from **[here](https://www.raspberrypi.org/downloads/raspbian/)**
 
-Unzip file to get image file **2018-04-18-raspbian-stretch-lite.img**
+Unzip the file to get the image file.
 
 Using Win32 Disk Imager write image to SD card. If any issue was faced then run program as administrator.
 If card access issue was faced then format SD card by using SD Card Formatter before writing image to a card. It can be downloaded from this **[web site](https://www.sdcard.org/downloads/formatter_4/)**.
@@ -15,9 +15,10 @@ Insert SD card to Raspberry Pi. Switch power on. Wait until green LED (indicatin
 ### Configure Raspbian
 Connect through SSH using Putty (login as: **pi** password: **raspberry**).
 
-Run the following command to re-synchronize Raspbian package index files:
+Run the following command to update Raspbian OS:
 ```
-sudo apt-get update 
+sudo apt-get update
+sudo apt-get upgrade
 ```
 Run command:
 ```
@@ -63,18 +64,17 @@ SUBSYSTEM=="tty", KERNEL=="tty[0-9]*", GROUP="tty", MODE="0660"
 Without these changes Pygame will crash with exception **Unable to open console** when started under **pi** user.
 
 ### Pygame Configuration
-Install Pygame library required by Peppy Player for GUI purposes:
+Install Pygame library required for Peppy Player GUI:
 ```
 sudo apt-get install python3-pygame
 ```
-Pygame should be patched in order to make touchscreen usable. Create new script file **installsdl.sh** in folder **/home/pi**:
+### Install patched libsdl1.2
+Pygame leverages library libsdl1.2 which has some issues with touchscreens. Therefore the patched version of libsdl1.2 should be loaded and installed (many thanks to Gerhard for making the patch):
 ```
-wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/installsdl.sh
-chmod +x installsdl.sh
-```
-Run the script:
-```
-sudo ./installsdl.sh
+wget https://www.dropbox.com/s/0tkdym8ojhcmbu2/libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo dpkg -i libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo apt-get -f install
+rm libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
 ```
 
 ### Install pip3
@@ -138,7 +138,6 @@ git clone https://github.com/project-owner/Peppy.git
 ```
 To start Peppy Player during boot add the following lines to **/etc/rc.local** before **exit 0**:
 ```
-sleep 10
 su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
 ```
 
@@ -250,6 +249,9 @@ sudo systemctl start splash
 Install LIRC - the library which handles IR remote controls:
 ```
 sudo apt-get install lirc
+sudo mv /etc/lirc/lirc_options.conf.dist /etc/lirc/lirc_options.conf
+sudo mv /etc/lirc/lircd.conf.dist /etc/lirc/lircd.conf
+sudo apt-get install lirc
 ```
 After LIRC installation new folder will be created with the following content:
 ```
@@ -284,7 +286,7 @@ Find the following line in file **/boot/config.txt**:
 ```
 And change it to the following line assuming that IR sensor connected to GPIO pin #23:
 ```
-dtoverlay=lirc-rpi,gpio_in_pin=23
+dtoverlay=gpio-ir,gpio_pin=23
 ```
 Install Pylirc dependencies:
 ```
@@ -302,10 +304,10 @@ Replace file pylircmodule.c:
 rm pylircmodule.c
 wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/pylircmodule.c
 ```
-Install Pylirc:
+Install Pylirc (assuming Python 3.7 is in use):
 ```
 sudo python3 setup.py install
-sudo mv /usr/local/lib/python3.5/dist-packages/pylircmodule.cpython-35m-arm-linux-gnueabihf.so /usr/local/lib/python3.5/dist-packages/pylirc.cpython-35m-arm-linux-gnueabihf.so
+sudo mv /usr/local/lib/python3.7/dist-packages/pylircmodule.cpython-37m-arm-linux-gnueabihf.so /usr/local/lib/python3.7/dist-packages/pylirc.cpython-37m-arm-linux-gnueabihf.so
 ```
 
 ### Rotary Encoders Configuration
