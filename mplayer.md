@@ -49,6 +49,7 @@ The following table lists the functionality available from 'mplayer' on differen
 | m3u Playlist  | x             | x               |
 | cue Playlist  |               |                 |
 | Audiobooks    | x             | x               |
+| Podcasts      |               |                 |
 | Streaming Server  |       |           |  
 | Streaming Client  | x         | x               |
 | CD Player     | x             | x               |
