@@ -68,6 +68,7 @@ The following table lists the functionality available from 'vlc' on different pl
 | m3u Playlist  | x           | x           |
 | cue Playlist  |             |             | 
 | Audiobooks    | x           | x           |
+| Podcasts      | x           | x           |
 | Streaming Server  | x       | x           |
 | Streaming Client  | x       | x           |
 | CD Player     | x           | x           |
