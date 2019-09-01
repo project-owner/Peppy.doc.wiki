@@ -4,45 +4,51 @@ This chapter explains the meaning of the properties in **config.txt** file.
 The properties in this section allow to define screen information.
 ```
 [screen.info]
-width = 320
-height = 240
+width = 480
+height = 320
 depth = 32
 frame.rate = 30
 hdmi = False
 no.frame = False
 flip.touch.xy = False
+multi.touch = False
 ```
 The property ```frame.rate``` defines the screen frame rate. 30 frames per second is the default value. This property affects the animation speed of the scrolling title.
 
-The property ```hdmi``` should be used if HDMI display was connected to the Raspberry Pi board.
+The property ```hdmi``` should be used if HDMI display was connected to the Raspberry Pi board. It defines that double-buffering will be switched off.
 
 ```no.frame``` property allows to display Peppy UI without window frame. That can be useful when player was started in X Window and there is the need to use it in full-screen mode.
 
 Using property ```flip.touch.xy``` it's possible to flip X,Y coordinates for touchscreen events.
 
+The property ```multi.touch``` should be used with multi-touch displays (e.g. the Official 7" Raspberry Pi display).
+
 #### usage
 This section contains properties which can switch on/off different functionality in Peppy player.
 ```
 [usage]
-use.touchscreen = True
-use.mouse = True
-use.lirc = False
-use.rotary.encoders = False
-use.web = False
-use.stream.server = False
-use.browser.stream.player = False
-use.voice.assistant = False
-use.headless = False
-use.vu.meter = False
-use.album.art = True
-use.auto.play = True
-use.long.press.time.ms = 700
+touchscreen = True
+mouse = True
+lirc = False
+rotary.encoders = False
+web = True
+stream.server = False
+browser.stream.player = False
+voice.assistant = False
+headless = False
+vu.meter = False
+album.art = True
+auto.play = True
+long.press.time.ms = 700
+poweroff = True
 ```
 In order to use web client the property **use.web** should be set to **True**
 
 For using voice assistant functionality the property ```use.voice.assistant``` should be set to **True**
 
 The property ```use.headless``` should be set to **True** to run Peppy player in a headless mode.
+
+If Peppy player was installed on some graphical desktop then property ```poweroff``` should be set to **False** to avoid system shutdown when Poweroff button was clicked twice in GUI.
 
 #### logging
 The properties required for logging configuration were grouped in this section.
@@ -63,12 +69,14 @@ show.mouse.events = False
 This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Here are the default properties:
 ```
 [file.browser]
-audio.file.extensions = mp3, wav, wv, flac, ape
-playlist.file.extensions = m3u, cue
-folder.images = folder.jpg, folder.png, cover.jpg, cover.png, front.jpg, front.png
-cover.art.folders = covers, artwork, scans, art
+audio.file.extensions = mp3,wav,wv,flac,ape
+playlist.file.extensions = m3u,cue
+folder.images = folder.jpg,folder.png,cover.jpg,cover.png,front.jpg,front.png
+cover.art.folders = covers,artwork,scans,art
 auto.play.next.track = True
 cyclic.playback = True
+hide.folder.name = False
+folder.image.scale.ratio = 0.8
 ```
 * **audio.file.extensions** - only files with extensions listed in this property will be displayed in the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser).
 * **playlist.file.extensions** - defines file extensions for supported playlists
@@ -76,13 +84,17 @@ cyclic.playback = True
 * **cover.art.folders** - this property lists folder names which will be used by Slideshow screensaver. The screensaver will display all images from these folders in the loop.
 * **auto.play.next.track** - starts playing next track automatically if **True**.
 * **cyclic.playback** - starts playing the first track automatically if **True**.
+* **hide.folder.name** - **True** will cause file browser to show only images and hide text info.
+* **folder.image.scale.ratio** - defines the scale ratio of images displayed in the file browser.
 
 #### web.server
 The only property necessary to configure web server is the port number. The host IP address will be detected by the Peppy player automatically.
 ```
 [web.server]
 http.port = 8000
+https = False
 ```
+The property ```https``` will make web server use HTTPS protocol instead of the default HTTP.
 
 #### stream.server
 This property defines port number which will be used by Peppy web client to listen to the stream
@@ -91,6 +103,12 @@ This property defines port number which will be used by Peppy web client to list
 stream.server.port = 8080
 ```
 
+#### podcasts
+```
+podcasts.folder = /home/pi/podcasts
+```
+This property defines the folder name where podcasts will be saved for the offline usage.
+
 #### home.menu
 These properties allow to enable/disable different player modes.
 ```
@@ -98,10 +116,21 @@ These properties allow to enable/disable different player modes.
 radio = True
 audio-files = True
 audiobooks = True
-stream = True
+stream = False
 cd-player = False
+podcasts = True
+```
+
+#### home.navigator
+```
+back = True
+screensaver = True
 equalizer = True
+language = True
 timer = True
+network = True
+player = True
+about = True
 ```
 
 #### screensaver.menu
@@ -147,6 +176,12 @@ The font for Peppy player is located in folder ```Peppy/font/```. It can be chan
 ```
 [font]
 font.name = FiraSans.ttf
+```
+
+#### scripts
+```
+startup.script.name = startup.py
+shutdown.script.name = shutdown.py
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
