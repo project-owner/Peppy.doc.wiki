@@ -28,6 +28,12 @@ When the particular mode was disabled it will not show up in the Home menu. If t
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/no-connection.png|alt=no-connection]]
 </p>
 
+The navigation menu is completely configurable. All items can be shown/hidden by changing configuration parameters in config.txt (section home.navigator).
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-navigator.png|alt=home-navigator]]
+</p>
+
 ### Navigation
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
@@ -37,6 +43,7 @@ When the particular mode was disabled it will not show up in the Home menu. If t
 | ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | language, go language, change language | Open Language screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/equalizer-icon.png) | Equalizer | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R      |  | Open Equalizer screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/alarm-icon.png) | Timer | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) | A      |  | Open Timer screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/network-icon.png" width="26" height="26"/> | Network | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      |  | Open Network screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | about, go about | Open About screen with application info |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
