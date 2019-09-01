@@ -18,10 +18,10 @@ Replace file pylircmodule.c:
 rm pylircmodule.c
 wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/pylircmodule.c
 ```
-Install Pylirc:
+Install Pylirc (assuming that Python 3.7 is in use):
 ```
 sudo python3 setup.py install
-sudo mv /usr/local/lib/python3.5/dist-packages/pylircmodule.cpython-35m-arm-linux-gnueabihf.so /usr/local/lib/python3.5/dist-packages/pylirc.cpython-35m-arm-linux-gnueabihf.so
+sudo mv /usr/local/lib/python3.7/dist-packages/pylircmodule.cpython-37m-arm-linux-gnueabihf.so /usr/local/lib/python3.7/dist-packages/pylirc.cpython-37m-arm-linux-gnueabihf.so
 ```
 
 After completing all these steps you can test Pylirc by running my testing program [test-pylirc.py](https://github.com/project-owner/Peppy.doc/blob/master/files/test-pylirc.py) and pressing buttons on your IR remote control. The output in the console means that Pylirc works fine:
