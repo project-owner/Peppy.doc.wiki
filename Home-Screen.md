@@ -28,7 +28,7 @@ When the particular mode was disabled it will not show up in the Home menu. If t
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/no-connection.png|alt=no-connection]]
 </p>
 
-The navigation menu is completely configurable. All items can be shown/hidden by changing configuration parameters in config.txt (section home.navigator).
+The navigation menu is completely configurable. All items can be shown/hidden by changing configuration parameters in config.txt (section home.navigator). The following example shows the navigator with all items enabled in one case and only four items enabled in the other case.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-navigator.png|alt=home-navigator]]
