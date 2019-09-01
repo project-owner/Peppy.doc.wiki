@@ -1,5 +1,10 @@
+The following procedure is valid for Raspbian Buster OS.
+
 Install LIRC - the library which handles IR remote controls:
 ```
+sudo apt-get install lirc
+sudo mv /etc/lirc/lirc_options.conf.dist /etc/lirc/lirc_options.conf
+sudo mv /etc/lirc/lircd.conf.dist /etc/lirc/lircd.conf
 sudo apt-get install lirc
 ```
 After LIRC installation new folder will be created with the following content:
@@ -35,7 +40,15 @@ Find the following line in file **/boot/config.txt**:
 ```
 And change it to the following line assuming that IR sensor connected to GPIO pin #23:
 ```
-dtoverlay=lirc-rpi,gpio_in_pin=23
+dtoverlay=gpio-ir,gpio_pin=23
+```
+Reboot the system
+```
+sudo reboot
+```
+To test remote control run the following command and press buttons on a remote control
+```
+sudo mode2 -d /dev/lirc0
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
