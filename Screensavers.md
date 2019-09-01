@@ -28,6 +28,7 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/start-screensaver-icon.png" width="26" height="26"/> | Start Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      |  | Start Screensaver Immediately |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player | Open current player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/clock-icon.png) | Clock |  |  | clock | Switch to Clock screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/logo-icon.png) | Logo |  |  | logo | Switch to Logo screensaver |
