@@ -2,4 +2,4 @@ To activate **Recursive Playback** mode the folder icon in the **File Browser** 
 
 The recursive mode will be saved during system shutdown. It will continue playback from the file at which the system was stopped. To interrupt the **Recursive Playback** any file/folder should be pressed in a usual way (without holding for 1 sec).
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Resolution) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Resolution) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
