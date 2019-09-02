@@ -1,7 +1,7 @@
 ### Network Info
 
 To see the network information the **Network** icon should be clicked in the Home Navigator:
-<p>
+<p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/select-network.png|alt=select-network]]
 </p>
 The Network screen shows such information as:
@@ -53,3 +53,20 @@ By default all typed characters will be displayed as dots. To toggle password re
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/view-password.png|alt=view-password]]
 </p>
 
+
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home          | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home     | home, go home | Go to Home Screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/refresh-icon.png) | Refresh   | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S        | | Refresh screen |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/wi-fi-icon.png" width="32" height="25" /> | Wi-Fi Networks   | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        | | Go to Wi-Fi Networks screen |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/wi-fi-disconnect-icon.png" width="28" height="28" /> | Disconnect Wi-Fi   | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | P        | | Disconnect Wi-Fi network |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/sort-icon.png" width="28" height="25" /> | Sort Networks   | ![](/project-owner/Peppy.doc/blob/master/images/software/eject-button.png) | P        | | Sort Wi-Fi Networks in the ascending/descending order |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/network-icon.png" width="25" height="25" /> | Network   | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc        | | Go to the Network screen |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/delete-icon.png" width="25" height="25" /> | Delete Password  | ![](/project-owner/Peppy.doc/blob/master/images/software/eject-button.png) | P        | | Delete typed password |
+| <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/view-icon.png" width="36" height="20" /> | Show/Hide Password  | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S        | | Toggle password visibility |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Go Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Language) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Headless-Mode)
