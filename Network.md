@@ -15,7 +15,7 @@ The Network screen shows such information as:
 
 If Wi-Fi network was not connected yet the following steps can be done to connect:
 
-* Clcik on the **Wi-Fi** icon in the navigation menu on the **Network** screen
+* Click on the **Wi-Fi** icon in the navigation menu on the **Network** screen
 * Select Wi-Fi network from menu
 * Enter password. The password will be saved in encrypted form.
 * Observe Wi-Fi info on the **Network** screen. **Refresh** icon can be clicked to refresh the screen if the info didn't show up.
@@ -28,7 +28,7 @@ The following image shows screen-flow for these steps:
 
 ### Disconnecting Wi-Fi Network
 
-In order to disconnect Wi-Fi network the "Disconnect Wi-Fi" icon should be ckicked in the navigation menu on the **Network** screen:
+In order to disconnect Wi-Fi network the "Disconnect Wi-Fi" icon should be clicked in the navigation menu on the **Network** screen:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/disconnect-wifi.png|alt=disconnect-wifi]]
