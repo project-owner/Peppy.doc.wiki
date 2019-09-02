@@ -43,6 +43,8 @@ Wi-Fi network password can be entered by using on-screen keyboard which has four
 * Numeric keyboard
 * Special symbols keyboard
 
+Such keys as **Caps**, **123**, **ABC** and **#+=** can be used to switch between keyboard types.
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/keyboard.png|alt=keyboard]]
 </p>
