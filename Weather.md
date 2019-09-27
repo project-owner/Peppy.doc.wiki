@@ -1,4 +1,4 @@
-The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo Weather web service. It allows to get weather conditions for any location in the world. The timestamp in the upper-right corner indicates the time when Yahoo!Weather service collected/updated the weather info. This is not the current time.
+The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on Yahoo!Weather web service. It allows to get weather conditions for any location in the world. The timestamp in the upper-right corner indicates the time when Yahoo!Weather service collected/updated the weather info. This is not the current time.
 
 Here are the screenshots of the screensaver for English-USA, German, French and Russian (resolution 320*240):
 
