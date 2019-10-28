@@ -1,4 +1,4 @@
-Here is the list of Pappy player screens. Each screen will be discussed in detail in the corresponding chapter.
+Here is the list of the Peppy player screens. Each screen will be discussed in detail in the corresponding chapter.
 
 1. [**Screensavers**](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
 2. [**Language**](https://github.com/project-owner/Peppy.doc/wiki/Language)
