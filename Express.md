@@ -1,7 +1,7 @@
 Here is the sequence of steps for Express installation:
-1. Download the latest Peppy Player disk image for Adafruit 3.5" LCD - [rubens-adafruit.3.5.zip](https://github.com/project-owner/Peppy/releases/download/2018.07.22/rubens-adafruit.3.5.zip). The details of this disk image can be found [here](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images).
-2. Extract disk image from zip file ```rubens-adafruit.3.5.zip -> rubens-adafruit.3.5.img```
-3. Write disk image to Micro SD flash card. The minimum size of card should be 4GB.
+1. Download the latest Peppy Player disk image for Adafruit 3.5" LCD. The details of this disk image can be found [here](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images).
+2. Extract disk image from the zip file.
+3. Write disk image to the Micro SD flash card. The minimum size of card should be 4GB.
 4. Insert flash card with image into Raspberry Pi and switch power on. Wait about 1 minute until initial booting process finishes and Peppy Player UI shows up on Adafruit LCD.
 5. Login to Raspberry Pi through SSH using **```putty```**. Specify user **```pi```** and password (e.g. **```Rubens```** for the Rubens Edition). Change password running **```raspi-config```** from command line. Set timezone.
 6. All Peppy Player disk images have configuration for on-board Raspberry Pi audio system. To configure HiFiBerry Amp2 amplifier follow the steps described [here](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp).
