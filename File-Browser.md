@@ -6,6 +6,12 @@
 
 If folder contains one of the image files listed in the property **folder.images** then that image will be scaled down and displayed as folder icon in the Folder/File menu. If folder doesn't have such images then the default **folder** icon will be displayed instead.
 
+If audio file in MP3 or FLAC format has an embedded image then that image will be displayed in the file browser instead of the default file icon. Only the first image will be displayed if the file has multiple embedded images. The same image will be displayed in the file player. The following screenshots show embedded images for each FLAC file in the file browser and in the file player.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/file-image.png|alt=file-image]]
+</p>
+
 ### Navigation
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
