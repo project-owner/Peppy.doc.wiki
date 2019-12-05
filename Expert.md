@@ -93,6 +93,79 @@ Install VLC Python wrapper required for Peppy Player to communicate with VLC pla
 pip3 install python-vlc
 ```
 
+### git installation
+This version control system is required to install Peppy Player code from GitHub. It can be installed by running the following command:
+```
+sudo apt-get install git
+```
+
+### shairport-sync installation and configuration (optional)
+This step is required only if you are going to use audio streaming from Apple devices using the AirPlay protocol.
+
+Turn Off Wi-Fi Power Management:
+```
+sudo iwconfig wlan0 power off
+```
+
+Install shairport-sync source files, its dependencies and build/install the executable.
+```
+sudo apt-get install build-essential git xmltoman autoconf automake libtool libpopt-dev libconfig-dev libasound2-dev avahi-daemon libavahi-client-dev libssl-dev libsoxr-dev libglib2.0-dev
+git clone https://github.com/mikebrady/shairport-sync.git
+cd shairport-sync
+autoreconf -fi
+./configure --sysconfdir=/etc --with-alsa --with-soxr --with-avahi --with-ssl=openssl --with-systemd --with-metadata --with-dbus-interface
+make
+sudo make install
+cd ..
+rm -rf shairport-sync
+```
+
+Edit the configuration file:
+```
+sudo nano /etc/shairport-sync.conf
+```
+Set the following values:
+```
+name = "Peppy Player"; // name of the client
+enabled = "yes"; // set this to yes to get Shairport Sync to solicit metadata from the source and to pass it on via a pipe
+include_cover_art = "yes";
+cover_art_cache_directory="" // to disable image caching
+output_device = "default"; // the name of the alsa output device. Use "alsamixer" or "aplay" to find out the names of devices, mixers, etc.
+mixer_control_name = "PCM"; // the name of the mixer to use to adjust output volume. If not specified, volume in adjusted in software.
+```
+
+Peppy player will start and stop shairport-sync server itself. Hence the service should be disabled:
+```
+sudo systemctl stop shairport-sync
+sudo systemctl disable shairport-sync
+```
+
+### raspotify installation and configuration (optional)
+
+This step is required only if you are going to use audio streaming from Spotify player using the Spotify Connect protocol.
+
+Install the raspotify software:
+```
+curl -sL https://dtcooper.github.io/raspotify/install.sh | sh
+```
+
+Change the configuration.
+```
+sudo nano /etc/default/raspotify
+```
+
+Set the following values:
+```
+DEVICE_NAME="Peppy Player"
+BITRATE="320"
+```
+
+Peppy player will start and stop raspotify server itself. Hence the service should be disabled:
+```
+sudo systemctl stop raspotify
+sudo systemctl disable raspotify
+```
+
 ### Configure HiFiBerry Amp2
 
 Configure amplifier driver by adding new line to the file **/boot/config.txt**:
@@ -112,12 +185,6 @@ Reboot:
 sudo reboot
 ```
 Run **alsamixer** and set Analogue volume to 0 and Digital to 70.
-
-### git installation
-This version control system is required to install Peppy Player code from GitHub. It can be installed by running the following command:
-```
-sudo apt-get install git
-```
 
 ### Peppy Player Installation
 Install all required libraries which Peppy Player depends on:
