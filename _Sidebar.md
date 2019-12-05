@@ -58,6 +58,8 @@
     * [CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
     * [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player)
     * [Podcasts Browser](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
+    * [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay)
+    * [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
     * [Timer](https://github.com/project-owner/Peppy.doc/wiki/Timer)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
