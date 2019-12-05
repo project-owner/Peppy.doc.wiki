@@ -1,9 +1,23 @@
 The Home screen serves the dispatching purposes. From this screen you can start using a particular functionality of the Peppy player.
+
+Here is the default Home Screen:
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home.png|alt=home]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-1.png|alt=home-1]]
 </p>
 
-Arrow keys (on a IR remote control or keyboard) should be used to navigate through the mode menu. To select playback mode press **OK** on a remote control, **Enter** on a keyboard or touch the menu item on a touchscreen. Peppy player currently supports the following modes:
+The following image shows the Home Screen with enabled Stream and CD Player modes:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-2.png|alt=home-2]]
+</p>
+
+The next image shows the Home Screen with enabled Stream, AirPlay and Spotify Connect modes:
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-2.png|alt=home-2]]
+</p>
+
+Arrow keys (on a IR remote control or keyboard) should be used to navigate through the mode menu. To select playback mode press **OK** on a remote control, **Enter** on a keyboard or touch the menu item on a touchscreen.
+
+Peppy player currently supports the following modes:
 
 * [Radio](https://github.com/project-owner/Peppy.doc/wiki/Radio-Station). Switch to the Radio Station screen.
 * [Audio Files](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Switch to the File Playback Screen.
@@ -11,6 +25,8 @@ Arrow keys (on a IR remote control or keyboard) should be used to navigate throu
 * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream). Switch to the Stream Screen (disabled by default).
 * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player). Switch to the CD Player (disabled by default).
 * [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player). Switch to the CD Player.
+* [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay). Switch to the AirPlay Player (disabled by default).
+* [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect). Switch to the Spotify Connect Player (disabled by default).
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
@@ -21,6 +37,8 @@ audiobooks = True
 stream = False
 cd-player = False
 podcasts = True
+airplay = False
+spotify-connect = False
 ```
 When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
 
@@ -41,17 +59,19 @@ The navigation menu is completely configurable. All items can be shown/hidden by
 | ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/screensaver-icon.png) | Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S      | screensaver, saver | Open Screensaver Settings screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | language, go language, change language | Open Language screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/equalizer-icon.png) | Equalizer | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R      |  | Open Equalizer screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/alarm-icon.png) | Timer | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) | A      |  | Open Timer screen |
-| <img src="/project-owner/Peppy.doc/blob/master/images/software/network-icon.png" width="26" height="26"/> | Network | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      |  | Open Network screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/equalizer-icon.png) | Equalizer | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R      | equalizer | Open Equalizer screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/alarm-icon.png) | Timer | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) | A      | timer | Open Timer screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/network-icon.png" width="26" height="26"/> | Network | ![](/project-owner/Peppy.doc/blob/master/images/software/subtitle-button.png) | N      | network | Open Network screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | about, go about | Open About screen with application info |
-|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/radio-icon.png) | Radio |  |  | radio, go radio | Open Radio screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-files-icon.png) | Audio Files |  |  | files, go files, audio files | Open File playback screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/stream-icon.png) | Stream |  |  | stream, go stream | Open Stream player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/cd-player.png) | CD Player |  |  |  | Open CD Player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/podcasts-home-icon.png) | Podcasts Player |  |  |  | Open Podcasts Player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/cd-player.png) | CD Player |  |  | cd player | Open CD Player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/podcasts-home-icon.png) | Podcasts Player |  |  | podcasts | Open Podcasts Player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/airplay-icon.png) | AirPlay |  |  | airplay | Open AirPlay Player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/spotify-connect-icon.png) | Spotify Connect |  |  | spotify connect | Open Spotify Connect Player screen |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
