@@ -15,6 +15,21 @@ The RE used for Peppy player have push-button functionality. One push-button ser
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/re-2.jpg|alt=re-2]]
 </p>
 
-The usage of REs don't need any changes in the system configuration files. Peppy software handles all RE functionality.
+The pin assignment and jitter filter value can be changed either directly in the **config.txt** file or using the Configuration Web UI.
+
+```
+[rotary.encoders]
+gpio.volume.up = 16
+gpio.volume.down = 26
+gpio.mute = 13
+gpio.move.left = 6
+gpio.move.right = 12
+gpio.select = 5
+jitter.filter = 1
+```
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/re-config.png|alt=re-config]]
+</p>
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
