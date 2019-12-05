@@ -15,7 +15,7 @@ After switching to new language all UI labels will be displayed using that new l
 
 Each language can be switched on/off in the configuration file **languages.txt**.
 
-There is just one font in the player which is used to display text - [FiraSans.ttf](https://github.com/mozilla/Fira/tree/master/ttf). This font supports all four languages used in player - English, German, French and Russian.
+There is just one font in the player which is used to display text - [FiraSans.ttf](https://github.com/mozilla/Fira/tree/master/ttf). This font supports all default languages used in the player.
 
 ### Navigation
 
