@@ -14,4 +14,4 @@ After these steps the playback can be started on the Spotify player. The followi
 
 The playback (volume/next/previous) in this case can be controlled only on the **source** device (e.g. iPhone). The playlists can be selected only on the **source** player as well.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/AirPlay) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/AirPlay) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
