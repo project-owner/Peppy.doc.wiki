@@ -91,12 +91,6 @@ Install VLC Python wrapper required for Peppy Player to communicate with VLC pla
 pip3 install python-vlc
 ```
 
-### git installation
-This version control system is required to install Peppy Player code from GitHub. It can be installed by running the following command:
-```
-sudo apt-get install git
-```
-
 ### shairport-sync installation and configuration (optional)
 This step is required only if you are going to use audio streaming from Apple devices using the AirPlay protocol.
 
