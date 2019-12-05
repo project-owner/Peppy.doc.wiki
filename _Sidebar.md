@@ -68,6 +68,7 @@
 * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Player](https://github.com/project-owner/Peppy.doc/wiki/Player)
     * [Configuration](https://github.com/project-owner/Peppy.doc/wiki/Configuration)
+    * [Playlist Editor](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor)
 * [Screensavers](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
     * [Clock](https://github.com/project-owner/Peppy.doc/wiki/Clock)
     * [Logo](https://github.com/project-owner/Peppy.doc/wiki/Logo)
