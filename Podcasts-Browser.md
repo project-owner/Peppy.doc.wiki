@@ -33,7 +33,7 @@ To delete the downloaded episode from the disk the corresponding menu item shoul
 |:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | previous page | Switch to the previous page |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home          | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home     | home, go home | Go to Home Screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/podcasts-icon.png) | Podcasts Menu | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        | | Switch to the Podcasts Browser |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/podcasts-icon.png) | Podcasts Menu | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        | menu | Switch to the Podcasts Browser |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back to the previous screen | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open Podcasts Player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Next Page     | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up   | next page | Switch to the next page |
