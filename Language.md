@@ -1,9 +1,11 @@
-The Language screen provides menu for switching to new language. By default Peppy player supports four languages and has radio station playlists for each language/country.
+The Language screen provides menu for switching to the new language. By default Peppy player supports six languages and has radio station playlists for each language/country.
 
 1. **English/USA**
 2. **German**
 3. **French**
-4. **Russian**
+4. **Italian**
+5. **Spanish**
+6. **Russian**
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/language.png|alt=language]]
@@ -24,6 +26,8 @@ There is just one font in the player which is used to display text - [FiraSans.t
 | ![](/project-owner/Peppy.doc/blob/master/images/software/en_us-icon.png) | English/US | | | english | Switch to English language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/fr-icon.png) | French | | | french | Switch to French language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/de-icon.png) | German | | | german | Switch to German language |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/it-icon.png) | Italian | | | italian | Switch to Italian language |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/sp-icon.png) | Spanish | | | spanish | Switch to Spanish language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/ru-icon.png) | Russian | | | russian | Switch to Russian language |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
