@@ -12,7 +12,7 @@ The following image shows the Home Screen with enabled Stream and CD Player mode
 
 The next image shows the Home Screen with enabled Stream, AirPlay and Spotify Connect modes:
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-2.png|alt=home-2]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-3.png|alt=home-3]]
 </p>
 
 Arrow keys (on a IR remote control or keyboard) should be used to navigate through the mode menu. To select playback mode press **OK** on a remote control, **Enter** on a keyboard or touch the menu item on a touchscreen.
