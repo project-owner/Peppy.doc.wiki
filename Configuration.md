@@ -65,4 +65,4 @@ Changing UI color palette:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/config-web-ui-3.png|alt=config-web-ui-3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor)
