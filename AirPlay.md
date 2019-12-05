@@ -6,7 +6,7 @@ To activate AirPlay player the property **airplay** (False by default) should be
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/airplay.png|alt=airplay]]
 </p>
 
-After these steps the playback can be started on the stream **source** device. The following image shows how that can be done using Spotify player on iPhone. This works for free and premium Spotify accounts.
+After these steps the playback can be started on the stream **source** device. The following image shows how that can be done using Spotify player on iPhone. This works for free and premium Spotify accounts. In case of the free account all limitations specific for the free Spotify account will be applicable.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/airplay-flow.jpg|alt=airplay-flow]]
