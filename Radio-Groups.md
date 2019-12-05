@@ -41,6 +41,7 @@ If there are more than nine radio groups then pagination buttons will be display
 | ![](/project-owner/Peppy.doc/blob/master/images/software/rock-icon.png) | Rock |  |  | rock | Switch to Rock playlist |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/contemporary-icon.png) | Contemporary |  |  | contemporary | Switch to Contemporary playlist |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/favorites-icon.png) | Favorites | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S | favorites | Open Favorites screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
