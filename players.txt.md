@@ -56,5 +56,19 @@ server.command = --verbose=-1
 client.name = vlcclient
 stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
 ```
+#### shairport-sync.linux
+```
+[shairport-sync.linux]
+server.start.command = sudo systemctl start shairport-sync
+server.stop.command = sudo systemctl stop shairport-sync
+client.name = shairport
+```
+#### raspotify.linux
+```
+[raspotify.linux]
+server.start.command = sudo systemctl start raspotify
+server.stop.command = sudo systemctl stop raspotify
+client.name = raspotify
+```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/config.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/current.txt)
