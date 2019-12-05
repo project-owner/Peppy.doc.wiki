@@ -1,8 +1,8 @@
-The Playlist Editor allows to add new stations and edit existing stations. It provides two modes:
-1. **Advanced Mode.**
-2. **Text Mode.**
+The Playlist Editor allows to add new stations and edit existing stations. It has two modes:
+1. **Rich Editor.**
+2. **Text Editor.**
 
-### Advanced Mode
+### Rich Editor
 
 In this mode all station parameters can be modified. That includes station name, link and image. It 's also possible to listen to the station (this functionality depends on a browser support).
 
@@ -24,7 +24,7 @@ The next image shows the controls in the **edit** mode. The file browser will be
 
 ### Text Mode
 
-The Text Mode is useful when there is the need to edit the playlist as the plain text document.
+The Text Mode is useful when there is the need to edit the playlist as a plain text document.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/ple-2.png|alt=ple-2]]
