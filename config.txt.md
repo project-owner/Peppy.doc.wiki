@@ -41,6 +41,7 @@ album.art = True
 auto.play = True
 long.press.time.ms = 700
 poweroff = True
+check.for.updates = False
 ```
 In order to use web client the property **use.web** should be set to **True**
 
@@ -77,6 +78,9 @@ auto.play.next.track = True
 cyclic.playback = True
 hide.folder.name = False
 folder.image.scale.ratio = 0.8
+rows = 3
+columns = 3
+alignment = center
 ```
 * **audio.file.extensions** - only files with extensions listed in this property will be displayed in the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser).
 * **playlist.file.extensions** - defines file extensions for supported playlists
@@ -86,6 +90,9 @@ folder.image.scale.ratio = 0.8
 * **cyclic.playback** - starts playing the first track automatically if **True**.
 * **hide.folder.name** - **True** will cause file browser to show only images and hide text info.
 * **folder.image.scale.ratio** - defines the scale ratio of images displayed in the file browser.
+* **rows** - the number of rows in the file menu.
+* **columns** - the number of columns in the file menu.
+* **alignment** - image alignment in the button. Possible values: center, left, right
 
 #### web.server
 The only property necessary to configure web server is the port number. The host IP address will be detected by the Peppy player automatically.
@@ -119,6 +126,8 @@ audiobooks = True
 stream = False
 cd-player = False
 podcasts = True
+airplay = False
+spotify-connect = False
 ```
 
 #### home.navigator
@@ -147,6 +156,18 @@ lyrics = True
 random = True
 ```
 
+#### languages.menu
+These properties allow to switch on/off the particular language. After switching off the language will not show up in the menu.
+```
+[languages.menu]
+English-USA = True
+German = True
+French = True
+Italian = True
+Spanish = True
+Russian = True
+```
+
 #### voice.assistant
 The properties specific for the Voice Assistant should be defined in this section.
 ```
@@ -155,6 +176,7 @@ type = Google Assistant
 credentials = /home/pi/credentials.json
 device.model.id = Peppy
 device.id = my_peppy
+command.display.time = 1
 ```
 
 #### colors
@@ -180,8 +202,21 @@ font.name = FiraSans.ttf
 
 #### scripts
 ```
-startup.script.name = startup.py
-shutdown.script.name = shutdown.py
+startup.script.name =
+shutdown.script.name =
+```
+
+#### rotary.encoders
+These properties let reassign GPIO pins for rotary encoders.
+```
+[rotary.encoders]
+gpio.volume.up = 16
+gpio.volume.down = 26
+gpio.mute = 13
+gpio.move.left = 6
+gpio.move.right = 12
+gpio.select = 5
+jitter.filter = 1
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
