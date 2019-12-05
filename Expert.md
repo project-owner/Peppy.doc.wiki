@@ -27,9 +27,7 @@ sudo raspi-config
 Select the following items in menu:
 * **Change User Password**. To improve the system security do change the default password. Use new password instead of the default one mentioned in this guide.
 * **Boot Options**
-    * **Desktop / CLI**
-        * **Console Autologin** To login to console with automatic login as **pi** user
-* **Boot Options**
+    * **Console Autologin** To login to console with automatic login as **pi** user
     * **Wait for Network at Boot**. Wait until all required network libraries being loaded
 * **Localization Options**
     * **Change Timezone**. Change timezone according to your timezone. This is required for Peppy Player to show correct time in **Clock** screensaver.
