@@ -30,11 +30,11 @@ During shutdown procedure the player stores the current timer settings and loads
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/sleep-now-icon.png) | Sleep Now | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X |  | Bring the player to sleep mode immediately |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/sleep-now-icon.png) | Sleep Now | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X | sleep now | Bring the player to sleep mode immediately |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player | Open current player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/sleep-icon.png) | Sleep | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S | | Activate Sleep Timer |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/poweroff-icon.png) | Poweroff | ![](/project-owner/Peppy.doc/blob/master/images/software/power-button.png) | End | | Activate Poweroff Timer |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/wake-up-icon.png) | Wake Up | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | | Activate Wake Up Timer |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/sleep-icon.png) | Sleep | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S | sleep | Activate Sleep Timer |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/poweroff-icon.png) | Poweroff | ![](/project-owner/Peppy.doc/blob/master/images/software/power-button.png) | End | poweroff | Activate Poweroff Timer |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/wake-up-icon.png) | Wake Up | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | wake up | Activate Wake Up Timer |
 |  | Left | ![](/project-owner/Peppy.doc/blob/master/images/software/left-button.png) | Arrow key Left   | left, go left | Select previous increment/decrement position |
 |  | Right| ![](/project-owner/Peppy.doc/blob/master/images/software/right-button.png) | Arrow key Right | right, go right | Select next increment/decrement position |
 |  | Up | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Arrow key Up   | up, go up | Select increment/decrement position above |
