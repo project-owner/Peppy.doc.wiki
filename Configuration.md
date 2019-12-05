@@ -53,12 +53,6 @@ Modifying Display parameters:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/config-web-ui-1.png|alt=config-web-ui-1]]
 </p>
 
-Editing Radio playlist:
-
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/config-web-ui-2.png|alt=config-web-ui-2]]
-</p>
-
 Changing UI color palette:
 
 <p align="center">
