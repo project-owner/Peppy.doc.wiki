@@ -150,7 +150,6 @@ pcm.my-bluealsa-device {
     type plug
     slave.pcm {
         type bluealsa
-        interface "hci0"
         device "30:22:00:00:2C:B7"
         profile "a2dp"
         delay -20000
