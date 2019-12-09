@@ -6,10 +6,6 @@ The latest Tornado version 5.0.2 has the changes which are not supported in Pepp
 ```
 pip install tornado==4.5.3
 ```
-If this commands doesn't work run it using 'sudo':
-```
-sudo pip install tornado==4.5.3
-```
 
 ### Configuration
 
