@@ -15,7 +15,7 @@ Any infrared remote could be used to control Peppy player. I had a spare remote 
 All buttons required to control Peppy player were outlined in the following image:
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/remote-wd.png|alt=rc]]
+[[https://raw.githubusercontent.com/project-owner/Peppy.doc/master/images/hardware/remote-wd.jpg|alt=rc]]
 </p>
 
 The front panel of the Peppy player is made of the black opaque acrylic glass which blocks infrared signal. That's why the small hole was drilled in the front panel and round window created from a transparent acrylic glass was inserted into that hole and glued to the panel.
