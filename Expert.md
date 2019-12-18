@@ -190,6 +190,7 @@ pip3 install pynanosvg
 sudo apt-get install -y libasound2-plugin-equal
 pip3 install oauth2
 pip3 install feedparser
+pip3 install mutagen
 ```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
