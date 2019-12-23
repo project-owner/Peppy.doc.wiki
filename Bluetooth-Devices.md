@@ -104,8 +104,7 @@ nano /home/pi/connect-bluetooth.sh
 with the following content (use MAC address of your Bluetooth device):
 ```
 #!/bin/bash
-bluetoothctl
-connect 30:22:00:00:2C:B7
+bluetoothctl connect 30:22:00:00:2C:B7
 quit
 ```
 Make script executable:
