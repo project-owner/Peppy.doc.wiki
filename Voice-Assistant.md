@@ -8,7 +8,7 @@ The following image shows how Peppy player sends voice commands to GA and receiv
 
 Peppy player leverages GA service only for voice recognition functionality. It doesn't output to speakers audio which comes from GA service.
 
-Currently (01/21/2018) GA supports the following languages used in Peppy player: English, German and French. Voice commands in these languages can be used to control Peppy player. Russian language is not currently supported. Voice commands in English will be expected for Russian. Each Peppy UI screen has its own set of commands. The list of voice commands specific for each screen can be found on corresponding wiki page in the Navigation tables in Voice Command column. The voice commands for each language can be found [here](https://github.com/project-owner/Peppy/tree/master/voiceassistant/voicecommands). 
+Currently (01/21/2018) GA supports the following languages used in Peppy player: English, German and French. Voice commands in these languages can be used to control Peppy player. Russian language is not currently supported. Voice commands in English will be expected for Russian. Each Peppy UI screen has its own set of commands. The list of voice commands specific for each screen can be found on corresponding wiki page in the Navigation tables in Voice Command column. The voice commands are language specific and can be found in the corresponding folder. For example English commands can be found [here](https://github.com/project-owner/Peppy/blob/master/languages/English-USA/voice-commands.properties). 
 
 Peppy player currently supports about 100 voice commands. Some commands have alternative version. For example navigation command **home** has alternative variant - **go home**.
 
