@@ -9,7 +9,7 @@ pip install tornado==4.5.3
 
 ### Configuration
 
-To activate Web UI functionality the property **use.web** in the [config.txt](https://github.com/project-owner/Peppy.doc/wiki/config.txt) should be set to **True**. 
+To activate Web UI functionality the property **web** in the [config.txt](https://github.com/project-owner/Peppy.doc/wiki/config.txt) should be set to **True**. 
 
 The IP Address of the Peppy player should be specified as URL in Web Browser. Here is the example URL (you should provide your own IP Address):
 ```
