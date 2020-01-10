@@ -1,4 +1,4 @@
-It's possible to connect Bluetooth devices to the Raspberry Pi models 3/3+ and Zero W. There are many different Bluetooth devices on the market. The following portable Bluetooth speakers were tested with Peppy player:
+It's possible to connect Bluetooth devices to the Raspberry Pi starting from the models 3 and Zero W. There are many different Bluetooth devices on the market. The following portable Bluetooth speakers were tested with Peppy player:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/bt.jpg|alt=bt]]
