@@ -11,7 +11,7 @@ You can use any other Bluetooth device which you have in your disposal. The conf
 
 This installation/configuration guide was inspired by the work which was done in this area by Klaus (Munich). His [very  detailed guide](https://forum-raspberrypi.de/forum/thread/38902-bluetooth-audio-for-headless-raspbian-jessie/?postID=330844#post330844) is available on German Raspberry Pi forum.
 
-Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. The library allows to use Bluetooth devices as ALSA devices. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if either the Rubens or later Edition Disk Images is in use. Also **bluealsa** library is available on **Raspbian Desktop** OS. Only **Raspbian Lite** OS versions need **bluealsa** installation.
+Before starting Bluetooth configuration procedure **bluealsa** library should be installed on Raspberry Pi. The library allows to use Bluetooth devices as ALSA devices. This library will be included to the Peppy Player [Disk Images](https://github.com/project-owner/PeppyPlayers.doc/wiki/Disk-Images) starting from **Rubens Edition**. Therefore there is no need to install it if either the Rubens or later Edition Disk Image is in use. Also **bluealsa** library is available on **Raspbian Desktop** OS. Only **Raspbian Lite** OS versions need **bluealsa** installation.
 
 Install **bluealsa** library using the following command:
 ```
