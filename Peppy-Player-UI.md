@@ -8,7 +8,7 @@ Here is the list of the Peppy player screens. Each screen will be discussed in d
 6. [**About**](https://github.com/project-owner/Peppy.doc/wiki/About)
 7. [**Home**](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
 8. [**Radio Player**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
-9. [**Radio Genre**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Genres)
+9. [**Radio Groups**](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups)
 10. [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
 11. [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
 12. [**Audiobooks Player**](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
