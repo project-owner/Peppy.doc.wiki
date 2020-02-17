@@ -7,4 +7,4 @@ The following image shows all hardware ingredients which I used for the Peppy pl
 1. [**Power Supply**](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply). This is very important component 
 2. [**PiTFT Touchscreen**](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen). This is the main controlling 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Creation)
