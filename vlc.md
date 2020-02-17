@@ -1,16 +1,16 @@
 ### Installation
 
-Before installing 'vlc' player make sure that you updated your system. Otherwise you can face issues during player installation.
+Before installing **vlc** player make sure that you updated your system. Otherwise you can face issues during player installation.
 ```
 sudo apt-get update
 ```
-To install 'vlc' player on Linux platform (e.g. Raspbian) run the following command:
+To install **vlc** player on Linux platform (e.g. Raspbian) run the following command:
 ```
 sudo apt-get install vlc
 ```
 That will install the player in folder /usr/bin.
 
-In addition to the 'vlc' player itself the Python binding library should be installed as well. It will alow Peppy Player to talk to the 'vlc' player using Python. To install vlc Python binding run the following commands:
+In addition to the **vlc** player itself the Python binding library should be installed as well. It will allow Peppy Player to talk to the **vlc** player using Python. To install vlc Python binding run the following commands:
 ```
 pip install python-vlc
 ```
@@ -51,7 +51,7 @@ stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=fl
 
 ### Communication
 
-The communication with 'vlc' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+The communication with **vlc** player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/vlc.png|alt=vlc]]
@@ -59,7 +59,7 @@ The communication with 'vlc' player includes commands which UI sends to the play
 
 ### Functionality
 
-The following table lists the functionality available from 'vlc' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
+The following table lists the functionality available from **vlc** on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
 
 | Features      | vlc/Linux | vlc/Windows |
 |:--------------|:-----------:|:-----------:|
