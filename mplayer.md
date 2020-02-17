@@ -1,5 +1,5 @@
 ### Installation
-For Linux platform (e.g. Raspbian) the following command installs 'mplayer' in folder /usr/bin
+For Linux platform (e.g. Raspbian) the following command installs **mplayer** in folder /usr/bin
 ```
 sudo apt-get install mplayer
 ```
@@ -32,7 +32,7 @@ stream.client.parameters = -cache 8192 -cache-min 2
 
 ### Communication
 
-The communication with 'mplayer' includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+The communication with **mplayer** includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mplayer.png|alt=mplayer]]
@@ -40,7 +40,7 @@ The communication with 'mplayer' includes commands which UI sends to the player 
 
 ### Functionality
 
-The following table lists the functionality available from 'mplayer' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
+The following table lists the functionality available from **mplayer** on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
 
 | Features      | mplayer/Linux | mplayer/Windows |
 |:--------------|:-------------:|:---------------:|
