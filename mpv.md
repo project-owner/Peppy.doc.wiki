@@ -1,65 +1,56 @@
 ### Installation
 
-Before installing 'vlc' player make sure that you updated your system. Otherwise you can face issues during player installation.
+To install **mpv** player on Linux platform (e.g. Raspbian) run the following commands:
 ```
-sudo apt-get update
+sudo apt-get install mpv
+sudo apt-get install libmpv1
 ```
-To install 'vlc' player on Linux platform (e.g. Raspbian) run the following command:
-```
-sudo apt-get install vlc
-```
-That will install the player in folder /usr/bin.
+That will install the player and library for controlling the player.
 
-In addition to the 'vlc' player itself the Python binding library should be installed as well. It will alow Peppy Player to talk to the 'vlc' player using Python. To install vlc Python binding run the following commands:
+In addition to the **mpv** player itself the Python binding library should be installed as well. It will allow Peppy Player to talk to the **mpv** player using Python. To install **mpv** Python binding run the following command:
 ```
-pip install python-vlc
-```
-If this commands doesn't work run it using 'sudo':
-```
-sudo pip install python-vlc
+pip3 install python-mpv
 ```
 
 In case of successful installation the following command executed from the Python's prompt should not cause any exception:
 ```
->> import vlc
+>> import mpv
 ```
 
 ### Configuration
-The following example shows parameters which should be defined in **audio** section of the **players.txt** file in order to use **vlc**:
+The following example shows parameters which should be defined in **audio** section of the **players.txt** file in order to use **mpv**:
 ```
 [audio]
-player.name = vlc
-music.folder.linux = /music
-music.folder.windows = C:\music
+player.name = mpv
 ```
-The property **music.folder** is not required for **vlc** and can be left blank.
 
-The following parameters defined in **players.txt** file will be used to run **vlc** player on Linux platform:
+The following parameters defined in **players.txt** file will be used to run **mpv** player on Linux platform:
 ```
-[vlc.linux] 
-server.command = --aout=alsa --alsa-audio-device=hw --verbose=-1
-client.name = vlcclient
-stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+[mpv.linux]
+server.start.command = {"audio-device": "alsa/hw", "video": false}
+client.name = mpvclient
+server.stop.command = None
 ```
-The following parameters defined in **players.txt** file will be used to run **vlc** player on Windows platform:
+
+The following parameters defined in **players.txt** file will be used to run **mpv** player on Windows platform:
 ```
-[vlc.windows]
-server.command = --verbose=-1
-client.name = vlcclient
-stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+[mpv.windows]
+server.start.command = {"audio-device": "auto", "video": false}
+client.name = mpvclient
+server.stop.command = None
 ```
 
 ### Communication
 
-The communication with 'vlc' player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
+The communication with **mpv** player includes commands which UI sends to the player and notifications which player sends back to UI. The following diagram shows how this communication was implemented:
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/vlc.png|alt=vlc]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpv.png|alt=mpv]]
 </p>
 
 ### Functionality
 
-The following table lists the functionality available from 'vlc' on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
+The following table lists the functionality available from **mpv** on different platforms. The lack of particular functionality doesn't mean that player doesn't provide it. That just means that it's currently not available in Peppy player and probably will be supported in the future.
 
 | Features      | vlc/Linux | vlc/Windows |
 |:--------------|:-----------:|:-----------:|
@@ -69,12 +60,10 @@ The following table lists the functionality available from 'vlc' on different pl
 | cue Playlist  |             |             | 
 | Audiobooks    | x           | x           |
 | Podcasts      | x           | x           |
-| Streaming Server  | x       | x           |
-| Streaming Client  | x       | x           |
-| CD Player     | x           | x           |
+| Streaming Server  |         |             |
+| Streaming Client  |         |             |
+| CD Player     |             |             |
 | Support for UTF-8 filenames | x           | x   |
-| VU Meter Screensaver | x      | *             |  
+| VU Meter Screensaver |       |              |  
 
-*VU Meter screensaver will be displayed but it will show randomly generated values.
-
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Software)
