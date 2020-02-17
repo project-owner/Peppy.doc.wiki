@@ -42,4 +42,4 @@ The following images show the assembling process of the hardware components. The
 
 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Networking) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Software)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Networking) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players)
