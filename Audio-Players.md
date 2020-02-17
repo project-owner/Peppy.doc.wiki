@@ -2,4 +2,4 @@ Peppy player can leverage three popular media players: ['mpd'](https://github.co
 
 Only one media player is required for Peppy player. There is no need to install all three players (mpd, mplayer or vlc). That could be done only if you want to compare the functionality of different media players. To choose the particular media player check the functionality tables on the wiki page related to that media player. The table lists different features which are available in Peppy player for each media player. 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Assembling) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mpd)
