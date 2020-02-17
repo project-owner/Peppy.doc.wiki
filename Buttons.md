@@ -20,7 +20,7 @@ The following image shows possible connection of the buttons:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/buttons-1.png|alt=buttons-1]]
 </p>
 
-The GPIO pin assignment for each button can be done either directly in the configuration file **/home/pi/Peppy/config.txt** or using the Configuration Web UI. The property ***use.buttons** should be set to **True** when buttons are in use.
+The GPIO pin assignment for each button can be done either directly in the configuration file **/home/pi/Peppy/config.txt** or using the Configuration Web UI. The property **use.buttons** should be set to **True** when buttons are in use.
 
 The following excerpt from the **config.txt** file shows pin assignment for the example shown above.
 
