@@ -12,7 +12,7 @@ The player supports 12 buttons with the following functionality:
 9. Play/Pause
 10. Next
 11. Previous
-12. Home menu.
+12. Home menu
 
 The following image shows possible connection of the buttons:
 
