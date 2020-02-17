@@ -17,4 +17,4 @@ sudo ./installsdl.sh
 ```
 After this step the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Python) should work properly with Pygame library.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Python) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Python) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
