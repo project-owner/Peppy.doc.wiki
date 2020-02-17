@@ -1,5 +1,18 @@
-To activate **Recursive Playback** mode the folder icon in the **File Browser** should be kept pressed for a second or more. After that the player will start playing all audio files in that folder and all sub-folders. The playback will be automatic, recursive and in alphabetical order. 
+The **Information** button is located in the bottom-right corner of the player's screen. It provides easy access to such information as:
 
-The recursive mode will be saved during system shutdown. It will continue playback from the file at which the system was stopped. To interrupt the **Recursive Playback** any file/folder should be pressed in a usual way (without holding for 1 sec).
+1. **Clock** (default). The current time will be displayed after selecting this item.
+2. **Weather**. The current weather conditions will be displayed after selecting this item.
+3. **Song Lyrics**. The current song lyrics (if any) will be displayed when this item was selected.
+4. **File Information**. The current file information will be displayed upon selection of this item. This item is available only for **Audio Files** and **Collection** modes.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/info.png|alt=info]]
+</p>
+
+The **File Information** screen shows such information as file size, sample rate, genre, album etc.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/file-info.png|alt=file-info]]
+</p>
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
