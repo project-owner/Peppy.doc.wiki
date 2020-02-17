@@ -51,4 +51,4 @@ To test remote control run the following command and press buttons on a remote c
 sudo mode2 -d /dev/lirc0
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/vlc) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pygame) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
