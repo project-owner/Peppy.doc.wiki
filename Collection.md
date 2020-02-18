@@ -1,6 +1,10 @@
 The **Collection** functionality in the Peppy Player allows to browse/search through the audio files collection in a logical way using such criteria as genre, artist, album, date etc. This functionality was based on the SQLite database which stores the audio files metadata fetched by means of Mutagen library. The collection database file can be created on any machine/platform (Linux, Windows or Mac) and copied from that machine to Raspberry Pi where Peppy player is running.
 
-The SQLite database is a lightweight and efficient way to store the metadata info. It saves data in a single file. The SQLite database is available in all latest Python releases. There is no need to install it separately. If there is the need to browse through the collection outside of the Peppy Player the command line tool can be installed this way:
+The SQLite database is a lightweight and efficient way to store the metadata info. It saves data in a single file. The SQLite database is available in all latest Python releases. There is no need to install it separately. 
+
+### Browsing through the Collection outside of the player
+
+If there is the need to browse through the collection outside of the Peppy Player the command line tool for doing that can be installed this way:
 
 ```
 sudo apt-get install sqlite3
