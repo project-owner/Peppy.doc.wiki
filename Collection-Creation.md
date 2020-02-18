@@ -1,3 +1,5 @@
+The SQLite database is a lightweight and efficient way to store the metadata info. It saves data in a single file. The SQLite database is available in all latest Python releases. There is no need to install it separately. 
+
 The Peppy Player Collection can be created by running Python script **collector.py**. The script can be executed on any machine/platform (Linux, Windows or Mac). The collection database file is the result of running the script. The name and extension of that file is arbitrary. For example it can be named **peppy.db**, **jazz.db** or just **rock**.
 
 The easiest way to create the Collection is to use Raspberry Pi with one of the Peppy Player disk images as all required software was installed and configured. **But this is not recommended way for Collection creation especially if the database file will be created on SD card. The process can degrade SD card because of multiple disk write operations.** It's highly recommended to use any other machine which doesn't have the flash storage (e.g. Windows or Mac desktop/laptop with HD or SSD disks).
