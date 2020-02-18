@@ -38,4 +38,6 @@ The next image shows the example of running the **collector.py** script with **c
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-5.png|alt=collection-5]]
 </p>
 
+The result of the Collection creation process is the database file (for example peppy4.db in the example above). The next wiki page will explain how to use that file.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Configuration)
