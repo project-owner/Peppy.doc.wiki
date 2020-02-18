@@ -40,4 +40,4 @@ The following image shows the same UI when **show.numbers** was set to **True**
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-11.png|alt=collection-11]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Creation) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
