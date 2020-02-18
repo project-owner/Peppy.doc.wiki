@@ -23,7 +23,7 @@ base.folder = /home/pi/music
 show.numbers = True
 ```
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-8.png|alt=collection-9]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-9.png|alt=collection-9]]
 </p>
 
 The property **database.file** defines the path to the collection database file. The property **base.folder** defines the folder to which the disk with audio files was mounted. And the property **show.numbers** defines if the number of collection items should be displayed in UI.
