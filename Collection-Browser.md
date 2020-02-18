@@ -1,10 +1,16 @@
-The following image shows all hardware ingredients which I used for the Peppy player. The directions for using each 
+ 
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/hardware.jpg|alt=Hardware]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-13.png|alt=collection-13]]
 </p>
 
-1. [**Power Supply**](https://github.com/project-owner/Peppy.doc/wiki/Power-Supply). This is very important component 
-2. [**PiTFT Touchscreen**](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen). This is the main controlling 
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-14.png|alt=collection-14]]
+</p>
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-15.png|alt=collection-15]]
+</p>
+
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player)
