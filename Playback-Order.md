@@ -12,4 +12,10 @@ The **Playback Order** functionality allows to change the order in which the tra
 
 The selected **Playback Order** will be saved during system shutdown. The saved order will be used after system startup.
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
+| Playback Order Icon | Playback Order | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        |  | Open Playback Order popup menu |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Information)
