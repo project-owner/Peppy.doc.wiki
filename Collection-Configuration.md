@@ -58,4 +58,4 @@ type = True
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-16.png|alt=collection-16]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player)
