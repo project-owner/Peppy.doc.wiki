@@ -2,9 +2,9 @@ The SQLite database is a lightweight and efficient way to store the metadata inf
 
 The Peppy Player Collection can be created by running Python script **collector.py**. The script can be executed on any machine/platform (Linux, Windows or Mac). The collection database file is the result of running the script. The name and extension of that file is arbitrary. For example it can be named **peppy.db**, **jazz.db** or just **rock**.
 
-The easiest way to create the Collection is to use Raspberry Pi with one of the Peppy Player disk images as all required software was installed and configured. **But this is not recommended way for Collection creation especially if the database file will be created on SD card. The process can degrade SD card because of multiple disk write operations.** It's highly recommended to use any other machine which doesn't have the flash storage (e.g. Windows or Mac desktop/laptop with HD or SSD disks).
+The easiest way to create the Collection database file is to use Raspberry Pi with one of the Peppy Player disk images as all required software was installed and configured. **But this is not recommended way for Collection creation especially if the database file will be created on SD card. The process can degrade SD card because of multiple disk write operations especially if you have large collection (many audio files).** It's highly recommended to use any other machine which doesn't have the flash storage (e.g. Windows or Mac desktop/laptop with HD or SSD disks).
 
-In order to run the script the following software should be available on the machine where the script will be executed:
+In order to run the **collector.py** script the following software should be available on the machine where the script will be executed:
 
 1. **Python** - the Python interpreter is required to run any Python script. It can be downloaded from [this web site](https://www.python.org/downloads/)
 2. **collector.py** - the script itself, it collects the metadata from audio files and saves it in the database file. The script can be found in the Peppy Player in folder **/home/pi/Peppy/util/collector.py**. It can be also downloaded from [github](https://raw.githubusercontent.com/project-owner/Peppy/master/util/collector.py)
