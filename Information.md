@@ -15,4 +15,10 @@ The **File Information** screen shows such information as file size, sample rate
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/file-info.png|alt=file-info]]
 </p>
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/info-icon.png) | Information   | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        |  | Open Information popup menu |
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
