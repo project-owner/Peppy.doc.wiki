@@ -14,7 +14,7 @@ The player supports 12 buttons with the following functionality:
 11. Previous
 12. Home menu
 
-The following image shows possible connection of the buttons:
+The following image shows possible buttons connections:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/buttons-1.png|alt=buttons-1]]
