@@ -13,4 +13,4 @@
 </p>
 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
