@@ -16,6 +16,6 @@ The selected **Playback Order** will be saved during system shutdown. The saved 
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
-| Playback Order Icon | Playback Order | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        |  | Open Playback Order popup menu |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/order-icon.png) | Playback Order | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        |  | Open Playback Order popup menu |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Information)
