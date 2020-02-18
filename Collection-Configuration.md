@@ -40,4 +40,22 @@ The following image shows the same UI when **show.numbers** was set to **True**
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-11.png|alt=collection-11]]
 </p>
 
+Each Collection item can be included/excluded from UI using **collection.menu** section in the **config.txt** file.
+````
+[collection.menu]
+genre = True
+artist = True
+composer = True
+album = True
+title = True
+date = True
+folder = True
+filename = True
+type = True
+```` 
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-16.png|alt=collection-16]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
