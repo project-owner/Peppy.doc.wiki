@@ -1,12 +1,27 @@
- 
+The main Collection menu allows to select the particular collection topic:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-10.png|alt=collection-10]]
+</p>
+
+The topic menus are sorted in alphabetical ascending order:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-13.png|alt=collection-13]]
 </p>
 
+There are two ways to filter the topics:
+
+1. **Alphabet UI**. Selection of the particular alphabet letter will filter out the topic items and show only items which start from the selected letter.
+2. **Keyboard UI**. The keyboard menu allows to filter out topic items using user-defined strings.
+
+Here is the example of using the **Alphabet UI**:
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-14.png|alt=collection-14]]
 </p>
+
+The following image shows the example of using the **Keyboard UI**:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-15.png|alt=collection-15]]
