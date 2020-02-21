@@ -27,6 +27,26 @@ The following image shows the example of using the **Keyboard UI**:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-15.png|alt=collection-15]]
 </p>
 
+### Navigation
+
+| Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
+|:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-down-icon.png) | Previous Page | ![](/project-owner/Peppy.doc/blob/master/images/software/previous-button.png) | Page Down | previous page | Switch to the previous page |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home          | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home     | home, go home | Go to Home Screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/new-books-icon.png) | Collection   | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        |  | Open Collection screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/new-books-icon.png) | Topics   | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M        |  | Open Collection Topics screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/abc-icon.png) | Alphabet | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S        | alphabet | Search items by first letter |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/book-genre-icon.png) | Search | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        |  | Open Search screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space        | player | Open current player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/page-up-icon.png) | Next Page     | ![](/project-owner/Peppy.doc/blob/master/images/software/next-button.png) | Page Up   | next page | Switch to the next page |
+|  | Left | ![](/project-owner/Peppy.doc/blob/master/images/software/left-button.png) | Arrow key Left   | left, go left | Select item on the left |
+|  | Right| ![](/project-owner/Peppy.doc/blob/master/images/software/right-button.png) | Arrow key Right | right, go right | Select item on the right |
+|  | Up | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Arrow key Up   | up, go up | Select item above |
+|  | Down | ![](/project-owner/Peppy.doc/blob/master/images/software/down-button.png) | Arrow key Down   | down, go down | Select item below |
+|  | Select menu item | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter   | okay, select | Select highlighted menu item |
+|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
+
 ### Browsing through the Collection outside of the player
 
 If there is the need to browse through the collection outside of the Peppy Player the command line tool for doing that can be installed this way:
