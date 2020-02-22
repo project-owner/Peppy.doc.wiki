@@ -8,7 +8,7 @@ The following steps should be completed in order to use Collection functionality
 After completing these two steps the files from the Collection can be searched and played from the player's UI.
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-11.png|alt=collection-11]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-1.png|alt=collection-1]]
 </p>
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Recursive-Playback) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation)
