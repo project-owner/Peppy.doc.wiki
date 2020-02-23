@@ -5,14 +5,9 @@ Here is the default Home Screen:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-1.png|alt=home-1]]
 </p>
 
-The following image shows the Home Screen with enabled Stream and CD Player modes:
+The following image shows the Home Screen with all modes enabled:
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-2.png|alt=home-2]]
-</p>
-
-The next image shows the Home Screen with enabled Stream, AirPlay and Spotify Connect modes:
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-3.png|alt=home-3]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home.png|alt=home]]
 </p>
 
 Arrow keys (on a IR remote control or keyboard) should be used to navigate through the mode menu. To select playback mode press **OK** on a remote control, **Enter** on a keyboard or touch the menu item on a touchscreen.
@@ -27,6 +22,7 @@ Peppy player currently supports the following modes:
 * [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player). Switch to the CD Player.
 * [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay). Switch to the AirPlay Player (disabled by default).
 * [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect). Switch to the Spotify Connect Player (disabled by default).
+* [Collection](https://github.com/project-owner/Peppy.doc/wiki/Collection). Switch to the Collection Screen (disabled by default).
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
@@ -39,6 +35,7 @@ cd-player = False
 podcasts = True
 airplay = False
 spotify-connect = False
+collection = False
 ```
 When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
 
@@ -72,6 +69,7 @@ The navigation menu is completely configurable. All items can be shown/hidden by
 | ![](/project-owner/Peppy.doc/blob/master/images/software/podcasts-home-icon.png) | Podcasts Player |  |  | podcasts | Open Podcasts Player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/airplay-icon.png) | AirPlay |  |  | airplay | Open AirPlay Player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/spotify-connect-icon.png) | Spotify Connect |  |  | spotify connect | Open Spotify Connect Player screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/c-1.png" width="34" height="34"/> | Collection |  |  |  | Open Collection screen |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/About) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Player)
