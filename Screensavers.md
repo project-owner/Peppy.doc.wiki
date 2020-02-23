@@ -21,7 +21,7 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 
 Each screensaver can be enabled/disabled in the configuration file [**config.txt**](https://github.com/project-owner/Peppy.doc/wiki/config.txt) in section [**screensaver.menu**](https://github.com/project-owner/Peppy.doc/wiki/config.txt#screensavermenu). When disabled the screensaver will not show up in the menu.
 
-**WARNING** The screensavers are not available in Web UI.
+**WARNING** The following screensavers are not available in Web UI: VU Meter, Spectrum Analyzer and Random.
 
 ### Navigation
 
