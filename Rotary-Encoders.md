@@ -32,4 +32,4 @@ jitter.filter = 1
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/re-config.png|alt=re-config]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Buttons)
