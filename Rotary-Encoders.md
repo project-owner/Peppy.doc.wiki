@@ -18,14 +18,15 @@ The RE used for Peppy player have push-button functionality. One push-button ser
 The pin assignment and jitter filter value can be changed either directly in the **config.txt** file or using the Configuration Web UI.
 
 ```
-[rotary.encoders]
-gpio.volume.up = 16
-gpio.volume.down = 26
-gpio.mute = 13
-gpio.move.left = 6
-gpio.move.right = 12
-gpio.select = 5
-jitter.filter = 1
+[gpio]
+use.rotary.encoders = False
+rotary.encoder.volume.up = 16
+rotary.encoder.volume.down = 26
+rotary.encoder.volume.mute = 13
+rotary.encoder.navigation.left = 6
+rotary.encoder.navigation.right = 12
+rotary.encoder.navigation.select = 5
+rotary.encoder.jitter.filter = 1
 ```
 
 <p align="center">
