@@ -19,7 +19,7 @@ The pin assignment and jitter filter value can be changed either directly in the
 
 ```
 [gpio]
-use.rotary.encoders = False
+use.rotary.encoders = True
 rotary.encoder.volume.up = 16
 rotary.encoder.volume.down = 26
 rotary.encoder.volume.mute = 13
