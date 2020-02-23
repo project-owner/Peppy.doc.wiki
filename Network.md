@@ -10,6 +10,7 @@ The Network screen shows such information as:
 * Ethernet IP Address
 * Wi-Fi Network Name
 * Wi-Fi IP Address
+* Bluetooth Device Name
 
 ### Connecting Wi-Fi Network
 
@@ -55,6 +56,26 @@ By default all typed characters will be displayed as dots. To toggle password re
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/view-password.png|alt=view-password]]
 </p>
 
+### Connecting Bluetooth Device
+
+If Bluetooth Device was not connected yet the following steps can be done to connect:
+
+* Click on the **Bluetooth** icon in the navigation menu on the **Network** screen
+* Select Bluetooth Device from menu. Click **Refresh** icon if expected device is not visible in menu yet.
+* After successful connection the device name should appear on the **Network** screen.
+* Reboot player.
+
+The following image shows screen-flow for these steps:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/connect-bt.png|alt=connect-bt]]
+</p>
+
+The connected Bluetooth device will be automatically connected during each player startup.
+
+### Disconnecting Bluetooth Device
+
+To disconnect a Bluetooth Device click on **Disconnect Bluetooth** icon. The player should be rebooted after connecting and disconnecting Bluetooth Devices.
 
 ### Navigation
 
@@ -64,6 +85,8 @@ By default all typed characters will be displayed as dots. To toggle password re
 | ![](/project-owner/Peppy.doc/blob/master/images/software/refresh-icon.png) | Refresh   | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S        | refresh | Refresh screen |
 | <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/wi-fi-icon.png" width="32" height="25" /> | Wi-Fi Networks   | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        | wi-fi networks | Go to Wi-Fi Networks screen |
 | <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/wi-fi-disconnect-icon.png" width="28" height="28" /> | Disconnect Wi-Fi   | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | P        | disconnect wi-fi | Disconnect Wi-Fi network |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/bt-1.png) | Bluetooth Devices   | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M |  | Go to Bluetooth Devices screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/bt-2.png) | Disconnect Bluetooth | ![](/project-owner/Peppy.doc/blob/master/images/software/mute-button.png) | X |  | Disconnect Bluetooth Device |
 | <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/sort-icon.png" width="28" height="25" /> | Sort Networks   | ![](/project-owner/Peppy.doc/blob/master/images/software/eject-button.png) | P        | sort networks | Sort Wi-Fi Networks in the ascending/descending order |
 | <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/network-icon.png" width="25" height="25" /> | Network   | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc        | network | Go to the Network screen |
 | <img src="https://github.com/project-owner/Peppy.doc/raw/master/images/software/delete-icon.png" width="25" height="25" /> | Delete Password  | ![](/project-owner/Peppy.doc/blob/master/images/software/eject-button.png) | P        | delete password | Delete typed password |
