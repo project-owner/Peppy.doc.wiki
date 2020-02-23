@@ -14,8 +14,10 @@ Slideshow screensaver has the following configuration parameters in file **scree
 [Plugin Configuration]
 update.period = 6
 slides.folder = 
+random = True
 ```
 * **update.period** - defines in seconds time interval for image updates.
 * **slides.folder** - if specified defines the folder from which screensaver will load images. If not specified then screensaver will load images from folder ```/home/pi/Peppy/screensaver/slideshow/slides```
+* **random** - defines the order in which images will be displayed. **True** - images will be displayed in random order. **False** - images will be displayed in alphabetical order.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Logo) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter)
