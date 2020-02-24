@@ -18,6 +18,8 @@ Here is the list of the Peppy player screens. Each screen will be discussed in d
 16. [**CD Browser**](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
 17. [**Podcasts Player**](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player)
 18. [**Podcasts Browser**](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
+19. [**Collection Player**](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player)
+20. [**Collection Browser**](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
 
 The possible transitions between screens can be found in the following image.
 
