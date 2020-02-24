@@ -191,6 +191,8 @@ sudo apt-get install -y libasound2-plugin-equal
 pip3 install oauth2
 pip3 install feedparser
 pip3 install mutagen
+pip3 install pexpect
+pip3 install Pillow
 ```
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
