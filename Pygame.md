@@ -7,14 +7,12 @@ You shouldn't see any exceptions. If you see import exception that means there i
 sudo apt-get install python3-pygame
 ```
 
-The [Raspbian OS](https://github.com/project-owner/Peppy.doc/wiki/Raspbian) has some incompatibility issues with SDL 2.x used by Pygame. That makes the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Touchscreen) unusable. The workaround is to get SDL 1.2 from the older Raspbian version. How to do that was explained [here](https://learn.adafruit.com/adafruit-2-4-pitft-hat-with-resistive-touchscreen-mini-kit/pitft-pygame-tips).
-
-The workaround is to create and run the script file. Here is the file [installsdl.sh](https://github.com/project-owner/Peppy.doc/blob/master/files/installsdl.sh). Download file (e.g. in /home/pi folder), make it executable and run it:
+Pygame leverages library libsdl1.2 which has some issues with touchscreens. Therefore the patched version of libsdl1.2 should be loaded and installed (many thanks to Gerhard for making the patch):
 ```
-wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/installsdl.sh
-chmod +x installsdl.sh
-sudo ./installsdl.sh
+wget https://www.dropbox.com/s/0tkdym8ojhcmbu2/libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo dpkg -i libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
+sudo apt-get -f install
+rm libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
 ```
-After this step the [touchscreen](https://github.com/project-owner/Peppy.doc/wiki/Python) should work properly with Pygame library.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Python) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
