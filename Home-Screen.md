@@ -19,7 +19,7 @@ Peppy player currently supports the following modes:
 * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player). Switch to the Audiobooks Player.
 * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream). Switch to the Stream Screen (disabled by default).
 * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player). Switch to the CD Player (disabled by default).
-* [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player). Switch to the CD Player.
+* [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player). Switch to the Podcasts Player.
 * [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay). Switch to the AirPlay Player (disabled by default).
 * [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect). Switch to the Spotify Connect Player (disabled by default).
 * [Collection](https://github.com/project-owner/Peppy.doc/wiki/Collection). Switch to the Collection Screen (disabled by default).
