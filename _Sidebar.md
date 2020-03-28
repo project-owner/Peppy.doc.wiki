@@ -35,6 +35,7 @@
     * [Voice Assistant](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
     * [ALSA Configuration](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration)
+    * [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi)
 * [Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
     * [Express](https://github.com/project-owner/Peppy.doc/wiki/Express)
     * [Expert](https://github.com/project-owner/Peppy.doc/wiki/Expert)
