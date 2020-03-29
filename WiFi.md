@@ -1,4 +1,4 @@
-The latest Raspbian Buster OS requires explicit definition of the Wi-Fi Country in the Wi-Fi configuration file /etc/wpa_supplicant/wpa_supplicant.conf. To set the country in that file you can either edit it manually (if you know the country code) or run **raspi-config** utility:
+The latest Raspbian Buster OS requires explicit definition of the Wi-Fi Country in the Wi-Fi configuration file /etc/wpa_supplicant/wpa_supplicant.conf for Raspberry Pi 3B+ model. To set the country in that file you can either edit it manually (if you know the country code) or run **raspi-config** utility:
 ```
 sudo raspi-config
 ```
