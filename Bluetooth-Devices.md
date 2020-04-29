@@ -33,7 +33,7 @@ Bluetooth device connection procedure includes the following steps:
 
 Start Bluetooth control utility:
 ```
-sudo bluetoothctl -a
+sudo bluetoothctl
 ```
 Start scanning for Bluetooth devices:
 ```
@@ -97,7 +97,7 @@ You need to specify MAC address of your Bluetooth device in **device** parameter
 Define this ALSA device as output device for Peppy media players in file **/home/pi/Peppy/players.txt**. Here is example for **vlc** player:
 ```
 [vlc.linux]
-server.command = --aout=alsa --alsa-audio-device=my-bluealsa-device --verbose=-1
+server.start.command = --aout=alsa --alsa-audio-device=my-bluealsa-device --verbose=-1
 ```
 
 ### Configure automatic connection
