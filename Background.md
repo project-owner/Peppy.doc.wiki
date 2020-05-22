@@ -50,4 +50,20 @@ The following table shows the effect which properties have on UI.
 | Image type with transparent Web UI background and with fixed image bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names =<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-5.png) |
 | Image type with fixed screen image bgr-6 and fixed Web UI background bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names = bgr-6<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-6.png) |
 
+Each default background has a separate section with properties in the file **/home/pi/Peppy/backgrounds**. Here is the example of the **bgr-1** definition.
+
+```
+[bgr-1]
+filename = bgr-1.jpg
+blur.radius = 0
+web.bgr.blur.radius = 20
+overlay.color = 0,0,0
+overlay.opacity = 130
+```
+* **filename** - defines the filename of the background image. The file should be placed in the folder **/home/pi/Peppy/backgrounds**.
+* **blur.radius** - defines in pixels the blur radius for the Blur filter applied to the screen background image.
+* **web.bgr.blur.radius** - defines in pixels the blur radius for the Blur filter applied to the Web UI background image.
+* **overlay.color** - defines R,G,B values (0-255) for the tint color applied to the background image
+* **overlay.opacity** - defines the opacity value (0-255) of the tint color layer applied to the background image.
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
