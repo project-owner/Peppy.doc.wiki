@@ -66,4 +66,4 @@ overlay.opacity = 130
 * **overlay.color** - defines R,G,B values (0-255) for the tint color applied to the background image
 * **overlay.opacity** - defines the opacity value (0-255) of the tint color layer applied to the background image.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Information) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
