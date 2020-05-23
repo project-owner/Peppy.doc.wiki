@@ -28,4 +28,4 @@ The following table shows the examples of using the properties and screenshots c
 | Bi-Color | [icons]<br>type = bi-color<br>color.1.main = 255,190,120<br>color.1.on = 220,200,255<br>color.2.main = 242,107,106<br>color.2.on = 190,130,180 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-2.png) |
 | Gradient | [icons]<br>type = bi-color<br>color.1.main = 255,190,120<br>color.1.on = 220,200,255<br>color.2.main = 242,107,106<br>color.2.on = 190,130,180 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-3.png) |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Background) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Background) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Fonts)
