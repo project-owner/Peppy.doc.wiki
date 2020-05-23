@@ -20,7 +20,7 @@ The same parameters can be modified using the Configuration Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/icons-editor.png|alt=icons-editor]]
 </p>
 
-The following table shows the examples of using the properties and screenshots corresponding to the specified set of properties.
+The following table shows the examples of using the properties and screenshots corresponding to the specific set of properties.
 
 | Type | Properties | Screenshot |
 |:-----|:-----------|:-----------|
