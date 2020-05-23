@@ -28,4 +28,4 @@ The following table shows how the text labels look like using different font typ
 | Condensed | FiraSansCondensed-Regular.ttf | ![](/project-owner/Peppy.doc/blob/master/images/software/font-2.jpg) |
 | Extra Condensed | FiraSansExtraCondensed-Regular.ttf | ![](/project-owner/Peppy.doc/blob/master/images/software/font-3.jpg) |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Icons) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Icons) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Player-Screen)
