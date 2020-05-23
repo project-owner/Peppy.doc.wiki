@@ -27,7 +27,7 @@ The following image shows the meaning of each height and width parameter:
 </p>
 
 
-The table below shows the how player screen looks like with different album art image location.
+The table below shows how player screen looks like with different album art image location.
 
 | Image Location | Screenshot |
 |:---------------|:-----------|
