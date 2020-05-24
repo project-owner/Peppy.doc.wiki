@@ -1,7 +1,8 @@
-The player leverages [**rpi-backlight**](https://github.com/linusg/rpi-backlight) library to adjust a DSI Dsisplay brightness. The following section in the configuration file **/home/pi/Peppy/config.txt** allows to change the properties used by the player to adjust DSI Display Backlight.
+The player leverages [**rpi-backlight**](https://github.com/linusg/rpi-backlight) library to adjust a DSI Dsisplay brightness.
 
 **WARNING** These parameters take effect only when DSI display is in use (e.g. The Official Raspberry Pi 7" display). The parameters don't have any effect on any other display connected either through SPI or HDMI.
 
+The following section in the configuration file **/home/pi/Peppy/config.txt** allows to change the properties used by the player to adjust DSI Display Backlight.
 ```
 [display.backlight]
 use.display.backlight = False
