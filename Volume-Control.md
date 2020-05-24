@@ -22,4 +22,4 @@ The player provides three types of the Volume Control:
 * **Player** - the audio player's (e.g. vlc) volume control functionality will be in use. The ALSA volume level (80% by default) will limit the maximum player volume level. The player's range 0-100% will be changing volume inside of the ALSA range 0-80%
 * **Hardware** - the audio player's level and ALSA volume level will be set to 100% at startup. It will be assumed that the volume will be changed using a hardware.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/WiFi) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Display Backlight)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/WiFi) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Display-Backlight)
