@@ -80,4 +80,4 @@ The following table lists the functionality available from **mpd** on different 
 
 *VU Meter screensaver will be displayed but it will show randomly generated values.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/vlc)
