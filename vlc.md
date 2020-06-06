@@ -77,4 +77,4 @@ The following table lists the functionality available from **vlc** on different 
 
 *VU Meter screensaver will be displayed but it will show randomly generated values.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mplayer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Software)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/mpd) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Software)
