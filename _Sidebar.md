@@ -82,6 +82,7 @@
     * [Configuration](https://github.com/project-owner/Peppy.doc/wiki/Collection-Configuration)
     * [Player](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player)
     * [Browser](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser)
+    * [Updating](https://github.com/project-owner/Peppy.doc/wiki/Collection-Updating)
 * [Web UI](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
     * [Player](https://github.com/project-owner/Peppy.doc/wiki/Player)
     * [Configuration](https://github.com/project-owner/Peppy.doc/wiki/Configuration)
