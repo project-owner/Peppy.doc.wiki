@@ -9,6 +9,6 @@ Both methods will be described in the next chapters. It will be supposed that th
 * IR sensor attached to GPIO pin 23 (optional)
 * Rotary encoders connected to GPIO (optional)
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/WiFi) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Express)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Display-Backlight) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Express)
 
 
