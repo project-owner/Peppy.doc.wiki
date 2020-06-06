@@ -5,13 +5,12 @@ If the player cannot find lyrics for the current song then 'Lyrics not found' me
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/lyrics.png|alt=lyrics]]
 </p>
-<!--
+
 It's possible to turn lyrics pages manually. To go to the next page click/touch the right half of the screen. To go to the previous page click/touch the left half of the screen. To exit a lyrics page click on the title area.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/lyrics-1.png|alt=lyrics-1]]
 </p>
--->
 
 ### Configuration Parameters
 Lyrics screensaver has the following configuration parameters in file **screensaver-config.txt**:
