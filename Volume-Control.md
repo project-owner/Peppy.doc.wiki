@@ -3,12 +3,12 @@ There are three properties in the configuration file **/home/pi/Peppy/config.txt
 [volume.control]
 type = amixer
 amixer.scale = linear
-amixer.control = PCM
+amixer.control = Headphone
 ```
 
 * **type** - volume vontrol type
 * **amixer.scale** - either liner (default) or logarithmic volume scale. This property is valid only for **amixer** type.
-* **amixer.control** - the name of the **amixer** control: PCM (default), Master etc. The property is valid only for **amixer** type.
+* **amixer.control** - the name of the **amixer** control: Headphone (default), PCM etc. The property is valid only for **amixer** type.
 
 The same properties can be modified using the Configuration Web UI:
 
