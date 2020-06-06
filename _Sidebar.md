@@ -19,7 +19,6 @@
     * [Assembling](https://github.com/project-owner/Peppy.doc/wiki/Assembling)
 * [Audio Players](https://github.com/project-owner/Peppy.doc/wiki/Audio-Players)
     * [mpd](https://github.com/project-owner/Peppy.doc/wiki/mpd)
-    * [mplayer](https://github.com/project-owner/Peppy.doc/wiki/mplayer)
     * [vlc](https://github.com/project-owner/Peppy.doc/wiki/vlc)
     * [mpv](https://github.com/project-owner/Peppy.doc/wiki/mpv)
 * [Software](https://github.com/project-owner/Peppy.doc/wiki/Software)
