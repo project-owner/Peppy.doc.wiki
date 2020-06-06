@@ -78,4 +78,4 @@ The next image shows the result of running SQL query for the album named 'The Al
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-8.png|alt=collection-8]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Player) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Updating)
