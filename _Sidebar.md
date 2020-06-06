@@ -35,6 +35,8 @@
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
     * [ALSA Configuration](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration)
     * [Wi-Fi](https://github.com/project-owner/Peppy.doc/wiki/WiFi)
+    * [Volume Control](https://github.com/project-owner/Peppy.doc/wiki/Volume-Control)
+    * [Display Backlight](https://github.com/project-owner/Peppy.doc/wiki/Display-Backlight)
 * [Installation Guide](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
     * [Express](https://github.com/project-owner/Peppy.doc/wiki/Express)
     * [Expert](https://github.com/project-owner/Peppy.doc/wiki/Expert)
