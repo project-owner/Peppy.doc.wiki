@@ -21,4 +21,4 @@ The **File Information** screen shows such information as file size, sample rate
 |:---------|:---------|:------------------------:|:--------:|:----------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/info-icon.png) | Information   | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R        |  | Open Information popup menu |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playback-Order) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Background)
