@@ -20,4 +20,4 @@ sudo reboot
 
 Now you can configure your Wi-Fi network using Peppy player UI.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/ALSA-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Volume-Control)
