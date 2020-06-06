@@ -193,7 +193,13 @@ pip3 install feedparser
 pip3 install mutagen
 pip3 install pexpect
 pip3 install Pillow
+pip3 install rpi-backlight
 ```
+To avoid sudo/root user for rpi-backlight run the command:
+```
+echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rulesecho 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
+```
+
 Install Peppy Player by running the following command from folder **/home/pi**:
 ```
 git clone https://github.com/project-owner/Peppy.git
