@@ -42,6 +42,7 @@ auto.play = True
 long.press.time.ms = 700
 poweroff = True
 check.for.updates = False
+bluetooth = False
 ```
 In order to use web client the property **use.web** should be set to **True**
 
@@ -50,6 +51,8 @@ For using voice assistant functionality the property ```use.voice.assistant``` s
 The property ```use.headless``` should be set to **True** to run Peppy player in a headless mode.
 
 If Peppy player was installed on some graphical desktop then property ```poweroff``` should be set to **False** to avoid system shutdown when Poweroff button was clicked twice in GUI.
+
+When Bluetooth device is in use the property **bluetoot** should be set to True.
 
 #### logging
 The properties required for logging configuration were grouped in this section.
@@ -116,6 +119,13 @@ podcasts.folder = /home/pi/podcasts
 ```
 This property defines the folder name where podcasts will be saved for the offline usage.
 
+#### collection
+```
+database.file = 
+base.folder = 
+show.numbers = 
+```
+
 #### home.menu
 These properties allow to enable/disable different player modes.
 ```
@@ -128,6 +138,7 @@ cd-player = False
 podcasts = True
 airplay = False
 spotify-connect = False
+collection = False
 ```
 
 #### home.navigator
@@ -193,11 +204,45 @@ color.logo = 20,190,160
 color.mute = 242,107,106
 ```
 
+#### icons
+```
+type = monochrome
+color.1.main = 160,190,210
+color.1.on = 255,190,120
+color.2.main = 70,140,150
+color.2.on = 155,90,20
+```
+
 #### font
 The font for Peppy player is located in folder ```Peppy/font/```. It can be changed for any other font and its name should be defined here. This allows to switch between fonts placed in that folder.
 ```
 [font]
 font.name = FiraSans.ttf
+```
+
+#### volume.control
+```
+type = amixer
+amixer.scale = linear
+amixer.control = PCM
+```
+
+#### player.screen
+```
+top.height = 14
+bottom.height = 16
+button.height = 38
+popup.width = 14
+image.location = center
+```
+
+#### display.backlight
+```
+use.display.backlight = False
+screen.brightness = 100
+screensaver.brightness = 50
+screensaver.display.power.off = False
+sleep.now.display.power.off = True
 ```
 
 #### scripts
@@ -206,17 +251,29 @@ startup.script.name =
 shutdown.script.name =
 ```
 
-#### rotary.encoders
-These properties let reassign GPIO pins for rotary encoders.
+#### gpio
 ```
-[rotary.encoders]
-gpio.volume.up = 16
-gpio.volume.down = 26
-gpio.mute = 13
-gpio.move.left = 6
-gpio.move.right = 12
-gpio.select = 5
-jitter.filter = 1
+use.buttons = False
+use.rotary.encoders = False
+rotary.encoder.volume.up = 16
+rotary.encoder.volume.down = 26
+rotary.encoder.volume.mute = 13
+rotary.encoder.navigation.left = 6
+rotary.encoder.navigation.right = 12
+rotary.encoder.navigation.select = 5
+rotary.encoder.jitter.filter = 1
+button.left =
+button.right =
+button.up =
+button.down =
+button.select =
+button.volume.up =
+button.volume.down =
+button.mute =
+button.play.pause =
+button.next =
+button.previous =
+button.home =
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
