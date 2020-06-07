@@ -183,7 +183,8 @@ type = amixer
 amixer.scale = linear
 amixer.control = Digital
 ```
-WARNING!!! Don't start playback without this change. Without this change the volume level will be at 100%.
+**WARNING!!!** Don't start playback without this change. Without this change the volume level will be at 100%.
+
 Reboot:
 ```
 sudo reboot
