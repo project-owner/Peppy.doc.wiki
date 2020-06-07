@@ -23,6 +23,8 @@ amixer.scale = linear
 amixer.control = Digital
 ```
 
+**WARNING!!!** Don't start playback without this change. Without this change the volume level will be at 100%.
+
 To test the amplifier and speakers run the following commands in console:
 ```
 aplay /usr/share/sounds/alsa/Side_Left.wav
