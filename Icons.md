@@ -26,6 +26,6 @@ The following table shows the examples of using the properties and screenshots c
 |:-----|:-----------|:-----------|
 | Monochrome | [icons]<br>type = monochrome<br>color.1.main = 160,190,210<br>color.1.on = 255,190,120<br>color.2.main = 70,140,150<br>color.2.on = 155,90,20 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-1.png) |
 | Bi-Color | [icons]<br>type = bi-color<br>color.1.main = 255,190,120<br>color.1.on = 220,200,255<br>color.2.main = 242,107,106<br>color.2.on = 190,130,180 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-2.png) |
-| Gradient | [icons]<br>type = bi-color<br>color.1.main = 255,190,120<br>color.1.on = 220,200,255<br>color.2.main = 242,107,106<br>color.2.on = 190,130,180 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-3.png) |
+| Gradient | [icons]<br>type = gradient<br>color.1.main = 255,190,120<br>color.1.on = 220,200,255<br>color.2.main = 242,107,106<br>color.2.on = 190,130,180 | ![](/project-owner/Peppy.doc/blob/master/images/software/icon-3.png) |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Background) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Fonts)
