@@ -15,17 +15,15 @@ Reboot the system:
 sudo reboot
 ```
 
-By default the volume level will be set to 100% which is very loud level. Use ```alsamixer``` to reduce the volume level. Run in console:
+In order to use **amixer** utility for the volume control the default property **Headphone** should be changed to the property **Digital** in the configuration file **/home/pi/Peppy/config.txt**. This change can be done from the Configuration Web UI as well. Eventually the volume control section should look like this:
 ```
-alsamixer
+[volume.control]
+type = amixer
+amixer.scale = linear
+amixer.control = Digital
 ```
-Set Analogue level to 0 and Digital to 70. The volume range of the audio player (e.g. Mpd) will be restricted by this setting. Its maximum value (100%) will not be louder than the one defined by ```alsamixer``` (70%).
 
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/mpd.png|alt=mpd]]
-</p>
-
-To test amplifier and speakers run the following commands in console:
+To test the amplifier and speakers run the following commands in console:
 ```
 aplay /usr/share/sounds/alsa/Side_Left.wav
 aplay /usr/share/sounds/alsa/Side_Right.wav
