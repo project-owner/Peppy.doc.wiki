@@ -172,11 +172,21 @@ Comment out the following line to disable the default onboard audio system:
 ```
 #dtparam=audio=on
 ```
+In order to use amixer utility for the volume control the default property **Headphone** should be changed to the property **Digital** in the configuration file /home/pi/Peppy/config.txt:
+```
+nano /home/pi/Peppy/config.txt
+```
+The volume control section should look like this:
+```
+[volume.control]
+type = amixer
+amixer.scale = linear
+amixer.control = Digital
+```
 Reboot:
 ```
 sudo reboot
 ```
-Run **alsamixer** and set Analogue volume to 0 and Digital to 70.
 
 ### Peppy Player Installation
 Install all required libraries which Peppy Player depends on:
