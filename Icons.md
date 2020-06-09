@@ -2,7 +2,7 @@ The player provides three types of icons:
 
 * **Monochrome** (default) - the icons have one color for the regular state and one color for the selected state
 * **Bi-Color** - the icons have two colors for the regular state and two colors for the selected state
-* **Gradient** - the icons have two-color gardient for the regular state and two-color gradient for the selected state
+* **Gradient** - the icons have two-color gradient for the regular state and two-color gradient for the selected state
 
 The icons' type and colors can be defined in the configuration file **/home/pi/Peppy/config.txt**:
 
