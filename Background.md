@@ -4,7 +4,7 @@ The background images can be used for rich UI (display/touchscreen) and thin Web
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/bg.jpg|alt=bg]]
 </p>
 
-The default images are located in the folder **/home/pi/Peppy/backgrounds**. All images are in JPG format (e.g. bg-1.jpg)
+The default images are located in the folder **/home/pi/Peppy/backgrounds**. All images are in JPG format (e.g. bgr-1.jpg)
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/bgr.jpg|alt=bgr]]
