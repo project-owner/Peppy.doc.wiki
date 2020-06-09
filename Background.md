@@ -26,7 +26,7 @@ web.screen.bgr.opacity = 255
 
 * **bgr.type** - defines the background type. The possible values: **color** (default) and **image**
 * **screen.bgr.color** - defines the screen background color. The default color is **black** 0,0,0 (R,G,B)
-* **screen.bgr.names** - this property defines the comma separated list of image backgrounds which can be used. The empty list (default) assumes that all background images specified in the **background.txt** file will be in use. If specific images should be used as backgrounds their names should be defined in this property. For example only two specific background images will be used if the following list will be defined in this property: **bg-2,bg-8**
+* **screen.bgr.names** - this property defines the comma separated list of image backgrounds which can be used. The empty list (default) assumes that all background images specified in the **background.txt** file will be in use. If specific images should be used as backgrounds their names should be defined in this property. For example only two specific background images will be used if the following list will be defined in this property: **bgr-2,bgr-8**
 * **web.bgr.names** - this property is very similar to the previous one but defines the list of background images for the Web UI.
 * **header.bgr.opacity** - defines the opacity of the screen header. The range is 0-255 where 0 means that background will be completely transparent and 255 completely opaque.
 * **menu.bgr.opacity** - defines the opacity of the screen menu.
