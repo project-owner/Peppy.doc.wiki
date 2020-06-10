@@ -157,7 +157,36 @@ Peppy player will start and stop raspotify server itself. Hence the service shou
 sudo systemctl stop raspotify
 sudo systemctl disable raspotify
 ```
+### Peppy Player Installation
+Install all required libraries which Peppy Player depends on:
+```
+sudo apt-get install eject
+pip3 install tornado==4.5.3
+pip3 install RPi.GPIO
+pip3 install discogs_client
+sudo apt-get install bluealsa
+pip3 install pynanosvg
+sudo apt-get install -y libasound2-plugin-equal
+pip3 install oauth2
+pip3 install feedparser
+pip3 install mutagen
+pip3 install pexpect
+pip3 install Pillow
+pip3 install rpi-backlight
+```
+To avoid sudo/root user for rpi-backlight run the command:
+```
+echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rulesecho 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
+```
 
+Install Peppy Player by running the following command from folder **/home/pi**:
+```
+git clone https://github.com/project-owner/Peppy.git
+```
+To start Peppy Player during boot add the following lines to **/etc/rc.local** before **exit 0**:
+```
+su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+```
 ### Configure HiFiBerry Amp2
 
 Configure amplifier driver by adding new line to the file **/boot/config.txt**:
@@ -189,38 +218,6 @@ Reboot:
 ```
 sudo reboot
 ```
-
-### Peppy Player Installation
-Install all required libraries which Peppy Player depends on:
-```
-sudo apt-get install eject
-pip3 install tornado==4.5.3
-pip3 install RPi.GPIO
-pip3 install discogs_client
-sudo apt-get install bluealsa
-pip3 install pynanosvg
-sudo apt-get install -y libasound2-plugin-equal
-pip3 install oauth2
-pip3 install feedparser
-pip3 install mutagen
-pip3 install pexpect
-pip3 install Pillow
-pip3 install rpi-backlight
-```
-To avoid sudo/root user for rpi-backlight run the command:
-```
-echo 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rulesecho 'SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness /sys/class/backlight/%k/bl_power"' | sudo tee -a /etc/udev/rules.d/backlight-permissions.rules
-```
-
-Install Peppy Player by running the following command from folder **/home/pi**:
-```
-git clone https://github.com/project-owner/Peppy.git
-```
-To start Peppy Player during boot add the following lines to **/etc/rc.local** before **exit 0**:
-```
-su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
-```
-
 ### Equalizer Configuration
 If you are not going to use Equalizer then it can be disabled in file **/home/pi/Peppy/config.txt**:
 ```
