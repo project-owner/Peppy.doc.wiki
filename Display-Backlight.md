@@ -15,7 +15,7 @@ sleep.now.display.power.off = True
 * **use.display.backlight** - True - enable the backlight control functionality, False (default) - disable backlight functionality.
 * **screen.brightness** - set the brightness for all screens, default - 100%.
 * **screensaver.brightness** - set the brightness for all screensavers, default - 50%.
-* **screensaver.display.power.off** - switch the display off when screensaver starts, default - True
+* **screensaver.display.power.off** - switch the display off when screensaver starts, default - False
 * **sleep.now.display.power.off** - switch the display off when Sleep Now functionality was activated (Timer screen), default - True
 
 The same properties can be modified using the Configuration Web UI:
