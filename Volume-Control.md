@@ -6,7 +6,7 @@ amixer.scale = linear
 amixer.control = Headphone
 ```
 
-* **type** - volume vontrol type
+* **type** - volume vontrol type: amixer(default)/player/hardware.
 * **amixer.scale** - either liner (default) or logarithmic volume scale. This property is valid only for **amixer** type.
 * **amixer.control** - the name of the **amixer** control: Headphone (default), PCM etc. The property is valid only for **amixer** type.
 
