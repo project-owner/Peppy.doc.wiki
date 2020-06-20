@@ -46,7 +46,7 @@ server.start.command = {"audio-device": "alsa/hw", "video": false}
 client.name = mpvclient
 server.stop.command = None
 ```
-####mpv.windows
+#### mpv.windows
 ```
 server.start.command = {"audio-device": "auto", "video": false}
 client.name = mpvclient
