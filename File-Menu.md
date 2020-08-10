@@ -1,11 +1,7 @@
 It's possible to adjust the file menu appearance and behavior by adjusting different properties in the **file.browser** section of the **config/txt** file:
 ```
 [file.browser]
-audio.file.extensions = aac,ac3,aiff,ape,flac,m4a,mp3,mp4,ogg,opus,wav,wma,wv
-playlist.file.extensions = m3u,cue
-folder.images = folder.jpg,folder.png,cover.jpg,cover.png,front.jpg,front.png
-cover.art.folders = covers,artwork,scans,art
-show.embedded.images = mp3,flac,mp4,m4a
+...
 hide.folder.name = False
 image.area = 18
 image.size = 90
@@ -20,13 +16,19 @@ wrap.lines = False
 horizontal.layout = True
 font.height = 38
 ```
+The same properties can be chaged using the Web Configuration UI:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb-web.png|alt=web]]
+</p>
+
 The following images show the meaning of the dimension properties.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb-icon-size.png|alt=icon]]
 </p>
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb-size.png|alt=icon]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb-size.png|alt=image]]
 </p>
 
 The rest properties will be explained in the following sections.
