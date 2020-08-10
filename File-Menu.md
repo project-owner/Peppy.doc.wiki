@@ -16,7 +16,7 @@ wrap.lines = False
 horizontal.layout = True
 font.height = 38
 ```
-The same properties can be chaged using the Web Configuration UI:
+The same properties can be changed using the Web Configuration UI:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/fb-web.png|alt=web]]
