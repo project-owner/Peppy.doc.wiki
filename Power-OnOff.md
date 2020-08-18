@@ -1,4 +1,9 @@
-The player supports the Software and Hardware shutdown. The additional hardware can be used for the Power Management System (PMS). It can gracefully switch On/Off the +5V Power Supply connected to the Raspberry Pi board. 
+Using the approach described on this page you can gracefully shutdown the Power Supply connected to the Raspberry Pi. It can be done in several ways:
+1. By clicking two times on the Shutdown button in the Player UI (e.g. using a touchscreen)
+2. By clicking two times on the Shutdown button in the Player Web UI (e.g. using Web UI in a cell phone connected to your home network)
+3. By pressing twice the hardware push-button connected through the **Power Management System** to the Raspberry Pi board.
+
+The player supports the Software and Hardware shutdown. The additional hardware can be used for the PMS. It can gracefully switch On/Off the +5V Power Supply connected to the Raspberry Pi board. In addition to that a PMS can provide Power On functionality as well.
 
 In order to enable the Power Off functionality through the PMS the following line should be added to the **/boot/config.txt** file:
 ```
