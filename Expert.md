@@ -161,7 +161,7 @@ sudo systemctl disable raspotify
 Install all required libraries which Peppy Player depends on:
 ```
 sudo apt-get install eject
-pip3 install tornado==4.5.3
+pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
 sudo apt-get install bluealsa
