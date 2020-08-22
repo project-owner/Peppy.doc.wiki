@@ -48,4 +48,4 @@ The same pin assignment can be done through the Config Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/buttons-2.png|alt=buttons-2]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Power-OnOff)
