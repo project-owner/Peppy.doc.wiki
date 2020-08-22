@@ -20,4 +20,4 @@ A microphone should be added to your system in order to use Voice Assistant whic
 
 Like a mouse and keyboard a microphone is also standard input device and doesn't need any additional configuration.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Buttons) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Cabling)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Poer-OnOff) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Cabling)
