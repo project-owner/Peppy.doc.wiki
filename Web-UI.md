@@ -2,9 +2,9 @@ Peppy player leverages Tornado web server for the Web UI functionality. The Web 
 
 ### Installation
 
-The latest version of the Tornado web server has the changes which are not supported in Peppy player yet. Therefore the specific server version should be installed. Run the following command to install Tornado web server version 4.5.3 (the version which was tested with Peppy player):
+Run the following command to install Tornado web server:
 ```
-pip install tornado==4.5.3
+pip install tornado
 ```
 
 ### Configuration
