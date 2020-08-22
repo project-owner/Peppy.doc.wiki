@@ -4,7 +4,7 @@ If there are multiple CD/DVD drives installed then after selecting **CD Player**
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/cd-2.png|alt=cd-2]]
 </p>
 
-**CD Browser** menu will be displayed after selecting the particular CD drive from the **CD Drives** menu. If there is only one CD drive installed then **CD Browser** menu will be displayed right after selecting **CD Player** mode in the Home menu. To display the list of CD tracks Peppy Player connects to the **freedb** web site and retrieves the list of tracks by CD "fingerprint" calculated from various CD parameters. Select the track from menu to start CD playback.
+**CD Browser** menu will be displayed after selecting the particular CD drive from the **CD Drives** menu. If there is only one CD drive installed then **CD Browser** menu will be displayed right after selecting **CD Player** mode in the Home menu. To display the list of CD tracks Peppy Player connects to the **gnudb.org** web site and retrieves the list of tracks by CD "fingerprint" calculated from various CD parameters. Select the track from menu to start CD playback.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/cd-3.png|alt=cd-3]]
