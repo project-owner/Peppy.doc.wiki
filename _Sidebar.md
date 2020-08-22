@@ -13,6 +13,7 @@
     * [Infrared Sensor](https://github.com/project-owner/Peppy.doc/wiki/Infrared-Sensor)
     * [Rotary Encoders](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders)
     * [Buttons](https://github.com/project-owner/Peppy.doc/wiki/Buttons)
+    * [Power On/Off](https://github.com/project-owner/Peppy.doc/wiki/Power-OnOff)
     * [Other Control Devices](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
     * [Cabling](https://github.com/project-owner/Peppy.doc/wiki/Cabling)
     * [Networking](https://github.com/project-owner/Peppy.doc/wiki/Networking)
