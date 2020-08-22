@@ -73,17 +73,24 @@ show.mouse.events = False
 This section defines the properties for the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) and [**File Player**](https://github.com/project-owner/Peppy.doc/wiki/File-Player). Here are the default properties:
 ```
 [file.browser]
-audio.file.extensions = mp3,wav,wv,flac,ape
+audio.file.extensions = aac,ac3,aiff,ape,flac,m4a,mp3,mp4,ogg,opus,wav,wma,wv
 playlist.file.extensions = m3u,cue
 folder.images = folder.jpg,folder.png,cover.jpg,cover.png,front.jpg,front.png
 cover.art.folders = covers,artwork,scans,art
-auto.play.next.track = True
-cyclic.playback = True
+show.embedded.images = mp3,flac,mp4,m4a
 hide.folder.name = False
-folder.image.scale.ratio = 0.8
-rows = 3
-columns = 3
-alignment = center
+image.area = 18
+image.size = 90
+image.size.without.label = 96
+icon.size = 60
+padding = 2
+rows = 5
+columns = 2
+alignment = left
+sort.by.type = False
+wrap.lines = False
+horizontal.layout = True
+font.height = 38
 ```
 * **audio.file.extensions** - only files with extensions listed in this property will be displayed in the [**File Browser**](https://github.com/project-owner/Peppy.doc/wiki/File-Browser).
 * **playlist.file.extensions** - defines file extensions for supported playlists
@@ -96,6 +103,10 @@ alignment = center
 * **rows** - the number of rows in the file menu.
 * **columns** - the number of columns in the file menu.
 * **alignment** - image alignment in the button. Possible values: center, left, right
+* **sort.by.type** - **True** - sort files in file menu by type (folder, playlist, file), **False** - sort alphabetically
+* **wrap.lines** - **True** - wrap lines, **False** - don't wrap lines
+* **horizontal.layout** - **True** - use horizontal layout in the File Menu, **False** - use vertical layout
+* **font.height** - menu item label font height
 
 #### web.server
 The only property necessary to configure web server is the port number. The host IP address will be detected by the Peppy player automatically.
@@ -274,6 +285,7 @@ button.play.pause =
 button.next =
 button.previous =
 button.home =
+button.poweroff =
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/players.txt)
