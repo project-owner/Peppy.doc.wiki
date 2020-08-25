@@ -38,6 +38,7 @@ The following image explains the Power On/Off sequences using PMS.
 7. When OS finishes the poweroff procedure it will bring the HIGH level on pin GPIO#4 to the LOW level.
 8. PMS will switch the deactivate the relay which will disconnect the Power Supply +5V from the Raspberry Pi board. 
 
+### Power Management System
 Alexander Amend (Germany) developed the PMS board which provides Power On/Off functionality:
 
 <p align="center">
