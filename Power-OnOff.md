@@ -32,7 +32,7 @@ The following image explains the Power On/Off sequences using PMS.
 3. Upon the single button push the PMS activates the relay which connects +5V from the Power Supply to the Raspberry Pi board.
 
 ### Power Off
-2,4. To initiate the power off procedure either the player software Shutdown button should be clicked twice (4) or the hardware push-button should be pressed two times (2).
+2. To initiate the power off procedure either the player software Shutdown button should be clicked twice (4) or the hardware push-button should be pressed two times (2).
 5. Upon double button push the PMS should cause the LOW signal on the pin GPIO#24 configured earlier.
 6. When the Peppy player receives either two clicks or two pushes it save the current settings and runs the command **sudo poweroff**.
 7. When OS finishes the poweroff procedure it will bring the HIGH level on pin GPIO#4 to the LOW level.
