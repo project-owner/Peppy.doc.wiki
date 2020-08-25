@@ -28,7 +28,7 @@ The following image explains the Power On/Off sequences using PMS.
 
 ### Power On
 1. The gpio-poweroff should be enabled and configured in the **/boot/config.txt** file
-2. The hardware oush-button should be pused once.
+2. The hardware push-button should be pushed once.
 3. Upon the single button push the PMS activates the relay which connects +5V from the Power Supply to the Raspberry Pi board.
 
 ### Power Off
