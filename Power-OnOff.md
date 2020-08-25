@@ -18,7 +18,7 @@ use.buttons = True
 ...
 button.poweroff = 24
 ```
-This will cause the Peppy Player to listen for the signal change (+3.3V -> 0V) on the pin GPIO#24. When the signal will be change two times the player will save the current changes and run the command **sudo poweroff**.
+This will cause the Peppy Player to listen for the signal change (+3.3V -> 0V) on the pin GPIO#24. When the signal will be changed two times the player will save the current changes and run the command **sudo poweroff**.
 
 The following image explains the Power On/Off sequences using PMS.
 
