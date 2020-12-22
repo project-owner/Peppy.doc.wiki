@@ -1,6 +1,6 @@
 ### Prepare Flash Card
 
-The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download Raspbian Lite OS from **[here](https://www.raspberrypi.org/downloads/raspbian/)**
+The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download Raspbian Lite OS from **[here](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit)**
 
 Unzip the file to get the image file.
 
