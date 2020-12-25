@@ -5,7 +5,15 @@ sudo raspi-config
 then follow the screens (select your own country in the last screen):
 
 <p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/wifi.jpg|alt=wi-fi]]
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/wifi-1.jpg|alt=wi-fi-1]]
+</p>
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/wifi-2.jpg|alt=wi-fi-2]]
+</p>
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/wifi-3.jpg|alt=wi-fi-3]]
 </p>
 
 The selected country will be added to the configuration file /etc/wpa_supplicant/wpa_supplicant.conf, for example:
