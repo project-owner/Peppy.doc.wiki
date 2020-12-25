@@ -15,6 +15,6 @@ clock.size = 30
 * **update.period** - defines in seconds time interval for clock position updates.
 * **military.time.format** - this property can be used to specify military time format (e.g. 23:00).
 * **animated** - this property defines if clock should be static or animated.
-* **clock.size** - this property defines the clock width as a percentage to the screen width.
+* **clock.size** - this property defines the clock width as a percentage of the screen width.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screensavers) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Logo)
