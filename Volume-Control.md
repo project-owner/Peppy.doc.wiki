@@ -1,3 +1,9 @@
+If you use a Bluetooth speaker, set the following property in the configuration file **/home/pi/Peppy/config.txt**:
+```
+bluetooth = True
+```
+That will enable the Bluetooth menu in the Network UI. Also it will allow to automatically connect to a Bluetooth device.
+
 There are three properties in the configuration file **/home/pi/Peppy/config.txt** which can be used to configure the Volume Control in Peppy Player.
 ```
 [volume.control]
