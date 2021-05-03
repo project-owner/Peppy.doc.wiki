@@ -1,0 +1,7 @@
+The Log File can be observed in the Web UI (System/Log File). To see the latest messages click the **Refresh** button.
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/log.png|alt=log]]
+</p>
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
