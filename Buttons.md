@@ -48,4 +48,9 @@ The same pin assignment can be done through the Config Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/buttons-2.png|alt=buttons-2]]
 </p>
 
+The buttons type can be:
+
+- **GPIO** - the GPIO UI section will be in use
+- **I2C** - the I2C UI section will be in use
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Power-OnOff)
