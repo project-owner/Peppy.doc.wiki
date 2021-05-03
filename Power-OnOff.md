@@ -52,4 +52,4 @@ Here is the proof of concept implementation of the above mentioned design from A
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/hardware/pms-3.jpg|alt=pms-3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Buttons) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/I2C) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Other-Control-Devices)
