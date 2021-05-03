@@ -6,4 +6,4 @@ The player configuration files can be reset to the default state using the Defau
 
 After clicking the **Set Default** button there is no need to click the general **Save** button.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Timezone) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Log-File)
