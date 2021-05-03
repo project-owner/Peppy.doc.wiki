@@ -19,17 +19,11 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 2. **3 minutes**.
 3. **Off**.
 
-The delay can be changed either using Web UI
+The delay can be changed using the Web UI:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/screensaver-delay.png|alt=screensaver-delay]]
 </p>
-
-or using the configuration file (/home/pi/Peppy/config.txt) directly:
-```
-[screensaver.delay]
-delay = delay.1
-```
 
 Each screensaver can be enabled/disabled in the configuration file [**config.txt**](https://github.com/project-owner/Peppy.doc/wiki/config.txt) in section [**screensaver.menu**](https://github.com/project-owner/Peppy.doc/wiki/config.txt#screensavermenu). When disabled the screensaver will not show up in the menu.
 
