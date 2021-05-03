@@ -89,6 +89,7 @@
     * [Player](https://github.com/project-owner/Peppy.doc/wiki/Player)
     * [Configuration](https://github.com/project-owner/Peppy.doc/wiki/Configuration)
     * [Playlist Editor](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor)
+    * [Disk Mount](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount)
 * [Screensavers](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
     * [Clock](https://github.com/project-owner/Peppy.doc/wiki/Clock)
     * [Logo](https://github.com/project-owner/Peppy.doc/wiki/Logo)
