@@ -1,20 +1,7 @@
-The Station Screen has two modes:
-
-1. **Station Mode**. In this mode current station logo displayed in the center of the screen.
-2. **Page Mode**. In this mode the Station menu displayed on screen.
-
-### Station Mode
-Peppy player will display this screen upon startup.
+Here is the Radio player UI.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/stations.png|alt=stations]]
-</p>
-
-### Page Mode
-Player switches to the Page Mode after clicking on the current station logo. In this mode Station menu will be displayed and the selection frame will be displayed on top of the current station. Another difference between Station Mode and Page Mode is navigation buttons. 
-
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/page.png|alt=page]]
 </p>
 
 ### Navigation
