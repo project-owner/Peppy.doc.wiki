@@ -10,11 +10,13 @@ There are three properties in the configuration file **/home/pi/Peppy/config.txt
 type = amixer
 amixer.scale = linear
 amixer.control = Headphone
+initial.volume.level = 
 ```
 
 * **type** - volume vontrol type: amixer(default)/player/hardware.
 * **amixer.scale** - either liner (default) or logarithmic volume scale. This property is valid only for **amixer** type.
 * **amixer.control** - the name of the **amixer** control: Headphone (default), PCM etc. The property is valid only for **amixer** type.
+* **initial.volume.level** - if specified will define the initial volume level during player startup.
 
 The same properties can be modified using the Configuration Web UI:
 
