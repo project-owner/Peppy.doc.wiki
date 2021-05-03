@@ -53,4 +53,4 @@ The buttons type can be:
 - **GPIO** - the GPIO UI section will be in use
 - **I2C** - the I2C UI section will be in use
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Power-OnOff)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Rotary-Encoders) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/I2C)
