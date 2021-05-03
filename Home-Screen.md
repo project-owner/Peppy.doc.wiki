@@ -53,14 +53,14 @@ The navigation menu is completely configurable. All items can be shown/hidden by
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
-| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | ![](/project-owner/Peppy.doc/blob/master/images/software/back-button.png) | Esc      | back, go back | Go back to the previous screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/screensaver-icon.png) | Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/setup-button.png) | S      | screensaver, saver | Open Screensaver Settings screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      | language, go language, change language | Open Language screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/equalizer-icon.png) | Equalizer | ![](/project-owner/Peppy.doc/blob/master/images/software/search-button.png) | R      | equalizer | Open Equalizer screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/alarm-icon.png) | Timer | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) | A      | timer | Open Timer screen |
-| <img src="/project-owner/Peppy.doc/blob/master/images/software/network-icon.png" width="26" height="26"/> | Network | ![](/project-owner/Peppy.doc/blob/master/images/software/subtitle-button.png) | N      | network | Open Network screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player, go player | Open current player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | about, go about | Open About screen with application info |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | | | back, go back | Go back to the previous screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/screensaver-icon.png) | Screensaver |  |  | screensaver, saver | Open Screensaver Settings screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/language-icon.png) | Language | | | language, go language, change language | Open Language screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/equalizer-icon.png) | Equalizer | | | equalizer | Open Equalizer screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/alarm-icon.png) | Timer |  |  | timer | Open Timer screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/network-icon.png" width="26" height="26"/> | Network |  |   | network | Open Network screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | |   | player, go player | Open current player screen |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/about-icon.png) | About |  |   | about, go about | Open About screen with application info |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/radio-icon.png) | Radio |  |  | radio, go radio | Open Radio screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audio-files-icon.png) | Audio Files |  |  | files, go files, audio files | Open File playback screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/audiobooks-icon.png) | Audiobooks |  |  | audiobooks, books, go books | Open Audiobook player screen |
