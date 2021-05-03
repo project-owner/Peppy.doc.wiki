@@ -17,6 +17,6 @@ If the property **check.for.updates** (set to **False** by default) will be set 
 
 | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:------------------------:|:--------:|:-------------:|:------------|
-| Back | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter | ok, select | Go back to the Home  screen |
+| Back | | | ok, select | Go back to the Home  screen |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Home-Screen)
