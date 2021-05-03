@@ -20,7 +20,7 @@ That can be also done using the Configuration Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/font-editor-2.png|alt=font-editor-2]]
 </p>
 
-Users also can add their own TTF font by placing it in the folder **/home/pi/Peppy/font**. After player restart all new fonts will be available for selection.
+Users also can add their own TTF font by placing it in the folder **/home/pi/Peppy/font**. After restarting the player all new fonts will be available for selection from the combo-box.
 
 The following table shows how the text labels look like using different font types.
 
