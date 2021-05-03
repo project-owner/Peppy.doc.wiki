@@ -30,4 +30,4 @@ The Text Mode is useful when there is the need to edit the playlist as a plain t
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/ple-2.png|alt=ple-2]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount)
