@@ -1,4 +1,4 @@
-The Screensaver screen has two menus to change such screensaver settings as Screensaver Type and Screensaver delay. 
+The Screensaver screen allows to change the Screensaver Type.
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/screensaver.png|alt=screensaver]]
 </p>
@@ -19,6 +19,18 @@ The Screensaver delay is the time of inactivity (no user actions) after which sc
 2. **3 minutes**.
 3. **Off**.
 
+The delay can be changed either using Web UI
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/screensaver-delay.png|alt=screensaver-delay]]
+</p>
+
+or using the configuration file (/home/pi/Peppy/config.txt) directly:
+```
+[screensaver.delay]
+delay = delay.1
+```
+
 Each screensaver can be enabled/disabled in the configuration file [**config.txt**](https://github.com/project-owner/Peppy.doc/wiki/config.txt) in section [**screensaver.menu**](https://github.com/project-owner/Peppy.doc/wiki/config.txt#screensavermenu). When disabled the screensaver will not show up in the menu.
 
 **WARNING** The following screensavers are not available in Web UI: VU Meter, Spectrum Analyzer and Random.
@@ -28,8 +40,8 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
 |:---------|:---------|:------------------------:|:--------:|:--------------|:------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
-| <img src="/project-owner/Peppy.doc/blob/master/images/software/start-screensaver-icon.png" width="26" height="26"/> | Start Screensaver | ![](/project-owner/Peppy.doc/blob/master/images/software/options-button.png) | M      |  | Start Screensaver Immediately |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | ![](/project-owner/Peppy.doc/blob/master/images/software/play-button.png) | Space      | player | Open current player screen |
+| <img src="/project-owner/Peppy.doc/blob/master/images/software/start-screensaver-icon.png" width="26" height="26"/> | Start Screensaver | |       |  | Start Screensaver Immediately |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | | | player | Open current player screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/clock-icon.png) | Clock |  |  | clock | Switch to Clock screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/logo-icon.png) | Logo |  |  | logo | Switch to Logo screensaver |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/slideshow-icon.png) | Slideshow |  |  | slide show | Switch to Slideshow screensaver |
