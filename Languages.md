@@ -23,9 +23,8 @@ The process of adding new language involves the following steps:
 3. Add **flag.png** image which will serve as the label for the language.
 4. Prepare file **labels.properties**. This file consists of all UI labels.
 5. Prepare file **voice-commands.properties** which keeps all voice commands for voice assistant.
-6. Create file **weather-config.txt**. This file has configuration parameters for the Weather screensaver.
-7. Provide TTF font file for your language if the default font **FiraSans.ttf** doesn't support your language.
-8. Create web radio playlists.
+6. Provide TTF font file for your language if the default font **FiraSans.ttf** doesn't support your language.
+7. Create web radio playlists.
 
 Let's consider the process of adding new language using Japanese as the example.
 
@@ -95,9 +94,6 @@ After translating labels in file **labels.properties** (and completing the rest 
 
 ### Prepare file voice-commands.properties
 This file contains voice commands. If you are not planning to use voice assistant there is no need to translate commands in this file. Just copy one of the existing files and keep it as is.
-
-### Create file weather-config.txt
-This file keeps the parameters and labels for the [Weather screensaver](https://github.com/project-owner/Peppy.doc/wiki/Weather).
 
 ### Provide TTF font file for your language
 The default font **FiraSans.ttf** has Latin and Cyrillic alphabets. Therefore it can support all four default languages. It doesn't support Japanese characters. There are many web sites in the Internet which provide free fonts for any language. I found free font **osaka.unicode.ttf** which supports Japanese characters. It should be placed in the language folder. Only fonts in **TTF** format are supported.
