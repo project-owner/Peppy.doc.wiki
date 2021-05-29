@@ -168,13 +168,13 @@ pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
 pip3 install pynanosvg
-pip3 install oauth2
 pip3 install feedparser
 pip3 install mutagen
 pip3 install pexpect
 pip3 install Pillow
 pip3 install rpi-backlight
 pip3 install pyudev
+pip3 install pyowm
 ```
 To avoid sudo/root user for rpi-backlight run the command:
 ```
