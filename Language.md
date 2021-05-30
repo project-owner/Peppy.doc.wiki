@@ -1,4 +1,4 @@
-The Language screen provides menu for switching to the new language. By default Peppy player supports six languages and has radio station playlists for each language/country.
+The Language screen provides menu for switching to the new language. By default Peppy player supports seven languages and has radio station playlists for each language/country.
 
 1. **English/USA**
 2. **German**
@@ -6,6 +6,7 @@ The Language screen provides menu for switching to the new language. By default 
 4. **Italian**
 5. **Spanish**
 6. **Russian**
+7. **Dutch**
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/language.png|alt=language]]
@@ -22,6 +23,7 @@ French = True
 Italian = True
 Spanish = True
 Russian = True
+Dutch = True
 ```
 
 <p align="center">
@@ -42,6 +44,7 @@ There is just one font in the player which is used to display text - [FiraSans.t
 | ![](/project-owner/Peppy.doc/blob/master/images/software/it-icon.png) | Italian | | | italian | Switch to Italian language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/sp-icon.png) | Spanish | | | spanish | Switch to Spanish language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/ru-icon.png) | Russian | | | russian | Switch to Russian language |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/nl-icon.png) | Dutch| | | dutch | Switch to Dutch language |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Timer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Network)
