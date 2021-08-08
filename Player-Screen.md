@@ -35,4 +35,4 @@ The table below shows how player screen looks like with different album art imag
 | Center (default) | ![](/project-owner/Peppy.doc/blob/master/images/software/layout-2.png) |
 | Right | ![](/project-owner/Peppy.doc/blob/master/images/software/layout-3.png) |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Fonts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Fonts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Image-Viewer)
