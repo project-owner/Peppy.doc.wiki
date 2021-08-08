@@ -32,4 +32,4 @@ The image can be zoomed in/out, moved around the screen and rotated using the bu
 | ![](/project-owner/Peppy.doc/blob/master/images/software/down-icon.png) | Move Down | Move image down |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/rotate-icon.png) | Rotate | Rotate image clockwise by 90 degrees |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Player-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Player-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Switch)
