@@ -12,6 +12,36 @@ If audio file in MP3 or FLAC format has an embedded image then that image will b
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/file-image.png|alt=file-image]]
 </p>
 
+### File Types
+
+The file browser will display only items of four types:
+| Icon     | Type | Description |
+|:---------|:----------|:------------|
+| ![](/project-owner/Peppy.doc/blob/master/images/software/file-icon.png) | Audio File | Files with extensions aac, ac3, aiff, ape, flac, m4a, mp3, mp4, ogg, opus, wav, wma, wv |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/playlist-icon.png) | Playlist | Files with extensions m3u and cue  |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/image-icon.png) | Image File | Files with extensions jpg, png, gif, tga, tif  |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/file-icon.png) | Folder | Folder which contains any files. It can be empty.  |
+
+### Performance
+
+To improve the performance of the File Browser the functionality which is reading and processing images is disabled by default. That includes the functionality which reads and shows the folder image (e.g. folder.jpg), reads and shows the images embedded into the audio files and functionality which reads and shows the icons for the image files (e.g. jpg, png). The following properties control this functionality:
+```
+[file.browser]
+...
+enable.folder.images = False
+enable.embedded.images = False
+enable.image.file.icon = False
+
+```
+
+| Property     | False (default) | True |
+|:---------|:----------|:------------|
+| enable.embedded.images | ![](/project-owner/Peppy.doc/blob/master/images/software/images-track-default.png) | ![](/project-owner/Peppy.doc/blob/master/images/software/images-track-image-enabled.png) |
+| enable.folder.images | ![](/project-owner/Peppy.doc/blob/master/images/software/images-default.png) | ![](/project-owner/Peppy.doc/blob/master/images/software/images-folder-images-enabled.png) |
+| enable.image.file.icon | ![](/project-owner/Peppy.doc/blob/master/images/software/images-image-default.png) | ![](/project-owner/Peppy.doc/blob/master/images/software/images-image-enabled.png) |
+
+Each enabled functionality will slow down the File Browser as it will need to read potentially large images and scale them down to the icon size. That will increase time required to show the folder content especially when folder contains many files.
+
 ### Navigation
 
 | Icon     | Name     | Remote Control (WD TV)   | Keyboard | Voice Command | Description |
