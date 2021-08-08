@@ -81,6 +81,7 @@
     * [Fonts](https://github.com/project-owner/Peppy.doc/wiki/Fonts)
     * [Player Screen](https://github.com/project-owner/Peppy.doc/wiki/Player-Screen)
     * [Image Viewer](https://github.com/project-owner/Peppy.doc/wiki/Image-Viewer)
+    * [Switch](https://github.com/project-owner/Peppy.doc/wiki/Switch)
 * [Collection](https://github.com/project-owner/Peppy.doc/wiki/Collection)
     * [Creation](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation)
     * [Configuration](https://github.com/project-owner/Peppy.doc/wiki/Collection-Configuration)
