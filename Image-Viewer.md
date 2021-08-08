@@ -24,7 +24,7 @@ The image can be zoomed in/out, moved around the screen and rotated using the bu
 |:---------|:---------|:-------------|
 | ![](/project-owner/Peppy.doc/blob/master/images/software/back-icon.png) | Back | Go back to the File Browser screen |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/fit-icon.png) | Fit | Fit image to the screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/zoom-in-icon.png) | Zoom In | Enlarge image size |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/zoom-in-icon.png) | Zoom In | Enlarge image |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/zoom-out-icon.png) | Zoom Out | Reduce image size |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/left-image-icon.png) | Move Left | Move image to the left |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/right-image-icon.png) | Move Right | Move image to the right |
