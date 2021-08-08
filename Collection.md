@@ -11,4 +11,4 @@ After completing these two steps the files from the Collection can be searched a
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-1.png|alt=collection-1]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Player-Screen) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Image-Viewer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Collection-Creation)
