@@ -166,4 +166,4 @@ If the language which you are adding is not in this list then Audiobooks menu op
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/j-4.png|alt=j-4]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/current.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Startup-&--Shutdown-Scripts)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/current.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Scripts)
