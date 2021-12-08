@@ -1,6 +1,6 @@
 Different devices connected to the player over the I2C bus can be switched on/off from the **Switch** screen. During player shutdown all configured devices will be switched off. During player startup all configured devices will be switched on. It's also possible to switch devices on/off when the player is running.
 
-By default the player provides this functionality for the hard drives power supplies. All devices should be configured in the file **/home/pi/Peppy/switch/didks.txt**:
+By default the player provides this functionality for the hard drives power supplies. All devices should be configured in the file **/home/pi/Peppy/switch/disks.txt**:
 ```
 [disk.1]
 name = Rock
