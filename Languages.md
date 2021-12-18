@@ -1,4 +1,4 @@
-To simplify the process of adding new languages all language specific files were grouped together and placed in one folder. There are eight default languages supplied with Peppy Player:
+To simplify the process of adding new languages all language specific files were grouped together and placed in one folder. Here are the default languages supplied with Peppy Player:
 1. **English/USA**
 2. **German**
 3. **French**
@@ -7,6 +7,7 @@ To simplify the process of adding new languages all language specific files were
 6. **Spanish**
 7. **Dutch**
 8. **Czech**
+9. **Polish**
 
 The following image shows the languages folder structure:
 <p align="left">
