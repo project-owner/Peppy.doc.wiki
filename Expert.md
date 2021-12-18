@@ -2,6 +2,8 @@
 
 The recommended Micro SD flash card size is 8GB. Smaller cards can be used as well. Minimum size is 4GB. Windows machine can be used to prepare flash card. Download Raspbian Lite OS from **[here](https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit)**
 
+**WARNING** The latest Raspberry Pi OS (Bullseye) includes Python 3.9 which has some issues with **pynanosvg** library. In order to avoid this issue the previos OS can be used: https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy 
+
 Unzip the file to get the image file.
 
 Using Win32 Disk Imager write image to SD card. If any issue was faced then run program as administrator.
