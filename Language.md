@@ -1,4 +1,4 @@
-The Language screen provides menu for switching to the new language. By default Peppy player supports eight languages and has radio station playlists for each language/country.
+The Language screen provides menu for switching to the new language. By default Peppy player supports the following languages and has radio station playlists for each language/country:
 
 1. **English/USA**
 2. **German**
@@ -8,6 +8,7 @@ The Language screen provides menu for switching to the new language. By default 
 6. **Russian**
 7. **Dutch**
 8. **Czech**
+9. **Polish**
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/language.png|alt=language]]
@@ -15,7 +16,7 @@ The Language screen provides menu for switching to the new language. By default 
 
 After switching to new language all UI labels will be displayed using that new language and playlists for new language will be loaded. All labels are placed in the single resource bundle file in UTF-8 format (labels.properties). The Peppy player doesn't check the current locale. It will save current language to the configuration file. When it starts next time the language from the configuration file will define which resource bundle to load.
 
-Each language can be switched on/off either directly in the configuration file **config.txt** or using Configuration Web UI.
+Each language can be switched on/off either directly in the configuration file **lamguages.txt** or using Configuration Web UI.
 ```
 [languages.menu]
 English-USA = True
@@ -26,6 +27,7 @@ Spanish = True
 Russian = True
 Dutch = True
 Czech = True
+Polish = True
 ```
 
 <p align="center">
@@ -48,6 +50,7 @@ There is just one font in the player which is used to display text - [FiraSans.t
 | ![](/project-owner/Peppy.doc/blob/master/images/software/ru-icon.png) | Russian | | | russian | Switch to Russian language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/nl-icon.png) | Dutch| | | dutch | Switch to Dutch language |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/cz-icon.png) | Czech| | | czeck| Switch to Czech language |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/pl-icon.png) | Polish| | | polish| Switch to Polish language |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Timer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Network)
