@@ -16,7 +16,7 @@ The Language screen provides menu for switching to the new language. By default 
 
 After switching to new language all UI labels will be displayed using that new language and playlists for new language will be loaded. All labels are placed in the single resource bundle file in UTF-8 format (labels.properties). The Peppy player doesn't check the current locale. It will save current language to the configuration file. When it starts next time the language from the configuration file will define which resource bundle to load.
 
-Each language can be switched on/off either directly in the configuration file **lamguages.txt** or using Configuration Web UI.
+Each language can be switched on/off either directly in the configuration file **languages.txt** or using Configuration Web UI.
 ```
 [languages.menu]
 English-USA = True
