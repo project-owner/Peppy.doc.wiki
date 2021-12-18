@@ -15,9 +15,11 @@ Slideshow screensaver has the following configuration parameters in file **scree
 update.period = 6
 slides.folder = 
 random = True
+use.cache = True
 ```
 * **update.period** - defines in seconds time interval for image updates.
 * **slides.folder** - if specified defines the folder from which screensaver will load images. If not specified then screensaver will load images from folder ```/home/pi/Peppy/screensaver/slideshow/slides```
 * **random** - defines the order in which images will be displayed. **True** - images will be displayed in random order. **False** - images will be displayed in alphabetical order.
+* **use.cache** - **True** - cache images in memory, **False** - don't cache images in memory. The default value **True** is recommended for small number of images. The value **False** is recommended either for large number of images or for large resolution images. In the latter case the images will be always loaded from disk without caching in memory.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Logo) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/VU-Meter)
