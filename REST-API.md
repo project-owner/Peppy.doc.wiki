@@ -2,8 +2,12 @@ The REST API enables creation of the alternative GUIs (rich and web) for the Pep
 
 ## Resources
 
-| Resource | HTTP Method | Path | Response | Example | Description |
-|:---------|:------------|:-----|:---------|:--------|:------------|
-| Icon     | GET         | /icon | SVG or PNG icon | http://localhost:8000/icon/home.svg | Get the icon stored in folder **icons** |
-| Flag     | GET         | /flag | PNG image | http://localhost:8000/flag/Czech/flag.png | Get the flag image |
-| Font     | GET         | /font | TTF font | http://localhost:8000/font/FiraSans.ttf | Get the font stored in folder **font** |
+| Resource | HTTP Method | Request| Response | Description |
+|:---------|:------------|:---------|:--------|:------------|
+| icon     | GET         | http://localhost:8000/icon/home.svg | SVG or PNG | GUI icon |
+| flag     | GET         | http://localhost:8000/flag/Czech/flag.png | PNG | Flag image |
+| backgrounds | GET      | http://localhost:8000/backgrounds/bgr-1.jpg | JPG | Background image |
+| font     | GET         | http://localhost:8000/font/FiraSans.ttf | TTF font | GUI font |
+| parameters | GET       | http://localhost:8000/parameters | JSON | Configuration parameters |
+| savers   | GET         | http://localhost:8000/savers | JSON | Screensavers configuration |
+| labels   | GET         | http://localhost:8000/labels?language=English-USA | JSON | Localized labels |
