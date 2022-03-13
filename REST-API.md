@@ -1,5 +1,15 @@
 The REST API enables creation of the alternative GUIs (rich and web) for the Peppy Player. That also enables the access to the player from a command line (e.g. using **curl**).
 
+### Player Information
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:---------|:--------|:------------|
+| about    | GET         | http://localhost:8000/api/about | JSON | Information about current release name and date |
+| newrelease | GET         | http://localhost:8000/api/newrelease | JSON | Information about release name and date in Github |
+| modes | GET         | http://localhost:8000/api/modes | JSON | List of enabled modes |
+| mode | GET         | http://localhost:8000/api/mode | JSON | Get current mode |
+| mode | PUT         | http://localhost:8000/api/mode <br> Request body: {"mode":"radio"} | | Set current mode |
+
 ### Resources
 
 | Resource | HTTP Method | Request Example | Response | Description |
@@ -14,20 +24,102 @@ The REST API enables creation of the alternative GUIs (rich and web) for the Pep
 | labels   | GET         | http://localhost:8000/labels?language=English-USA | JSON | Localized labels |
 | timezone | GET         | http://localhost:8000/timezone | Text | Current timezone |
 | log      | GET         | http://localhost:8000/log | Text | Log file |
+| languages | GET        | http://localhost:8000/api/languages | JSON | List of enabled languages |
+| language | GET        | http://localhost:8000/api/language | JSON | Get current language |
+| language | PUT        | http://localhost:8000/api/language <br> Request body: {"language.name":"German"} | | Set current language |
 
 ### Playlists
 
 | Resource | HTTP Method | Request Example | Response | Description |
 |:---------|:------------|:---------|:--------|:------------|
+| playlist | GET         | http://localhost:8000/api/playlist | JSON | Current Radio playlist |
 | podcasts | GET         | http://localhost:8000/podcasts | Text | Podcast playlist |
 | streams  | GET         | http://localhost:8000/streams | Text | Streams playlist |
 
-### Commands
+### Lifecycle Commands
 
 | Resource | HTTP Method | Request Example | Response | Description |
 |:---------|:------------|:---------|:--------|:------------|
 | ping     | GET         | http://localhost:8000/command/ping | "success" | Ping command |
-| reboot   | POST         | http://localhost:8000/command/reboot |  | Reboot command |
-| shutdown | POST         | http://localhost:8000/command/shutdown | | Shutdown command |
+| reboot   | POST         | http://localhost:8000/command/reboot |  | Reboot player |
+| shutdown | POST         | http://localhost:8000/command/shutdown | | Immediate shutdown |
+| shutdown | GET         | http://localhost:8000/api/shutdown | JSON | Get shutdown state |
+| shutdown | PUT         | http://localhost:8000/api/shutdown | | Activate shutdown |
+| shutdown | DELETE         | http://localhost:8000/api/shutdown | | Deactivate shutdown |
+
+### Screensavers
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| screensavers | GET         | http://localhost:8000/api/screensavers | JSON | List of available screensavers |
+| screensaver | GET         | http://localhost:8000/api/screensaver | JSON | Get current screensaver |
+| screensaver | PUT         | http://localhost:8000/api/screensaver <br> Request body: {"screensaver.name": "slideshow"} | | Set current screensaver |
+| screensaver | POST         | http://localhost:8000/api/screensaver/start | | Start screensaver |
+| screensaver | POST         | http://localhost:8000/api/screensaver/stop | | Stop screensaver |
+
+### Player
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| playpause | GET         | http://localhost:8000/api/playpause | JSON | Get play/pause state |
+| playpause | PUT         | http://localhost:8000/api/playpause | | Toggle Play/Pause state |
+| next | PUT         | http://localhost:8000/api/next | | Switch to the next station/track |
+| previous | PUT         | http://localhost:8000/api/previous | | Switch to the previous station/track |
+| title | GET         | http://localhost:8000/api/title | JSON | Get current track/station name |
+| image | GET         | http://localhost:8000/api/image | PNG | The current player image (cover art) |
+
+### Volume & Equalizer
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| volume | GET         | http://localhost:8000/api/volume | JSON | Get volume level |
+| volume | PUT         | http://localhost:8000/api/volume <br> Request body: {"volume":20} | | Set volume level |
+| mute | GET         | http://localhost:8000/api/mute | JSON | Get mute state |
+| mute | PUT         | http://localhost:8000/api/mute | | Toggle mute/unmute state |
+| equalizer | GET         | http://localhost:8000/api/equalizer | JSON | Get equalizer state |
+| equalizer | PUT         | http://localhost:8000/api/equalizer | | Set equalizer state |
+
+### Radio Player
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| radioplayer | GET         | http://localhost:8000/api/radioplayer  | JSON | Get the current state of the radio player |
+| radioplayer | PUT | http://localhost:8000/api/radioplayer  | | Set the new player state |
+| genres | GET         | http://localhost:8000/api/genres| JSON | Get genres |
+| genre | GET         | http://localhost:8000/api/genres| Text | Get the current genre |
+| genre | PUT | http://localhost:8000/api/genres <br> Request body: {"genre":"Rock"}| | Set the current genre |
+
+### File Player
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| fileplayer | GET         | http://localhost:8000/api/fileplayer | JSON | The name of the current folder and file |
+| fileplayer | PUT         | http://localhost:8000/api/fileplayer | | Set the new player state |
+| files | GET         | http://localhost:8000/api/files | JSON | The content of the current folder |
+| orders | GET         | http://localhost:8000/api/orders | JSON | List of playback order items |
+| order | GET         | http://localhost:8000/api/order | JSON | Get current playback order |
+| order | PUT         | http://localhost:8000/api/order <br> Request body: {"playback.order": "cyclic"} | | Set current playback order |
+| info | GET         | http://localhost:8000/api/info | JSON | Information about current track |
+| time | GET         | http://localhost:8000/api/time | JSON | Current track time and total track time |
+
+### Timer
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| timer | GET         | http://localhost:8000/api/timer | JSON | Get the current timer state |
+| timer | POST         | http://localhost:8000/api/timer | | Set the current timer state |
+| sleep | POST         | http://localhost:8000/api/sleep | | Sleep now |
+| wakeup | POST         | http://localhost:8000/api/wakeup | | Wake up |
+
+### Network
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| network | GET         | http://localhost:8000/api/network | JSON | Get current network information |
+| wifi | GET         | http://localhost:8000/api/wifi | JSON | Get the list of available Wi-Fi networks |
+| wifi | POST         | http://localhost:8000/api/wifi/connect | | Connect to Wi-Fi network |
+| wifi | POST         | http://localhost:8000/api/wifi/disconnect | | Disconnect from Wi-Fi network |
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Display-Backlight) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
 
 
