@@ -40,9 +40,10 @@ vu.meter = False
 album.art = True
 auto.play = True
 long.press.time.ms = 700
-poweroff = True
+desktop = True
 check.for.updates = False
 bluetooth = False
+samba = False
 ```
 In order to use web client the property **use.web** should be set to **True**
 
