@@ -67,6 +67,7 @@
     * [Podcasts Browser](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
     * [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay)
     * [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect)
+    * [Bluetooth Sink](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
     * [Timer](https://github.com/project-owner/Peppy.doc/wiki/Timer)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
