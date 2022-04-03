@@ -37,4 +37,4 @@ Here is example of the configuration for the folder located in the Windows machi
 The NAS can be unmounted by clicking on the **Unmount** button.
 To remove the NAS from the configuration click on the **Delete** button.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Timezone)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Share-Manager)
