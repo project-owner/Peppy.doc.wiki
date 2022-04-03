@@ -24,4 +24,4 @@ The same properties can be modified using the Configuration Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/backlight-editor.png|alt=backlight-editor]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Volume-Control) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Installation-Guide)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Volume-Control) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/REST-API)
