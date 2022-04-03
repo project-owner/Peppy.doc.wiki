@@ -259,8 +259,12 @@ sleep.now.display.power.off = True
 
 #### scripts
 ```
-startup.script.name =
-shutdown.script.name =
+script.player.start =
+script.player.stop =
+script.screensaver.start =
+script.screensaver.stop =
+script.timer.start =
+script.timer.stop =
 ```
 
 #### gpio
