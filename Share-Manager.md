@@ -1,5 +1,7 @@
 The **Share Manager** allows to share folders of the Pi file system with other computers in your home network. The player leverages the **Samba** framework for the sharing functionality. All parameters collected during the configuration process will be saved in the Samba configuration file **/etc/samba/smb.conf**. 
 
+To enable the file sharing functionality the configuration property **samba** should be set to **True** in the configuration file **/home/pi/Peppy/config.txt**. The same property can be changed in the Configuration Web UI (section **Usage**).
+
 To start sharing configuration go to the Web Configuration UI and select the menu item **System/Share Manager**.
 
 <p align="center">
