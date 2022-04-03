@@ -20,4 +20,4 @@ OPTIONS="--username USERNAME --password PASSWORD --device my-bluealsa-device"
 ```
 Here **my-bluealsa-device** is the device name specified in the ALSA configuration file **/etc/asound.conf** or **/home/pi/.asoundrc**. The example of the ALSA configuration file can be found [here](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Devices#configuration-for-bluetooth-and-equalizer).
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/AirPlay) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/AirPlay) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink)
