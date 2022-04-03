@@ -94,6 +94,7 @@
     * [Playlist Editor](https://github.com/project-owner/Peppy.doc/wiki/Playlist-Editor)
     * [Disk Mount](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount)
     * [NAS Manager](https://github.com/project-owner/Peppy.doc/wiki/NAS-Manager)
+    * [Share Manager](https://github.com/project-owner/Peppy.doc/wiki/Share-Manager)
     * [Timezone](https://github.com/project-owner/Peppy.doc/wiki/Timezone)
     * [Defaults](https://github.com/project-owner/Peppy.doc/wiki/Defaults)
     * [Log File](https://github.com/project-owner/Peppy.doc/wiki/Log-File)
