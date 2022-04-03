@@ -6,4 +6,4 @@ The Timezone can be changed using the following Web UI (System/Timezone)
 
 After clicking the **Set Timezone** button there is no need to click the general **Save** button.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/NAS-Manager) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Defaults)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Share-Manager) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Defaults)
