@@ -6,7 +6,7 @@ To enable the mode the corresponding property **ya-streams** (False by default) 
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/ya-streams.png|alt=ya-streams]]
 </p>
 
-[The default playlist](https://github.com/project-owner/Peppy/blob/master/playlists/yastreams.m3u) is available for this mode. It contains 10 example links to YouTube Audio streams. Users can add their own links. To add new link visit the web site **www.youtube.com** and select a video and copy either it's URL or just ID:
+[The default playlist](https://github.com/project-owner/Peppy/blob/master/playlists/yastreams.m3u) is available for this mode. It contains 10 example links to YouTube Audio streams. Users can add their own links. To add new link visit the web site **www.youtube.com**, select a video and copy either its URL or just ID:
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/yas.1.jpg|alt=yas.1]]
