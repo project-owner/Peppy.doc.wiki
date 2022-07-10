@@ -20,4 +20,4 @@ update.period = 12
 ```
 * **update.period** - defines in seconds time interval for lyrics page updates.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Weather) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Random)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Weather) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Pexels)
