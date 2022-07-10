@@ -164,8 +164,9 @@ Install all required libraries which Peppy Player depends on:
 ```
 sudo apt-get install eject
 sudo apt-get install bluealsa
-sudo apt-get install -y libasound2-plugin-equal
+sudo apt-get install sqlite3
 sudo apt-get install udisks2
+sudo apt install python3-smbus
 pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
