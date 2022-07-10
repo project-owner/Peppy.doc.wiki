@@ -18,4 +18,4 @@ Then you can start the audio playback on your device and the **Peppy Player** wi
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/bts-3.jpg|alt=bluetooth-sink-3]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams)
