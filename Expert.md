@@ -177,6 +177,8 @@ pip3 install Pillow
 pip3 install rpi-backlight
 pip3 install pyudev
 pip3 install pyowm
+pip3 install youtube-dl==2020.12.2
+pip3 install pafy
 ```
 To avoid sudo/root user for rpi-backlight run the command:
 ```
