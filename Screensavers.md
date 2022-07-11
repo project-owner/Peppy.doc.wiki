@@ -11,7 +11,8 @@ The Screensaver type can be chosen from the following items:
 5. [**Weather**](https://github.com/project-owner/Peppy.doc/wiki/Weather).
 6. [**Spectrum Analyzer**](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer).
 7. [**Lyrics**](https://github.com/project-owner/Peppy.doc/wiki/Lyrics).
-8. [**Random**](https://github.com/project-owner/Peppy.doc/wiki/Random).
+8. [**Pexels**](https://github.com/project-owner/Peppy.doc/wiki/Pexels).
+9. [**Random**](https://github.com/project-owner/Peppy.doc/wiki/Random).
 
 The Screensaver delay is the time of inactivity (no user actions) after which screensaver starts. The delay can be one of the following:
 
