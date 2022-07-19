@@ -8,7 +8,7 @@ Random screensaver has the following configuration parameters in file **screensa
 ```
 [Plugin Configuration]
 update.period = 20
-savers = clock, logo, slideshow, peppymeter, peppyweather, spectrum, lyrics
+savers = clock,pexels,logo,lyrics,peppyweather,slideshow,peppymeter,spectrum
 ```
 * **update.period** - defines in seconds time interval for screensaver updates.
 * **savers** - list of screensavers to be displayed
