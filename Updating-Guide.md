@@ -1,5 +1,3 @@
-**WARNING: The disk images for the player have a couple OS patches which fix touchscreen and ALSA (audio) issues. That's why it's not recommended to update OS as more likely that will affect the patches and player can stop working.**
-
 Currently Peppy player doesn't have any update utility. Therefore the updating process is mostly manual. Here is the recommended procedure for updating current version of the Peppy player software by new version:
 
 1. Before installing new version of the Peppy player software create the backup copy of the current folder:
