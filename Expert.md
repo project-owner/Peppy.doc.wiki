@@ -180,6 +180,10 @@ pip3 install pyudev
 pip3 install pyowm
 pip3 install youtube-dl==2020.12.2
 pip3 install pafy
+pip3 install numpy -U
+pip3 install psutil
+pip3 install yfinance
+pip3 install pyaztro
 ```
 To avoid sudo/root user for rpi-backlight run the command:
 ```
@@ -190,9 +194,12 @@ Install Peppy Player by running the following command from folder **/home/pi**:
 ```
 git clone https://github.com/project-owner/Peppy.git
 ```
-To start Peppy Player during boot add the following lines to **/etc/rc.local** before **exit 0**:
+To start Peppy Player as a service run commands:
 ```
-su pi -c 'cd /home/pi/Peppy; openvt -s -- python3 peppy.py'
+wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/peppy.service
+sudo mv peppy.service /etc/systemd/system
+systemctl daemon-reload
+systemctl enable peppy.service
 ```
 ### Configure HiFiBerry Amp2
 
