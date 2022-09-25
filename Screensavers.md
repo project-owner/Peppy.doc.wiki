@@ -40,15 +40,6 @@ Each screensaver can be enabled/disabled in the configuration file [**config.txt
 | ![](/project-owner/Peppy.doc/blob/master/images/software/home-icon.png) | Home | ![](/project-owner/Peppy.doc/blob/master/images/software/home-button.png) | Home      | home, go home | Open Home screen |
 | <img src="/project-owner/Peppy.doc/blob/master/images/software/start-screensaver-icon.png" width="26" height="26"/> | Start Screensaver | |       |  | Start Screensaver Immediately |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/player-icon.png) | Player | | | player | Open current player screen |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/clock-icon.png) | Clock |  |  | clock | Switch to Clock screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/logo-icon.png) | Logo |  |  | logo | Switch to Logo screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/slideshow-icon.png) | Slideshow |  |  | slide show | Switch to Slideshow screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/vumeter-icon.png) | VU Meter |  |  | indicator | Switch to VU Meter screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/peppyweather.png) | Weather |  |  | weather | Switch to Weather screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/spectrum-icon.png) | Spectrum Analyzer |  |  | spectrum | Switch to Spectrum Analyzer screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/lyrics-icon.png) | Song Lyrics |  |  | lyrics | Switch to Song Lyrics screensaver |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/random-icon.png) | Random |  |  | random | Switch to Random screensaver |
-|  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
 ### Screensaver Configuration parameters
 Each screensaver has its own configuration file called **screensaver-config.txt**. This file is located in screensaver's folder. For example **Clock** screensaver has configuration file in folder **/home/pi/Peppy/screensaver/clock**. The configuration file contains parameters which can be used to adjust behavior of the particular screensaver.
