@@ -18,4 +18,4 @@ topics = nature, animals, forest, city
 * **page.size** - defines how many pictures will be loaded from the Pexels web site. It's not recommended to specify too large number as all images are cached in memory.
 * **topics** - comma separated topics in English.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Lyrics) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Random)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Lyrics) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Monitor)
