@@ -1,5 +1,7 @@
 The background images can be used for rich UI (display/touchscreen) and thin Web UI (browser). The player provides 10 default background images. It's also possible to have user-defined images. Here are the screenshots showing the usage of the default images.
 
+The current Album Art can be used for the background image as well. The tint color and blur radius can be applied to the background album art image.
+
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/bg.jpg|alt=bg]]
 </p>
@@ -24,7 +26,7 @@ footer.bgr.opacity = 255
 web.screen.bgr.opacity = 255
 ```
 
-* **bgr.type** - defines the background type. The possible values: **color** (default) and **image**
+* **bgr.type** - defines the background type. The possible values: **color** (default), **image** and **album.art**
 * **screen.bgr.color** - defines the screen background color. The default color is **black** 0,0,0 (R,G,B)
 * **screen.bgr.names** - this property defines the comma separated list of image backgrounds which can be used. The empty list (default) assumes that all background images specified in the **background.txt** file will be in use. If specific images should be used as backgrounds their names should be defined in this property. For example only two specific background images will be used if the following list will be defined in this property: **bgr-2,bgr-8**
 * **web.bgr.names** - this property is very similar to the previous one but defines the list of background images for the Web UI.
@@ -49,6 +51,7 @@ The following table shows the effect which properties have on UI.
 | Image type with semi-transparent header & footer, transparent menu and fixed image bgr-4 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names = bgr-4<br>header.bgr.opacity = 160<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 160<br>web.screen.bgr.opacity = 255<br>web.bgr.names =  | ![](/project-owner/Peppy.doc/blob/master/images/software/b-4.png) |
 | Image type with transparent Web UI background and with fixed image bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names =<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-5.png) |
 | Image type with fixed screen image bgr-6 and fixed Web UI background bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names = bgr-6<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-6.png) |
+| Album Art type | bgr.type = album.art | ![](/project-owner/Peppy.doc/blob/master/images/software/b-7.png) |
 
 Each default background has a separate section with properties in the file **/home/pi/Peppy/backgrounds**. Here is the example of the **bgr-1** definition.
 
@@ -65,5 +68,16 @@ overlay.opacity = 130
 * **web.bgr.blur.radius** - defines in pixels the blur radius for the Blur filter applied to the Web UI background image.
 * **overlay.color** - defines R,G,B values (0-255) for the tint color applied to the background image
 * **overlay.opacity** - defines the opacity value (0-255) of the tint color layer applied to the background image.
+
+The **Album Art** type has a dedicated section with the following properties:
+```
+[album.art]
+blur.radius = 4
+overlay.color = 20,30,50
+overlay.opacity = 80
+```
+* **blur.radius** - defines in pixels the blur radius for the Blur filter applied to the background album art image.
+* **overlay.color** - defines R,G,B values (0-255) for the tint color applied to the background album art image
+* **overlay.opacity** - defines the opacity value (0-255) of the tint color layer applied to the background album art image.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Information) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Icons)
