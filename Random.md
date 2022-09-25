@@ -13,4 +13,4 @@ savers = clock,pexels,logo,lyrics,peppyweather,slideshow,peppymeter,spectrum
 * **update.period** - defines in seconds time interval for screensaver updates.
 * **savers** - list of screensavers to be displayed
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pexels) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Stock) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Woodware)
