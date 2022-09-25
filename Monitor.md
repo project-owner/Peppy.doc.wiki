@@ -28,4 +28,4 @@ The parameter can be changed in the **Configuration Web UI** as well:
 </p>
 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pexels) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Random)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Pexels) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Horoscope)
