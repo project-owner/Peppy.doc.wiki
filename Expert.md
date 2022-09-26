@@ -198,8 +198,8 @@ To start Peppy Player as a service run commands:
 ```
 wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/peppy.service
 sudo mv peppy.service /etc/systemd/system
-systemctl daemon-reload
-systemctl enable peppy.service
+sudo systemctl daemon-reload
+sudo systemctl enable peppy.service
 ```
 ### Configure HiFiBerry Amp2
 
