@@ -51,7 +51,7 @@ The following table shows the effect which properties have on UI.
 | Image type with semi-transparent header & footer, transparent menu and fixed image bgr-4 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names = bgr-4<br>header.bgr.opacity = 160<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 160<br>web.screen.bgr.opacity = 255<br>web.bgr.names =  | ![](/project-owner/Peppy.doc/blob/master/images/software/b-4.png) |
 | Image type with transparent Web UI background and with fixed image bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names =<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-5.png) |
 | Image type with fixed screen image bgr-6 and fixed Web UI background bgr-1 | bgr.type = image<br>screen.bgr.color = 0,0,0<br>screen.bgr.names = bgr-6<br>header.bgr.opacity = 100<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 100<br>web.screen.bgr.opacity = 0<br>web.bgr.names = bgr-1 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-6.png) |
-| Album Art type | bgr.type = album.art | ![](/project-owner/Peppy.doc/blob/master/images/software/b-7.png) |
+| Album Art type | bgr.type = album.art<br>header.bgr.opacity = 160<br>menu.bgr.opacity = 0<br>footer.bgr.opacity = 160 | ![](/project-owner/Peppy.doc/blob/master/images/software/b-7.png) |
 
 Each default background has a separate section with properties in the file **/home/pi/Peppy/backgrounds**. Here is the example of the **bgr-1** definition.
 
