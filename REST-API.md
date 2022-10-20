@@ -94,7 +94,7 @@ The REST API enables creation of the alternative GUIs (rich and web) for the Pep
 | Resource | HTTP Method | Request Example | Response | Description |
 |:---------|:------------|:--------------|:------------|:---------|
 | fileplayer | GET         | http://localhost:8000/api/fileplayer | JSON | The name of the current folder and file |
-| fileplayer | PUT         | http://localhost:8000/api/fileplayer <br> Request body: {"folder":"/home/pi/music", "file"":"test.wav"} | | Set the new player state |
+| fileplayer | PUT         | http://localhost:8000/api/fileplayer <br> Request body: {"folder":"/home/pi/music", "file":"test.wav"} | | Set the new player state |
 | files | GET         | http://localhost:8000/api/files | JSON | The content of the current folder |
 | orders | GET         | http://localhost:8000/api/orders | JSON | List of playback order items |
 | order | GET         | http://localhost:8000/api/order | JSON | Get current playback order |
