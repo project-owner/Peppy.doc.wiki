@@ -16,33 +16,37 @@ This following sections define the information specific for each player. It incl
 ```
 [mpd.linux]
 server.folder = /usr/bin
-server.command = mpd
+server.start.command = mpd
 client.name = mpdsocket
+server.stop.command = None
 ``` 
 #### mpd.windows
 ```
 [mpd.windows]
-server.folder = C:\mpd-0.17.4-win32\bin
-server.command = mpd mpd.conf
+server.folder = C:\mpd-0.20.19\bin
+server.start.command = mpd mpd.conf
 client.name = mpdsocket
+server.stop.command = None
 ```
 #### vlc.linux
 ``` 
 [vlc.linux] 
-server.command = --aout=alsa --alsa-audio-device=hw --verbose=-1
+server.start.command = --aout=alsa --alsa-audio-device=default --verbose=-1
 client.name = vlcclient
-stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+stream.server.parameters = sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=:8080}
+server.stop.command = None
 ```
 #### vlc.windows
 ```
 [vlc.windows]
-server.command = --verbose=-1
+server.start.command = --verbose=-1
 client.name = vlcclient
-stream.server.parameters = --sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=10.0.0.6:8080}
+stream.server.parameters = sout=#transcode{acodec=flac}:std{access=http,mux=flac,dst=:8080}
+server.stop.command = None
 ```
 #### mpv.linux
 ```
-server.start.command = {"audio-device": "alsa/hw", "video": false}
+server.start.command = {"audio-device": "alsa/default", "video": false}
 client.name = mpvclient
 server.stop.command = None
 ```
@@ -65,6 +69,19 @@ client.name = shairport
 server.start.command = sudo systemctl start raspotify
 server.stop.command = sudo systemctl stop raspotify
 client.name = raspotify
+```
+#### bluetooth-sink.linux
+```
+[bluetooth-sink.linux]
+server.start.command = bluealsa-aplay 00:00:00:00:00:00
+server.stop.command = sudo killall bluealsa-aplay
+client.name = bluetoothsink
+```
+#### bluetooth-sink.windows
+```
+server.start.command = bluealsa-aplay 00:00:00:00:00:00
+server.stop.command = sudo killall bluealsa-aplay
+client.name = bluetoothsink
 ```
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/config.txt) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/current.txt)
