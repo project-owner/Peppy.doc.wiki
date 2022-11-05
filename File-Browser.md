@@ -20,7 +20,7 @@ The file browser will display only items of four types:
 | ![](/project-owner/Peppy.doc/blob/master/images/software/file-icon.png) | Audio File | Files with extensions aac, ac3, aiff, ape, flac, m4a, mp3, mp4, ogg, opus, wav, wma, wv |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/playlist-icon.png) | Playlist | Files with extensions m3u and cue  |
 | ![](/project-owner/Peppy.doc/blob/master/images/software/image-icon.png) | Image File | Files with extensions jpg, png, gif, tga, tif  |
-| ![](/project-owner/Peppy.doc/blob/master/images/software/file-icon.png) | Folder | Folder which contains any files. It can be empty.  |
+| ![](/project-owner/Peppy.doc/blob/master/images/software/folder-icon.png) | Folder | Folder which contains any files. It can be empty.  |
 
 ### Performance
 
