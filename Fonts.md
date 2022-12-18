@@ -20,7 +20,13 @@ That can be also done using the Configuration Web UI:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/font-editor-2.png|alt=font-editor-2]]
 </p>
 
-Users also can add their own TTF font by placing it in the folder **/home/pi/Peppy/font**. After restarting the player all new fonts will be available for selection from the combo-box.
+Users also can add their own TTF/OTF font by placing it in the folder **/home/pi/Peppy/font**. After restarting the player all new fonts will be available for selection from the combo-box.
+
+It's also possible to upload font(s) using the Web Configuration UI:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/font-editor-3.png|alt=font-editor-3]]
+</p>
 
 The following table shows how the text labels look like using different font types.
 
