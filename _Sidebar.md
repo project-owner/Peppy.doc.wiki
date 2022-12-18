@@ -58,7 +58,7 @@
     * [Radio Favorites](https://github.com/project-owner/Peppy.doc/wiki/Radio-Favorites)
     * [File Browser](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
     * [File Menu](https://github.com/project-owner/Peppy.doc/wiki/File-Menu)
-    * [File Browser Quick Configuration Menu](https://github.com/project-owner/Peppy.doc/wiki/File-Browser-Quick-Configuration-Menu)
+    * [Quick Configuration](https://github.com/project-owner/Peppy.doc/wiki/File-Browser-Quick-Configuration-Menu)
     * [File Player](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
     * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
     * [Audiobooks Browser](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
