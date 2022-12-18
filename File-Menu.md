@@ -80,4 +80,4 @@ The horizontal layout is the default one.
 | Horizontal (default) | horizontal.layout = True | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-default.png) |
 | Vertical | horizontal.layout = False | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-vertical-layout.png) |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Player)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser-Quick-Configuration-Menu)
