@@ -23,6 +23,7 @@ Here is the example (resolution 1280x400) of changing such properties as:
 
 * List View/Icon View
 * Disable Folder Images/Enable Folder Images
+* 3x5, 10x2
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/file-browser.jpg|alt=file-browser]]
