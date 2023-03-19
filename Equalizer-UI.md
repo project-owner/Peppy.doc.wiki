@@ -40,4 +40,4 @@ During shutdown procedure the player stores the current equalizer profile and lo
 | ![](/project-owner/Peppy.doc/blob/master/images/software/neutral.png) | Neutral | ![](/project-owner/Peppy.doc/blob/master/images/software/6.png) | 6 | six | Set Neutral profile |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Timer)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Jukebox) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Timer)
