@@ -71,6 +71,7 @@
     * [Spotify Connect](https://github.com/project-owner/Peppy.doc/wiki/Spotify-Connect)
     * [Bluetooth Sink](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink)
     * [YA Streams](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams)
+    * [Jukebox](https://github.com/project-owner/Peppy.doc/wiki/Jukebox)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
     * [Timer](https://github.com/project-owner/Peppy.doc/wiki/Timer)
     * [Language](https://github.com/project-owner/Peppy.doc/wiki/Language)
