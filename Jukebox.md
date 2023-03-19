@@ -18,7 +18,7 @@ The default Jukebox playlist will be displayed by default with the first menu it
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/jukebox-browser.png|alt=jukebox-browser]]
 </p>
 
-The playlist can be edited using the Configuration Web UI.
+The playlist can include links to radio streams as well as filenames. The playlist can be edited using the Configuration Web UI.
 
 ### Navigation
 
