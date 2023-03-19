@@ -23,7 +23,7 @@ Three things happen upon group selection:
 
 ### User-defined Radio Groups
 
-It's possible to add new radio group to the existing ones. For that new folder should be created and new **stations.m3u** file should be provided. Logo images can be also created in the same folder for each radio station. The images should be either in PNG or JPG format. If there is no station logo image then the default image will be displayed in UI.
+It's possible to add new radio group to the existing ones. For that new folder should be created and new **stations.m3u** file should be provided. Logo images can be also created in the same folder for each radio station. The images should be either in PNG, JPG or SVG format. If there is no station logo image then the default image will be displayed in UI.
 
 If there are more than nine radio groups then pagination buttons will be displayed in UI. They will allow to switch between group pages.
 
