@@ -30,4 +30,4 @@ and can be selected for the playback:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/yas.4.png|alt=yas.4]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Jukebox)
