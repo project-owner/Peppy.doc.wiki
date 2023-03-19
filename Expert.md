@@ -167,6 +167,7 @@ sudo apt-get install bluealsa
 sudo apt-get install sqlite3
 sudo apt-get install udisks2
 sudo apt install python3-smbus
+sudo apt-get install python3-serial
 pip3 install tornado
 pip3 install RPi.GPIO
 pip3 install discogs_client
@@ -182,7 +183,7 @@ pip3 install youtube-dl==2020.12.2
 pip3 install pafy
 pip3 install numpy -U
 pip3 install psutil
-pip3 install yfinance
+pip3 install yahooquery
 pip3 install pyaztro
 ```
 To avoid sudo/root user for rpi-backlight run the command:
