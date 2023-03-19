@@ -14,6 +14,7 @@ The following table shows the effect of applying Quick Configuration settings:
 | Sort by Type<br>Descending | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-sort-type-descending-files-playlists.png) |
 | Sort by Name | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-sort-name.png) |
 | List View<br>Icon View | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-list-icon-view.png) |
+| Show Folder Name<br>Hide Folder Name | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-qc-3.png) |
 | Disable Folder Images<br>Enable Folder Images | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-disable-enable-folder-images.png) |
 | Ellipsis<br>Wrap Lines | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-ellipsis-wrap-lines.png) |
 | Horizontal Layout<br>Vertical Layout | ![](/project-owner/Peppy.doc/blob/master/images/software/fb-horizontal-vertical.png) |
