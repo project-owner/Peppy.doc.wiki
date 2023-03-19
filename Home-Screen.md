@@ -25,6 +25,7 @@ Peppy player currently supports the following modes:
 * [Collection](https://github.com/project-owner/Peppy.doc/wiki/Collection). Switch to the Collection Screen (disabled by default).
 * [Bluetooth Sink](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink). Switch to the Bluetooth Sink mode.
 * [YA Streams](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams). Switch to the YA Streams mode.
+* [Jukebox](https://github.com/project-owner/Peppy.doc/wiki/Jukebox). Switch to the Jukebox mode.
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
@@ -40,6 +41,7 @@ spotify-connect = False
 collection = False
 bluetooth-sink = False
 ya-streams = False
+jukebox = False
 ```
 When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
 
