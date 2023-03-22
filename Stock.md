@@ -1,9 +1,6 @@
 The **Stock** screensaver fetches the current information about specified stocks. To get this information the player leverages the [Python binding](https://github.com/ranaroussi/yfinance) for the [**Yahoo! Finance API**](https://finance.yahoo.com/).
 
-### WARNING 
-The yfinance library [is not functional at the moment](https://github.com/ranaroussi/yfinance#news-2023-01-27). As a result the Stock screensaver is not working as well. The alternative approach for the Stock screensaver will be considered.
-
-### Disclamer
+### Disclaimer
 The information in this screensaver **should not be used for making any financial decisions.**
 
 <p align="center">
