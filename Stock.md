@@ -7,14 +7,6 @@ The information in this screensaver **should not be used for making any financia
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/stock-1.png|alt=stock-1]]
 </p>
 
-### Updating Process
-
-While player is fetching the information from the **Yahoo! Finance API** it shows the ellipsis (dots) to indicate the ongoing process. During this process the information from the previous fetch will be displayed on screen.
-
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/stock-3.png|alt=stock-3]]
-</p>
-
 ### Configuration Parameters
 The screensaver configuration parameters can be modified in the file **screensaver-config.txt**:
 ```
