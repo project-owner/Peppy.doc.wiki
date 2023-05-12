@@ -1,5 +1,7 @@
 The **Horoscope** screensaver shows daily horoscopes for 12 zodiac signs. In order to do that the player leverages the [Python binding](https://github.com/sameerkumar18/pyaztro) for the [**aztro**](https://github.com/sameerkumar18/aztro) astrology API.
 
+**WARNING!!!** The **aztro** API doesn't work anymore. As a result the Horoscope screensaver is not available. It will be fixed in the next release.
+
 The player uses the **Google Translate API** to translate texts from English to other languages.
 
 <p align="center">
