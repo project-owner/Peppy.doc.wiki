@@ -2,116 +2,116 @@
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| radio | rádio | radio | radio |    |    |    |     |    |
-| play radio | spustit rádio | radio afspelen | démarrez la radio |    |    |    |     |    |
-| audio files | audio soubory | geluidsbestanden | fichier audio |    |    |    |     |    |
-| files | soubory | bestanden | des dossiers |    |    |    |     |    |
-| play files | přehrávač soubory | bestanden afspelen | lire des fichiers |    |    |    |     |    |
-| audiobooks | audio knihy | luisterboeken | livre audio |    |    |    |     |    |
-| books | knihy | boeken | livre |    |    |    |     |    |
-| play books | přehrávač zvukové knihy | luisterboeken afspelen | lire des livres audio |    |    |    |     |    |
-| stream | potok | stroom | flux |    |    |    |     |    |
-| play stream | přehrávač potok | stroom afspelen | lire le flux |    |    |    |     |    |
-| cd player | cd přehrávač | cd speler | lecteur de disque |    |    |    |     |    |
-| play cd | přehrávač cd | cd afspelen | lire un disque |    |    |    |     |    |
-| podcasts | potkáš | podcast | podcast |    |    |    |     |    |
-| play podcast | přehrávač potkáš | podcast afspelen | lire le podcast |    |    |    |     |    |
-| airplay | airplay | airplay | airplay |    |    |    |     |    |
-| spotify | spotify | spotify | spotify |    |    |    |     |    |
-| collection | sbírka | verzameling | collection |    |    |    |     |    |
-| bluetooth | bluetooth | bluetooth | bluetooth |    |    |    |     |    |
-| ya streams | je potok | ja stroom | youtube flux |    |    |    |     |    |
-| youtube audio | zvuk z youtube | you tube audio | audio youtube |    |    |    |     |    |
-| jukebox | hudební automat | zoek box | jukebox |    |    |    |     |    |
-| play jukebox | hrát hudební automat | zoeken box spelen | jouer au jukebox |    |    |    |     |    |
+| radio | rádio | radio | radio | radio | radio | radio | радио | radio   |
+| play radio | spustit rádio | radio afspelen | démarrez la radio | radio starten | avviare la radio | uruchom radio | играть радио | reproducir radio |
+| audio files | audio soubory | geluidsbestanden | fichier audio | audiodateien | file audio | pliki audio | аудио файлы | archivos de sonido |
+| files | soubory | bestanden | des dossiers | dateien | file audio | pliki | файлы | archivos |
+| play files | přehrávač soubory | bestanden afspelen | lire des fichiers | dateien abspielen | riprodurre file | odtwarzać pliki | играть файлы | reproducir archivos |
+| audiobooks | audio knihy | luisterboeken | livre audio | hörbücher | audiolibri | książki audio | аудиокниги | audiolibros |
+| books | knihy | boeken | livre | bücher | libri | książki | книги | libros |
+| play books | přehrávač zvukové knihy | luisterboeken afspelen | lire des livres audio | hörbücher abspielen | riprodurre audio libri | odtwarzać audiobooki | играйте аудиокниги | reproducir audiolibros |
+| stream | potok | stroom | flux | strom | flusso | strumień | поток | flujo |
+| play stream | přehrávač potok | stroom afspelen | lire le flux | strom abspielen | riprodurre flusso | odtwarzać strumieńi | играть поток | reproducir flujo |
+| cd player | cd přehrávač | cd speler | lecteur de disque | cd player | lettore cd | odtwarzacz cd | сиди плеер | reproductor sidi |
+| play cd | přehrávač cd | cd afspelen | lire un disque | cd abspielen | lettore cd | odtwarzać płytę | проигрывать сиди | reproducir discos compactos |
+| podcasts | potkáš | podcast | podcast | podcast | podcast | podkast | подкаст | podcast |
+| play podcast | přehrávač potkáš | podcast afspelen | lire le podcast | podcast abspielen | podcast | odtwarzać podkast | играть подкаст | reproducir podcast |
+| airplay | airplay | airplay | airplay | airplay | airplay | airplay | эйр плэй | airplay |
+| spotify | spotify | spotify | spotify | spotify | spotify | spotify | с пути фай | spotify |
+| collection | sbírka | verzameling | collection | sammlungen | collezione | kolekcja | коллекция | recopilación |
+| bluetooth | bluetooth | bluetooth | bluetooth | bluetooth | bluetooth | bluetooth | блютуз | bluetooth |
+| ya streams | je potok | ja stroom | youtube flux | ja strom | audio di youtube | ja strumieńi | я поток | audio de youtube |
+| youtube audio | zvuk z youtube | you tube audio | audio youtube | you tube audio | audio di youtube | dźwięk z youtube | ютуб аудио | audio de youtube |
+| jukebox | hudební automat | zoek box | jukebox | musikbox | giù box | szafa grająca | музыкальный автомат | tocadiscos tragamonedas |
+| play jukebox | hrát hudební automat | zoeken box spelen | jouer au jukebox | musikbox abspielen | suona il giù box | grać w szafie grającej | играть музыкальный автомат | reproducir tocadiscos tragamonedas |
 
 ### Screensaver Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| time | čas | tijd | quelle heure est-il |    |    |    |     |    |
-| what time is it | kolik je hodin | hoe laat is het | quelle heure est-il |    |    |    |     |    |
-| what time is it now | jaký je ten čas | hoe laat is het nu | quelle heure est-il maintenant |    |    |    |     |    |
-| logo | logo | logo | logo |    |    |    |     |    |
-| slideshow | prezentace | dia voorstelling | diaporama |    |    |    |     |    |
-| show slideshow | zobrazit prezentaci | dia voorstelling laten zien | afficher le diaporama |    |    |    |     |    |
-| indicator | metr | indicator | indicateur |    |    |    |     |    |
-| show indicator | zobrazit metr | indicator tonen | afficher l'indicateur |    |    |    |     |    |
-| weather | počasí | weer | temps |    |    |    |     |    |
-| show weather | ukázat počasí | weer laten zien | montrer la météo |    |    |    |     |    |
-| weather forecast | předpověď počasí | weer voorspelling | prévisions météorologiques |    |    |    |     |    |
-| spectrum | spektra | spectrum | spectre |    |    |    |     |    |
-| show spectrum | zobrazit spektra | spectrum laten zien | afficher le spectre |    |    |    |     |    |
-| lyrics | text | songteksten | paroles |    |    |    |     |    |
-| song lyrics | text písničky | songteksten | paroles de chansons |    |    |    |     |    |
-| show lyrics | ukázat texty | songteksten laten zien | montrer les paroles |    |    |    |     |    |
-| pexels | pixel | pixels | pixel |    |    |    |     |    |
-| monitor | monitor | monitoren | moniteur |    |    |    |     |    |
-| horoscope | horoskop | horoscoop | horoscope |    |    |    |     |    |
-| show horoscope | ukázat horoskop | horoscoop laten zien | montrez l'horoscope |    |    |    |     |    |
-| stock | akcí | voorraad | action |    |    |    |     |    |
-| show stock | ukázat akcí | toon voorraad | afficher le stock |    |    |    |     |    |
-| random | náhodný | willekeurig | aléatoire |    |    |    |     |    |
+| time | čas | tijd | quelle heure est-il | zeit | tempo | czas | время | tiempo |
+| what time is it | kolik je hodin | hoe laat is het | quelle heure est-il | wie spät ist des | che ore sono | która godzina | который час | qué hora es |
+| what time is it now | jaký je ten čas | hoe laat is het nu | quelle heure est-il maintenant | wie viel uhr ist es jetzt | che ore sono adesso | która jest teraz godzina | который сейчас час | qué hora es en este momento |
+| logo | logo | logo | logo | logo | logo | logo | логотип | logo |
+| slideshow | prezentace | dia voorstelling | diaporama | diashow | presentazione | pokaz slajdów | слайд-шоу | diapositivas |
+| show slideshow | zobrazit prezentaci | dia voorstelling laten zien | afficher le diaporama | diashow zeigen | mostra presentazione | pokaz slajdów | показать слайдшоу | mostrar presentación de diapositivas |
+| indicator | metr | indicator | indicateur | meter | indicatore | wskaźnik | индикатор | indicador |
+| show indicator | zobrazit metr | indicator tonen | afficher l'indicateur | meter anzeigen | mostra indicatore | pokaż wskaźnik | показать индикатор | mostrar indicador |
+| weather | počasí | weer | temps | wetter | tempo atmosferico | pogoda | погода | clima |
+| show weather | ukázat počasí | weer laten zien | montrer la météo | wetter zeigen | mostra il tempo | pokaż pogodę | показать погоду | mostrar el tiempo |
+| weather forecast | předpověď počasí | weer voorspelling | prévisions météorologiques | wettervorhersage | previsioni del tempo | prognoza pogody | прогноз погоды | pronóstico del tiempo |
+| spectrum | spektra | spectrum | spectre | spektrum | spettro | widmo | спектр | espectro |
+| show spectrum | zobrazit spektra | spectrum laten zien | afficher le spectre | spektrum zeigen | mostra lo spettro | pokaż widmo | показать спектр | mostrar espectro |
+| lyrics | text | songteksten | paroles | songtext | testi | tekst piosenki | текст песни | letra |
+| song lyrics | text písničky | songteksten | paroles de chansons | songtext | testo della canzone | tekst piosenki | текст песни | letras de canciones |
+| show lyrics | ukázat texty | songteksten laten zien | montrer les paroles | songtext zeigen | mostra testi | pokaż teksty | показать текст песни | mostrar letras |
+| pexels | pixel | pixels | pixel | pixels | pixels | pixels | пиксели | píxel |
+| monitor | monitor | monitoren | moniteur | monitor | monitore | monitory | монитор | monitor |
+| horoscope | horoskop | horoscoop | horoscope | horoskop | oroscopo | horoskop | гороскоп | horóscopo |
+| show horoscope | ukázat horoskop | horoscoop laten zien | montrez l'horoscope | horoskop zeigen | mostra oroscopo | pokaż horoskop | показать гороскоп | mostrar horóscopo |
+| stock | akcí | voorraad | action | aktie | azione | akcje | акций | valores |
+| show stock | ukázat akcí | toon voorraad | afficher le stock | aktien zeigen | mostra azione | pokaż akcję | показать акции | mostrar valores |
+| random | náhodný | willekeurig | aléatoire | willkürlich | casuale | losowy | случайная | aleatorio |
 
 ### Playback Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| play | hrát | toneelstuk | jouer |    |    |    |     |    |
-| pause | stop | stop | arrêt |    |    |    |     |    |
-| start | start | begin | commencer |    |    |    |     |    |
-| next | další | volgende | suivant |    |    |    |     |    |
-| previous | předchozí | vorig | précédent |    |    |    |     |    |
-| volume | nastavit | zet | volume |    |    |    |     |    |
-| volume up | zvýšit | volume omhoog | montez le son |    |    |    |     |    |
-| volume down | snížit | volume verminderen | baisser le volume |    |    |    |     |    |
-| mute | tlumit | dempen | muet |    |    |    |     |    |
+| play | hrát | toneelstuk | jouer | abspielen | suonare | grać | играть | sonar |
+| pause | stop | stop | arrêt | stoppen | pausa | zatrzymywać się | стоп | detener |
+| start | start | begin | commencer | start | inizio | start | старт | comenzar |
+| next | další | volgende | suivant | nächster | prossimo | następny | следующий | próximo |
+| previous | předchozí | vorig | précédent | bisherige | precedente | poprzedni | предыдущий | previo |
+| volume | nastavit | zet | volume | volumen | volume | głośność | громкость | volumen |
+| volume up | zvýšit | volume omhoog | montez le son | lauter | alzare il volume | zwiększyć głośność | увеличить громкость | sube el volumen |
+| volume down | snížit | volume verminderen | baisser le volume | lautstärke runter | volume basso | zmniejszyć głośności | уменьшить громкость | bajar volumen |
+| mute | tlumit | dempen | muet | stumm | muto | przytłumić | отключить звук | mudo |
 
 ### Equalizer Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| classical | dát klasickým | gelijkmaker klassiek | égaliseur classique |    |    |    |     |    |
-| jazz | dát jazz | gelijkmaker jazz | égaliseur jazz |    |    |    |     |    |
-| pop | dát populární | gelijkmaker populair | égaliseur populaire |    |    |    |     |    |
-| rock | dát rock | gelijkmaker rock | égaliseur rock |    |    |    |     |    |
-| contemporary | dát současný | gelijkmaker eigen tijd | égaliseur contemporain |    |    |    |     |    |
-| neutral | dát neutrální | gelijkmaker neutraal | égaliseur neutre |    |    |    |     |    |
-| flat | dát plochý | gelijkmaker flauw | égaliseur plat |    |    |    |     |    |
+| classical | dát klasickým | gelijkmaker klassiek | égaliseur classique | einstellen klassisch | equalizzatore classico | korektor klasyczny | эквалайзер классика | conjunto clásico |
+| jazz | dát jazz | gelijkmaker jazz | égaliseur jazz | einstellen jazz | equalizzatore jazz | korektor jazzowy | эквалайзер джаз | conjunto jazz |
+| pop | dát populární | gelijkmaker populair | égaliseur populaire | einstellen popular | equalizzatore popolare | korektor popularne | эквалайзер поп | conjunto popular |
+| rock | dát rock | gelijkmaker rock | égaliseur rock | einstellen rock | equalizzatore rock | korektor rockowa | эквалайзер рок | conjunto roca |
+| contemporary | dát současný | gelijkmaker eigen tijd | égaliseur contemporain | einstellen zeitgemäß | equalizzatore contemporaneo | korektor współczesny | эквалайзер современная | conjunto contemporáneo |
+| neutral | dát neutrální | gelijkmaker neutraal | égaliseur neutre | einstellen neutral | equalizzatore neutro | korektor neutralny | эквалайзер нейтральный | conjunto neutral |
+| flat | dát plochý | gelijkmaker flauw | égaliseur plat | einstellen flach | equalizzatore piatto | korektor równe | эквалайзер нейтральный | conjunto plano |
 
 ### Navigation Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| back | zadní | terug | retourner |    |    |    |     |    |
-| go back | zpět | ga terug | retourner |    |    |    |     |    |
-| okay | fajn | okay | okay |    |    |    |     |    |
-| home | domov | thuis | menu d'accueil |    |    |    |     |    |
-| go home | jdi domů | ga naar huis | rentrer chez soi |    |    |    |     |    |
-| topic | téma | onderwerp | sujet |    |    |    |     |    |
+| back | zadní | terug | retourner | zurück | indietro | nazad | назад | atrás |
+| go back | zpět | ga terug | retourner | geh zurück | torna indietro | wróć | иди назад | regresar |
+| okay | fajn | okay | okay | okay | bene | dobrze | окей | bueno |
+| home | domov | thuis | menu d'accueil | hause | casa | do domu | главная | casa |
+| go home | jdi domů | ga naar huis | rentrer chez soi | nach hause gehen | andare a casa | idź do domu | перейти на главную | vete a casa |
+| topic | téma | onderwerp | sujet | thema | argomento | temat | тема | tema |
 
 ### Control Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| reboot | restartovat | opnieuw opstarten | redémarrer |    |    |    |     |    |
-| shutdown | vypnout | afsluiten | fermée |    |    |    |     |    |
-| exit | výstup | afsluiten | sortie |    |    |    |     |    |
-| quit | přestat | ontslag nemen | quitter |    |    |    |     |    |
+| reboot | restartovat | opnieuw opstarten | redémarrer | neustart | riavviare | ponowne uruchomienie | перезагрузить | reiniciar |
+| shutdown | vypnout | afsluiten | fermée | abschalten | fermare | zamknięcie | выключить | cerrar |
+| exit | výstup | afsluiten | sortie | ausfahrt | uscita | wyjście | выйти | salida |
+| quit | přestat | ontslag nemen | quitter | aufhören | esentato | zrezygnować | выйти | abandonar |
 
 ### Numbers
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| zero | nula | nul | zéro |    |    |    |     |    |
-| ten | deset | tien | dix |    |    |    |     |    |
-| twenty | dvacet | twintig | vingt |    |    |    |     |    |
-| thirty | třicet | dertig | trente |    |    |    |     |    |
-| forty | čtyřicet | veertig | quarante |    |    |    |     |    |
-| fifty | padesáti | vijftig | cinquante |    |    |    |     |    |
-| sixty | šedesát | zestig | soixante |    |    |    |     |    |
-| seventy | sedmdesát | zeventig | soixante-dix |    |    |    |     |    |
-| eighty | osmdesát | tachtig | quatre-vingts |    |    |    |     |    |
-| ninety | devadesát | negentig | quatre-vingt-dix |    |    |    |     |    |
-| hundred | sto | honderd | cent |    |    |    |     |    |
+| zero | nula | nul | zéro | null | zero | zero | ноль | cero |
+| ten | deset | tien | dix | zehn | dieci | dziesięć | десять | diez |
+| twenty | dvacet | twintig | vingt | zwanzig | venti | dwadzieścia | двадцать | veinte |
+| thirty | třicet | dertig | trente | dreißig | trenta | trzydzieści | тридцать | treinta |
+| forty | čtyřicet | veertig | quarante | vierzig | quaranta | czterdzieści | сорок | cuarenta |
+| fifty | padesáti | vijftig | cinquante | fünfzig | cinquanta | pięćdziesiąt | пятьдесят | cincuenta |
+| sixty | šedesát | zestig | soixante | sechzig | sessanta | sześćdziesiąt | шестьдесят | sesenta |
+| seventy | sedmdesát | zeventig | soixante-dix | siebzig | settanta | siedemdziesiąt | семьдесят | setenta |
+| eighty | osmdesát | tachtig | quatre-vingts | achtzig | ottanta | osiemdziesiąt | восемьдесят | ochenta |
+| ninety | devadesát | negentig | quatre-vingt-dix | neunzig | novanta | dziewięćdziesiąt | девяносто | noventa |
+| hundred | sto | honderd | cent | hundert | centinaio | sto | сто | centenar |
 
