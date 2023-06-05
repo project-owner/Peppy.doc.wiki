@@ -24,6 +24,7 @@
 | youtube audio | zvuk z youtube | you tube audio | audio youtube | you tube audio | audio di youtube | dźwięk z youtube | ютуб аудио | audio de youtube |
 | jukebox | hudební automat | zoek box | jukebox | musikbox | giù box | szafa grająca | музыкальный автомат | tocadiscos tragamonedas |
 | play jukebox | hrát hudební automat | zoeken box spelen | jouer au jukebox | musikbox abspielen | suona il giù box | grać w szafie grającej | играть музыкальный автомат | reproducir tocadiscos tragamonedas |
+| archive | archiv | archief | archive | archiv | archivio | archiwum | архив | archivo |
 
 ### Screensaver Commands
 
