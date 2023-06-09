@@ -1,4 +1,4 @@
-The **Archive** mode allows to search throught the **Internet Archive** (IA) web site and play selected items. The IA is probably the largiest online collection of audio/video/text content. The player deals only with audio files. All search queries define the **audio** value for the query parameter **mediatype**. The player is using the official IA Python developer's API.
+The **Archive** mode allows to search through the **Internet Archive** (IA) web site and play selected items. The IA is probably the largest online collection of audio/video/text content. The player deals only with audio files. All search queries define the **audio** value for the query parameter **mediatype**. The player is using the official IA Python developer's API.
 
 To enable the **Archive** mode the corresponding property should be set to **True** in the section **home.menu** of the configuration file **config.txt**. The same property can be specified using the Web Configuration UI.
 ```
