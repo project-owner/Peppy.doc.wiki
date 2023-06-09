@@ -9,7 +9,7 @@ archive = True
 ```
 After that the **Archive** mode will be enabled in the Home menu.
 
-The following image shows the whole screen flow for searching items and playing the selected item.
+The following image shows the screen flow for searching items and playing the selected item.
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/archive-screen-flow.jpg|alt=archive-screen-flow]]
