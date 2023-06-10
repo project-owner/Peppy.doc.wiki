@@ -12,4 +12,4 @@ Please check the model size before downloading. Large models need more time for 
 
 * **Type** - There is only one assistant type at the moment **Voice Assistant**.
 * **Translate Names** - This property allows to translate disc and file names to English.
-* **Vosk Models** - The list of Vosk Models.
+* **Vosk Models** - The list of Vosk Models. The models can be downloaded (folder /home/pi/vosk/models) and deleted.
