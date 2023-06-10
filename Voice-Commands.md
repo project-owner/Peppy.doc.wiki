@@ -116,3 +116,14 @@
 | ninety | devadesát | negentig | quatre-vingt-dix | neunzig | novanta | dziewięćdziesiąt | девяносто | noventa |
 | hundred | sto | honderd | cent | hundert | centinaio | sto | сто | centenar |
 
+### Play Commands
+
+Here N is a station, file, disc or song name. disc and song commands are related to the Collection playback.
+
+| English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
+|:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
+| station N | stanice N | station N | station N | sender N | stazione N | stacja N  | станция N | estación N |
+| playstation N | rádio stanice N | speel station N | station N | radiosender N | riprodurre la stazione N | stacja N | станция N | estación N |
+| file N | soubor N | bestand N | fichier N | datei N | file N | plik N | файл N | archivo N |
+| disc N | disk N | schijf afspelen N | disque N | scheibe N | disco N | dysk N | диск N | disco N |
+| song N | píseň N | liedje N | chanson N | lied N | canzone N | piosenka N | песня N | canción N |
