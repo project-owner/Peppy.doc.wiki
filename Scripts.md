@@ -15,4 +15,4 @@ The scripts can work in two modes:
 
 [The startup script](https://github.com/project-owner/Peppy/blob/master/scripts/playerstart.py) can be either synchronous or asynchronous. [The shutdown script](https://github.com/project-owner/Peppy/blob/master/scripts/playerstop.py) can be only synchronous to avoid abnormal termination.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Languages) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Languages) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant)
