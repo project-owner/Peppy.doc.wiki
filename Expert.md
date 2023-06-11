@@ -184,7 +184,10 @@ pip3 install pafy
 pip3 install numpy -U
 pip3 install psutil
 pip3 install yahooquery
-pip3 install pyaztro
+pip3 install vosk sounddevice
+pip3 install beautifulsoup4
+pip3 install -U requests
+pip3 install internetarchive
 ```
 To avoid sudo/root user for rpi-backlight run the command:
 ```
