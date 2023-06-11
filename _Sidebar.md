@@ -105,7 +105,7 @@
     * [Timezone](https://github.com/project-owner/Peppy.doc/wiki/Timezone)
     * [Defaults](https://github.com/project-owner/Peppy.doc/wiki/Defaults)
     * [Log File](https://github.com/project-owner/Peppy.doc/wiki/Log-File)
-    * [Voice Assistant](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant-Configuration)
+    * [Voice Assistant Configuration](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant-Configuration)
     * [Audio Device](https://github.com/project-owner/Peppy.doc/wiki/Audio-Device)
 * [Screensavers](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
     * [Clock](https://github.com/project-owner/Peppy.doc/wiki/Clock)
