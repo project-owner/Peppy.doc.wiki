@@ -5,7 +5,7 @@ Here is the default Home Screen:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home-1.png|alt=home-1]]
 </p>
 
-The following image shows the Home Screen with all modes enabled:
+The following image shows the Home Screen with almost all modes enabled:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/home.png|alt=home]]
 </p>
@@ -26,6 +26,7 @@ Peppy player currently supports the following modes:
 * [Bluetooth Sink](https://github.com/project-owner/Peppy.doc/wiki/Bluetooth-Sink). Switch to the Bluetooth Sink mode.
 * [YA Streams](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams). Switch to the YA Streams mode.
 * [Jukebox](https://github.com/project-owner/Peppy.doc/wiki/Jukebox). Switch to the Jukebox mode.
+* [Archive](https://github.com/project-owner/Peppy.doc/wiki/Archive). Switch to the Archive mode.
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
@@ -42,6 +43,7 @@ collection = False
 bluetooth-sink = False
 ya-streams = False
 jukebox = False
+archive = False
 ```
 When the particular mode was disabled it will not show up in the Home menu. If there is no Internet connection then modes which depend on the Internet (Radio, Audiobooks and Stream) will be greyed-out:
 
