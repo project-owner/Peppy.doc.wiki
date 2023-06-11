@@ -31,4 +31,4 @@ The playlist can include links to radio streams as well as filenames. The playli
 | ![](/project-owner/Peppy.doc/blob/master/images/software/volume-up-icon.png) | Mute | ![](/project-owner/Peppy.doc/blob/master/images/software/up-button.png) | Keypad +  | volume up | Volume Up |
 
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Equalizer-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Archive)
