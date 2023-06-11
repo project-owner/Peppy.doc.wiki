@@ -11,4 +11,4 @@ type hw card b1
 ...
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/System-Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant-Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
