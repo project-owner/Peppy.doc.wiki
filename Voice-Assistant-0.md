@@ -45,3 +45,4 @@ The file logging in the player should be enabled in order to check that the play
 
 Some commands have alternative variant. Sometimes player cannot recognize one variant but can recognize the other one. For example if the player doesn't recognize the command '**radio**' the alternative command '**play radio**' can be used.
 
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Scripts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Voice-Commands)
