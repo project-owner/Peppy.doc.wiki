@@ -1,4 +1,4 @@
-### Switching Player Mode Commands
+### Mode Commands
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
@@ -101,6 +101,8 @@
 | quit | přestat | ontslag nemen | quitter | aufhören | esentato | zrezygnować | выйти | abandonar |
 
 ### Numbers
+
+Used for volume command.
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
