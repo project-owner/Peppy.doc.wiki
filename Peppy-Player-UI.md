@@ -29,4 +29,4 @@ The possible transitions between screens can be found in the following image.
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/sf.png|alt=sf]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Scripts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/About)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Commands) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/About)
