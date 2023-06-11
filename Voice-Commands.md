@@ -127,3 +127,6 @@ Here N is a station, file, disc or song name. disc and song commands are related
 | file N | soubor N | bestand N | fichier N | datei N | file N | plik N | файл N | archivo N |
 | disc N | disk N | schijf afspelen N | disque N | scheibe N | disco N | dysk N | диск N | disco N |
 | song N | píseň N | liedje N | chanson N | lied N | canzone N | piosenka N | песня N | canción N |
+
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy-Player-UI)
+
