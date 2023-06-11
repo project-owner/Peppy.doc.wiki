@@ -1,13 +1,25 @@
+The player currently provides two categories of icons:
+
+* **Line** - the lightweight outline icons (default).
+* **Original** - the original filled icons.
+
 The player provides three types of icons:
 
 * **Monochrome** (default) - the icons have one color for the regular state and one color for the selected state
 * **Bi-Color** - the icons have two colors for the regular state and two colors for the selected state
 * **Gradient** - the icons have two-color gradient for the regular state and two-color gradient for the selected state
 
+The following image shows icons of different categories and types:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/icons-1.jpg|alt=icons-1]]
+</p>
+
 The icons' type and colors can be defined in the configuration file **/home/pi/Peppy/config.txt**:
 
 ```
 [icons]
+category = line
 type = monochrome
 color.1.main = 160,190,210
 color.1.on = 255,190,120
