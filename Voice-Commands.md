@@ -56,6 +56,8 @@
 
 ### Playback Commands
 
+N in the command 'volume N' is the number from 0 to 100 (see the supported numbers below). For example 'volume twenty'.
+
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
 | play | hrát | toneelstuk | jouer | abspielen | suonare | grać | играть | sonar |
@@ -63,7 +65,7 @@
 | start | start | begin | commencer | start | inizio | start | старт | comenzar |
 | next | další | volgende | suivant | nächster | prossimo | następny | следующий | próximo |
 | previous | předchozí | vorig | précédent | bisherige | precedente | poprzedni | предыдущий | previo |
-| volume | nastavit | zet | volume | volumen | volume | głośność | громкость | volumen |
+| volume N | nastavit | zet | volume | volumen | volume | głośność | громкость | volumen |
 | volume up | zvýšit | volume omhoog | montez le son | lauter | alzare il volume | zwiększyć głośność | увеличить громкость | sube el volumen |
 | volume down | snížit | volume verminderen | baisser le volume | lautstärke runter | volume basso | zmniejszyć głośności | уменьшить громкость | bajar volumen |
 | mute | tlumit | dempen | muet | stumm | muto | przytłumić | отключить звук | mudo |
@@ -72,13 +74,13 @@
 
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
-| classical | dát klasickým | gelijkmaker klassiek | égaliseur classique | einstellen klassisch | equalizzatore classico | korektor klasyczny | эквалайзер классика | conjunto clásico |
-| jazz | dát jazz | gelijkmaker jazz | égaliseur jazz | einstellen jazz | equalizzatore jazz | korektor jazzowy | эквалайзер джаз | conjunto jazz |
-| pop | dát populární | gelijkmaker populair | égaliseur populaire | einstellen popular | equalizzatore popolare | korektor popularne | эквалайзер поп | conjunto popular |
-| rock | dát rock | gelijkmaker rock | égaliseur rock | einstellen rock | equalizzatore rock | korektor rockowa | эквалайзер рок | conjunto roca |
-| contemporary | dát současný | gelijkmaker eigen tijd | égaliseur contemporain | einstellen zeitgemäß | equalizzatore contemporaneo | korektor współczesny | эквалайзер современная | conjunto contemporáneo |
-| neutral | dát neutrální | gelijkmaker neutraal | égaliseur neutre | einstellen neutral | equalizzatore neutro | korektor neutralny | эквалайзер нейтральный | conjunto neutral |
-| flat | dát plochý | gelijkmaker flauw | égaliseur plat | einstellen flach | equalizzatore piatto | korektor równe | эквалайзер нейтральный | conjunto plano |
+| equalizer classical | dát klasickým | gelijkmaker klassiek | égaliseur classique | einstellen klassisch | equalizzatore classico | korektor klasyczny | эквалайзер классика | conjunto clásico |
+| equalizer jazz | dát jazz | gelijkmaker jazz | égaliseur jazz | einstellen jazz | equalizzatore jazz | korektor jazzowy | эквалайзер джаз | conjunto jazz |
+| equalizer pop | dát populární | gelijkmaker populair | égaliseur populaire | einstellen popular | equalizzatore popolare | korektor popularne | эквалайзер поп | conjunto popular |
+| equalizer rock | dát rock | gelijkmaker rock | égaliseur rock | einstellen rock | equalizzatore rock | korektor rockowa | эквалайзер рок | conjunto roca |
+| equalizer contemporary | dát současný | gelijkmaker eigen tijd | égaliseur contemporain | einstellen zeitgemäß | equalizzatore contemporaneo | korektor współczesny | эквалайзер современная | conjunto contemporáneo |
+| equalizer neutral | dát neutrální | gelijkmaker neutraal | égaliseur neutre | einstellen neutral | equalizzatore neutro | korektor neutralny | эквалайзер нейтральный | conjunto neutral |
+| equalizer flat | dát plochý | gelijkmaker flauw | égaliseur plat | einstellen flach | equalizzatore piatto | korektor równe | эквалайзер нейтральный | conjunto plano |
 
 ### Navigation Commands
 
