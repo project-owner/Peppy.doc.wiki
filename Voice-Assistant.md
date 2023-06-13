@@ -4,7 +4,7 @@
 
 The Voice Assistant functionality in the player is based on the [Vosk framework](https://github.com/alphacep/vosk). The main features of that framework include voice recognition support for many languages and offline mode.
 
-The offline mode allows to use the Voice Assistant even when the player is not connected to the Internet. By default the player includes two language models for English and German. The model for any other language supported by the player can be downloaded from the Vosk web site. **The player should be connected to the Internet to download language models**. The Web Configuration UI can be used for downloading Vosk models. The model can be also downloaded manually and placed in the folder **/home/pi/vosk-models**.
+The offline mode allows to use the Voice Assistant even when the player is not connected to the Internet. By default the player includes two voice models for English and German. A model for any other language supported by the player can be downloaded from the Vosk web site using the [Configuration Web UI](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant-Configuration). **The player should be connected to the Internet to download voice models**. A model can be also downloaded manually and placed in the folder **/home/pi/vosk-models**.
 
 ### Command Types
 
