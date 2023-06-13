@@ -84,6 +84,8 @@ N in the command 'volume N' is the number from 0 to 100 (see the supported numbe
 
 ### Navigation Commands
 
+N in the command 'topic N' defines the radio genre. For example 'topic jazz'.
+
 | English | Czech | Dutch | French | German | Italian | Polish | Russian | Spanish |
 |:--------|:------|:------|:------------|:-------|:-------|:--------|:-------|:--------|
 | back | zadní | terug | retourner | zurück | indietro | nazad | назад | atrás |
@@ -91,7 +93,7 @@ N in the command 'volume N' is the number from 0 to 100 (see the supported numbe
 | okay | fajn | okay | okay | okay | bene | dobrze | окей | bueno |
 | home | domov | thuis | menu d'accueil | hause | casa | do domu | главная | casa |
 | go home | jdi domů | ga naar huis | rentrer chez soi | nach hause gehen | andare a casa | idź do domu | перейти на главную | vete a casa |
-| topic | téma | onderwerp | sujet | thema | argomento | temat | тема | tema |
+| topic N | téma | onderwerp | sujet | thema | argomento | temat | тема | tema |
 
 ### Control Commands
 
