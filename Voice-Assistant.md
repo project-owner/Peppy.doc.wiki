@@ -41,7 +41,7 @@ The image below explains how the player leverages the Voice Assistant to find an
 
 ### Troubleshooting
 
-The file logging in the player should be enabled in order to check that the player recognized your voice commands. The player logs to the file all voice commands recognized and not recognized. This way it's possible to see if the command was successfully recognized by the player. The log file can be observed in the Web Configuration UI. Press the **Refresh** button to see the latest messages in the log file.
+The file logging in the player should be enabled in order to check that the player recognized your voice commands. The player logs to the file all voice commands recognized and unrecognized. This way it's possible to see if the command was successfully recognized by the player. The log file can be observed in the Web Configuration UI. Press the **Refresh** button to see the latest messages in the log file.
 
 Some commands have alternative variant. Sometimes player cannot recognize one variant but can recognize the other one. For example if the player doesn't recognize the command '**radio**' the alternative command '**play radio**' can be used.
 
