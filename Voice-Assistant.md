@@ -1,6 +1,6 @@
 ### Introduction
 
-**The microphone should be connected to the player in order to use the Voice Assistant functionality.**
+**A microphone should be connected to the player in order to use the Voice Assistant functionality.**
 
 The Voice Assistant functionality in the player is based on the [Vosk framework](https://github.com/alphacep/vosk). The main features of that framework include voice recognition support for many languages and offline mode.
 
