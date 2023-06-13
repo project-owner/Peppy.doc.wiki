@@ -2,7 +2,7 @@ The Voice Assistant Configuration page can be used to manage voice models. It al
 
 The Voice Assistant can work only if the model is selected.
 
-The models are displayed according to the current language. The list of models will be loaded from the [Vosk web site](https://alphacephei.com/vosk/models). All downloaded models will be saved to the folder **/home/pi/vosk-models**. Each model is a folder with subfolders and files.
+The models are displayed according to the current language. The list of models will be loaded from the [Vosk web site](https://alphacephei.com/vosk/models). All downloaded models will be saved to the folder specified in the text field **Folder**. Each model is a folder with subfolders and files.
 
 Please check the model size before downloading. Large models need more time for downloading. It's not necessary that a large model will provide better voice recognition. Actually I was able to achieve the best results with a small model.
 
