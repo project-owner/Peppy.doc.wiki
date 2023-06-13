@@ -12,7 +12,7 @@ All Voice Commands supported by the player can be divided into the following typ
 
 * **Mode Commands**. These commands switch the player into the corresponding mode (radio, file, podcasts etc)
 * **Playback Commands**. The commands in this group handle the player playback (play, pause, next, previous, volume etc)
-* **Screensaver Commands**. These commands activate the corresponding screensaver. The main commands of this type are the names of the screensavers (clock, weather etc). There are also some helper commands. For example the command '**what time is it now**' will activate the Clock screensaver. The command '**show weather forecast**' will activate the Weather screensaver.
+* **Screensaver Commands**. These commands activate the corresponding screensaver. The main commands of this type are the names of the screensavers (clock, weather etc). There are also some alternative commands. For example the command '**what time is it now**' will activate the Clock screensaver. The command '**show weather forecast**' will activate the Weather screensaver.
 * **Equalizer Commands**. The commands of this type set the pre-defined equalizer profile (jazz, rock etc).
 * **Navigation Commands**. These commands serve navigation purposes (back, home etc). The command '**okay**' can be used to exit from the current screensaver.
 * **Control Commands**. The commands in this group control the player (reboot, shutdown etc). 
