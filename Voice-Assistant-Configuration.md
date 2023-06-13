@@ -13,7 +13,7 @@ Please check the model size before downloading. Large models need more time for 
 * **Type** - There is only one assistant type at the moment **Voice Assistant**.
 * **Translate Names** - This property allows to translate disc and file names to English.
 * **Folder** - The folder name where player will download voice models. The default value is **/home/pi/vosk-models**.
-* **Vosk Models** - The list of Vosk Models. The models can be either downloaded (clicking on the download icon) or deleted *cclicking on the delete icon). Delete action deletes files from a file system.
+* **Vosk Models** - The list of Vosk Models. The models can be either downloaded (clicking on the download icon) or deleted (clicking on the delete icon). Delete action deletes files from a file system.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Log-File) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Audio-Device)
 
