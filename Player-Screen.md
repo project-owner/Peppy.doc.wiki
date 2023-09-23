@@ -35,4 +35,16 @@ The table below shows how player screen looks like with different album art imag
 | Center (default) | ![](/project-owner/Peppy.doc/blob/master/images/software/layout-2.png) |
 | Right | ![](/project-owner/Peppy.doc/blob/master/images/software/layout-3.png) |
 
+Some elements of the Player Screen can be hidden/shown using the following properties:
+```
+[player.screen]
+...
+enable.order.button = True
+enable.info.button = True
+show.time.slider = True
+```
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/enable-player-buttons.png|alt=enable-player-buttons]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Fonts) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Image-Viewer)
