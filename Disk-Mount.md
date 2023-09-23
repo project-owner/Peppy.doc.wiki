@@ -39,4 +39,4 @@ Each item in the list can be expanded to see more disk details:
 
 A disk which is currently in use cannot be unmouted/powered off.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlist-Editor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/NAS-Manager)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/File-Playlist-Editor) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/NAS-Manager)
