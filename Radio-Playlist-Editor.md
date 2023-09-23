@@ -38,4 +38,4 @@ The playlist can be downloaded to the local machine and also uploaded from the l
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/playlist.png|alt=playlist]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Playlist-Editor)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Screens) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Playlist-Editor)
