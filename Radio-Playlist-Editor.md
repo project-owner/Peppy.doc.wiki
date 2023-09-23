@@ -1,4 +1,4 @@
-The Playlist Editor allows to add new stations and edit existing stations. It has two modes:
+The Radio Playlist Editor allows to add new stations and edit existing stations. It has two modes:
 1. **Rich Editor.**
 2. **Text Editor.**
 
@@ -38,4 +38,4 @@ The playlist can be downloaded to the local machine and also uploaded from the l
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/playlist.png|alt=playlist]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Disk-Mount)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Configuration) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Playlist-Editor)
