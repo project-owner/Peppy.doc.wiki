@@ -10,7 +10,7 @@ The following property should be set to **True** in the file **/home/pi/screensa
 ```
 [current]
 ...
-output.websocket = False
+output.websocket = True
 ```
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/web-meter.png|alt=web-meter]]
