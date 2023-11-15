@@ -1,7 +1,5 @@
 **YA Streams** mode (YouTube Audio Streams) allows to listen to YouTube audio streams.
 
-**WARNING!!!** This mode is not working at the moment because of the issue in the [youtube-dl library](https://github.com/ytdl-org/youtube-dl/issues/31585). The issue will be fixed in the next release.
-
 To enable the mode the corresponding property **ya-streams** (False by default) should be set to True in the configuration file **config.txt**. After that the **YA Streams** option will appear in the Home Menu. The mode can be also enabled in the Configuration Web UI.
 
 <p align="center">
