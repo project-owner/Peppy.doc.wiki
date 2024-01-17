@@ -219,9 +219,9 @@ Comment out the following line to disable the default onboard audio system:
 ```
 #dtparam=audio=on
 ```
-In order to use amixer utility for the volume control the default property **Headphone** should be changed to the property **Digital** in the configuration file /home/pi/Peppy/config.txt:
+In order to use amixer utility for the volume control the default property **Headphone** should be changed to the property **Digital** in the configuration file /home/pi/Peppy/configuration/config.txt:
 ```
-nano /home/pi/Peppy/config.txt
+nano /home/pi/Peppy/configuration/config.txt
 ```
 The volume control section should look like this:
 ```
@@ -237,7 +237,7 @@ Reboot:
 sudo reboot
 ```
 ### Equalizer Configuration
-If you are not going to use Equalizer then it can be disabled in file **/home/pi/Peppy/config.txt**:
+If you are not going to use Equalizer then it can be disabled in file **/home/pi/Peppy/configuration/config.txt**:
 ```
 [home.menu]
 ...
@@ -266,7 +266,7 @@ pcm.equal {
   slave.pcm plugequal;
 }
 ```
-Define **equal** device in file **/home/pi/Peppy/players.txt**:
+Define **equal** device in file **/home/pi/Peppy/configuration/players.txt**:
 ```
 [vlc.linux] 
 server.command = --aout=alsa --alsa-audio-device=equal --verbose=-1
@@ -295,7 +295,7 @@ If you use both plugins: **equalizer** and **peppyalsa** then get the file which
 wget https://raw.githubusercontent.com/project-owner/Peppy.doc/master/files/alsa-config/.asoundrc-equal-peppyalsa
 mv .asoundrc-equal-peppyalsa /home/pi/.asoundrc
 ```
-Finally define **default** as output device in the configuration file **/home/pi/Peppy/players.txt**:
+Finally define **default** as output device in the configuration file **/home/pi/Peppy/configuration/players.txt**:
 ```
 vlc.linux] 
 server.command = --aout=alsa --alsa-audio-device=default --verbose=-1
@@ -406,7 +406,7 @@ sudo mv /usr/local/lib/python3.7/dist-packages/pylircmodule.cpython-37m-arm-linu
 ```
 
 ### Rotary Encoders Configuration
-To enable Rotary Encoders set parameter **use.rotary.encoders** in file **/home/pi/Peppy/config.txt** to **True**.
+To enable Rotary Encoders set parameter **use.rotary.encoders** in file **/home/pi/Peppy/configuration/config.txt** to **True**.
 
 Congratulations! At this point you should have running Peppy player.
 
