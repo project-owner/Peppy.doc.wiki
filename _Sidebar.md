@@ -64,8 +64,6 @@
     * [Audiobooks Player](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Player)
     * [Audiobooks Browser](https://github.com/project-owner/Peppy.doc/wiki/Audiobooks-Browser)
     * [Stream](https://github.com/project-owner/Peppy.doc/wiki/Stream)
-    * [CD Player](https://github.com/project-owner/Peppy.doc/wiki/CD-Player)
-    * [CD Browser](https://github.com/project-owner/Peppy.doc/wiki/CD-Browser)
     * [Podcasts Player](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Player)
     * [Podcasts Browser](https://github.com/project-owner/Peppy.doc/wiki/Podcasts-Browser)
     * [AirPlay](https://github.com/project-owner/Peppy.doc/wiki/AirPlay)
