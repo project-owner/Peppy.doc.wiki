@@ -33,6 +33,7 @@ Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/con
 ```
 [home.menu]
 radio = True
+radio-browser = False
 audio-files = True
 audiobooks = True
 stream = False
