@@ -29,8 +29,6 @@
     * [HiFiBerry Amp2](https://github.com/project-owner/Peppy.doc/wiki/HiFiBerry-Amp)
     * [Python](https://github.com/project-owner/Peppy.doc/wiki/Python)
     * [Pygame](https://github.com/project-owner/Peppy.doc/wiki/Pygame)
-    * [LIRC](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
-    * [Pylirc](https://github.com/project-owner/Peppy.doc/wiki/Pylirc)
     * [Peppy](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
     * [Radio Playlists](https://github.com/project-owner/Peppy.doc/wiki/Radio-Playlists)
     * [Equalizer](https://github.com/project-owner/Peppy.doc/wiki/Equalizer)
