@@ -15,4 +15,4 @@ sudo apt-get -f install
 rm libsdl1.2debian_1.2.15+veloci1-1_armhf.deb
 ```
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Python) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/LIRC)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Python) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Peppy)
