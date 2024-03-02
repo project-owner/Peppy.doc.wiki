@@ -60,4 +60,4 @@ Each enabled functionality will slow down the File Browser as it will need to re
 |  | Select menu item | ![](/project-owner/Peppy.doc/blob/master/images/software/ok-button.png) | Enter   | okay, select | Select highlighted menu item |
 |  | Voice Assistant| ![](/project-owner/Peppy.doc/blob/master/images/software/audio-button.png) |     |  | Activate/Deactivate Voice Assistant |
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Favorites) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Menu)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Menu)
