@@ -19,4 +19,4 @@ The stations in the favorites will be displayed without star icon:
 
 To remove the station from the favorites playlist the station button should be kept pressed for a second. After that the star icon will be removed from the button and station will be removed from the favorites.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Browser)
