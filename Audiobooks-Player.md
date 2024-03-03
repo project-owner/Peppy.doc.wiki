@@ -19,11 +19,6 @@ Next screenshot shows menu with audiobooks in French:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-fr.png|en]]
 </p>
 
-Here is the example of menu with books in Russian.
-<p align="center">
-[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/books-ru.png|en]]
-</p>
-
 The following image shows the structure of the items in the book menu:
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/book.png|en]]
