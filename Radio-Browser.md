@@ -22,6 +22,6 @@ Here is the example of browsing using the **Genre** topic:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/rb-3.png|alt=rb-3]]
 </p>
 
-Making a long press on the station image on the player screen adds the station to the Radio Browser favorites.
+Click on the title bar on the top of the player screen to add the station to the Radio Browser favorites.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Favorites) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/File-Browser)
