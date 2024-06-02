@@ -28,6 +28,7 @@ Peppy player currently supports the following modes:
 * [YA Streams](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams). Switch to the YA Streams mode.
 * [Jukebox](https://github.com/project-owner/Peppy.doc/wiki/Jukebox). Switch to the Jukebox mode.
 * [Archive](https://github.com/project-owner/Peppy.doc/wiki/Archive). Switch to the Archive mode.
+* [Catalog](https://github.com/project-owner/Peppy.doc/wiki/Catalog). Switch to the Catalog mode.
 
 Each mode can be enabled/disabled in the configuration file **/home/pi/Peppy/config.txt** in section **home.menu**. Here are the default settings:
 ```
