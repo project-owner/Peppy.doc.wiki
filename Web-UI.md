@@ -17,4 +17,4 @@ http://192.168.1.75:8000
 ```
 The default port number is 8000. It's defined in the same configuration file in property **http.port**. It can be changed to any other spare port.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Updating) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Player)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Track) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Player)
