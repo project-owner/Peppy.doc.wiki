@@ -1,4 +1,4 @@
-The radio stations can be added to the favorites playlist by holding the button pressed for about one second. The time interval for the long press can be defined in the configuration file /home/pi/Peppy/config.txt in the property use.long.press.time.ms. The default value is 700 milliseconds.
+The radio stations can be added to the favorites playlist by clicking on the title bar on top of the player screen.
 
 There is one favorites playlist per language. The file will be saved during shutdown process and will be loaded back during the startup.
 
@@ -17,6 +17,6 @@ The stations in the favorites will be displayed without star icon:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/favorites.png|alt=favorites]]
 </p>
 
-To remove the station from the favorites playlist the station button should be kept pressed for a second. After that the star icon will be removed from the button and station will be removed from the favorites.
+To remove the station from the favorites playlist click on the title bar again. After that the star icon will be removed from the button and station will be removed from the favorites.
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Radio-Groups) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Radio-Browser)
