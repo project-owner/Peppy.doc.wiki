@@ -11,4 +11,4 @@ The following screenshot shows the output of the command:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/collection-17.png|alt=collection-17]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Web-UI)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Browser) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Catalog)
