@@ -108,6 +108,14 @@ The REST API enables creation of the alternative GUIs (rich and web) for the Pep
 | info | GET         | http://localhost:8000/api/info | JSON | Information about current track |
 | time | GET         | http://localhost:8000/api/time | JSON | Current track time and total track time |
 
+### File Browser
+
+| Resource | HTTP Method | Request Example | Response | Description |
+|:---------|:------------|:--------------|:------------|:---------|
+| filebrowser | GET         | http://localhost:8000/api/filebrowser | JSON | Get the content of the default Music folder |
+| filebrowser | GET         | http://localhost:8000/api/filebrowser?images=true | JSON | The same as above but the output includes the additional property **has_embedded_image**. This request takes more time as there is the need to parse audio file. |
+| filebrowser | GET         | http://localhost:8000/api/filebrowser?folder="/home/pi/music" | JSON | Get the content of the folder defined by the URL parameter **folder**. Invalid HTTP URL characters should be encoded accordingly. |
+
 ### Timer
 
 | Resource | HTTP Method | Request Example | Response | Description |
