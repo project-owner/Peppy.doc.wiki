@@ -32,9 +32,15 @@ The REST API enables creation of the alternative GUIs (rich and web) for the Pep
 
 | Resource | HTTP Method | Request Example | Response | Description |
 |:---------|:------------|:---------|:--------|:------------|
-| playlist | GET         | http://localhost:8000/api/playlist | JSON | Current Radio playlist |
-| podcasts | GET         | http://localhost:8000/podcasts | Text | Podcast playlist |
-| streams  | GET         | http://localhost:8000/streams | Text | Streams playlist |
+| playlist | GET         | http://localhost:8000/api/playlist | JSON | Get Current Radio playlist |
+| podcasts | GET         | http://localhost:8000/podcasts | Text | Get Podcast playlist |
+| podcasts | PUT         | http://localhost:8000/podcasts <br> Request body: Text | | Save Podcast playlist |
+| streams  | GET         | http://localhost:8000/streams | Text | Get Streams playlist |
+| streams  | PUT         | http://localhost:8000/streams <br> Request body: Text | | Save Streams playlist |
+| yastreams| GET         | http://localhost:8000/yastreams | Text | Get YA Streams playlist |
+| yastreams| PUT         | http://localhost:8000/yastreams <br> Request body: Text | | Save YA Streams playlist |
+| jukebox  | GET         | http://localhost:8000/jukebox | Text | Get Jukebox playlist |
+| jukebox  | PUT         | http://localhost:8000/jukebox <br> Request body: Text | | Save Jukebox playlist |
 
 ### Lifecycle Commands
 
