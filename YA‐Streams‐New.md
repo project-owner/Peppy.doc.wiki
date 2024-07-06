@@ -10,4 +10,4 @@ There are two options available in the **YA Streams** mode:
 * **Search**. This option allows to search through YouTube streams and playback selected streams.
 * **Playlist**. This option allows to playback the playlist with selected YouTube streams.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Track) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Select-YA-Stream)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Track) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Search-YA-Stream)
