@@ -6,4 +6,4 @@ The currently playing stream can be added to the **YA Streams playlist** by clic
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/yas-5.png|alt=yas-5]]
 </p>
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams-Playlist)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams-New) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/YA-Streams-Playlist)
