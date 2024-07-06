@@ -28,4 +28,10 @@ The following online streaming services provide a specific browsing/searching fu
 
 The **Preview** functionality allows to preview/pre-listen selected tracks for 30 seconds.
 
+It's possible to search for the currently playing track on YouTube:
+
+<p align="center">
+[[https://github.com/project-owner/Peppy.doc/blob/master/images/software/yas-6.png|alt=yas-6]]
+</p>
+
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Collection-Updating) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/New-Albums)
