@@ -24,7 +24,7 @@ Open the Weather configuration page in the Peppy Player Configuration Web UI and
 
 Enter the city name which will be displayed in the screensaver. Also define the temperature unit: F - Fahrenheit, C - Celsius. Reboot the player.
 
-The labels will be displayed using the current player language. **The timestamp in the upper-right corner indicates the time when the weather conditions have been fetched from the OpenWeather service. This is not the current time.** The minimum fetch interval is 10 minutes (can be different for user defined API Key).
+The labels will be displayed using the current player language. **The timestamp in the upper-right corner indicates the time when the weather conditions have been fetched from the Pirate-Weather service. This is not the current time.** The minimum fetch interval is 10 minutes (can be different for user defined API Key).
 
 <p align="center">
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/w-4.png|alt=w-4]]
@@ -37,8 +37,5 @@ Here is the description of all configuration parameters:
 * **longitude** - location longitude
 * **unit** - this parameter can be used to define temperature unit. It can be either 'C' for Celsius or 'F' for Fahrenheit.
 * **update.period** - update period can be defined in this parameter in seconds (default - 10 seconds). This period defines how often the screen with today's weather will be replaced by the 6 days forecast screen.
-* **API Key** - user-defined API Key. The key can be acquired from the [OpenWeather Web site](https://openweathermap.org/api). The user-defined key allows to set arbitrary Weather Update Period. The default key supplied with player updates weather only when the screensaver was stopped/started.
-* **Weather Update Period** - this parameter is valid only in case of user-defined API Key. It defines in seconds how often the weather will be fetched from the OpenWeather web site and displayed in UI.
-
 
 [<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Spectrum-Analyzer) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Lyrics)
