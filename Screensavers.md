@@ -46,4 +46,4 @@ Each screensaver has its own configuration file called **screensaver-config.txt*
 
 The Weather screensaver has its own configuration file **weather-config.txt**. The file is located in the language specific folder.
 
-[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Device) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Clock)
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Minimalist) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Clock)
