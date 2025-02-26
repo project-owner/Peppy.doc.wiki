@@ -1,4 +1,4 @@
-The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on OpenWeather web service. It allows to get weather conditions for any location in the world.
+The Weather screensaver displays today's weather and 6 days weather forecast. This functionality is based on [Pirate-Weather](https://github.com/Pirate-Weather/pirateweather) service. It allows to get weather conditions for any location in the world.
 
 The following steps should be completed for the screensaver configuration.
 
