@@ -40,6 +40,8 @@ The main menu can be opened by clicking on the current mode icon:
 [[https://github.com/project-owner/Peppy.doc/blob/master/images/software/min-6.png|alt=min-6]]
 </p>
 
+[<<Previous](https://github.com/project-owner/Peppy.doc/wiki/Audio-Device) | [Next>>](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
+
 
 
 
