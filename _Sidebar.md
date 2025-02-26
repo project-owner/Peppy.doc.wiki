@@ -114,6 +114,7 @@
     * [Log File](https://github.com/project-owner/Peppy.doc/wiki/Log-File)
     * [Voice Assistant Configuration](https://github.com/project-owner/Peppy.doc/wiki/Voice-Assistant-Configuration)
     * [Audio Device](https://github.com/project-owner/Peppy.doc/wiki/Audio-Device)
+    * [Minimalist UI](https://github.com/project-owner/Peppy.doc/wiki/Minimalist)
 * [Screensavers](https://github.com/project-owner/Peppy.doc/wiki/Screensavers)
     * [Clock](https://github.com/project-owner/Peppy.doc/wiki/Clock)
     * [Logo](https://github.com/project-owner/Peppy.doc/wiki/Logo)
