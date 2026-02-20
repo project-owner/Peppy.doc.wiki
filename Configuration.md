@@ -35,7 +35,7 @@ Starting from Holbein Edition it's possible to define Wi-Fi Network Password in 
 http.port = 8000
 https = True
 ```
-Self-signed certificate was created to support HTTPS protocol. It was created by following the procedure described [here](https://msol.io/blog/tech/create-a-self-signed-ssl-certificate-with-openssl/). It should be accepted in a Web Browser. The certificate expires in 2025. Users can create their own certificates. Two files ```cert``` and ```key``` should be placed in the player's root folder.
+Self-signed certificate was created to support HTTPS protocol. It was created by following the procedure described [here](https://msol.io/blog/tech/create-a-self-signed-ssl-certificate-with-openssl/). It should be accepted in a Web Browser. The certificate expires in 2025. Users can create their own certificates. Two files ```cert``` and ```key``` should be placed in the player's configuration folder **/home/pi/Peppy/configuration**.
 
 Here are the URLs which should be used to connect over HTTPS to the Peppy player and Configuration UI respectively:
 ```
